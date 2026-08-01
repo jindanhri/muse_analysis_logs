@@ -1,0 +1,2 @@
+test,outcome,terms,waldChiSquare,waldF,numeratorDf,denominatorDf,pValue
+joint proficiency slope heterogeneity by grid,grid-4 minus grid-5 score,zTeamMeanProficiency + zTeamSdProficiency + meanBySdInteraction,7.985015831,2.661671944,3,51,0.05782607691

@@ -1,0 +1,2 @@
+review_id,study_room_id,participant_id,publisher_identity,transcript_relative_path,segment_index,text,original_decision,original_decision_reason,anomaly,resolution,resolution_reason,resolved_by,resolved_at_utc
+SS-cb089ee75533,loWORb3JY,622a5d3bbefce4aad4fd640a,SREVeN7UY,session_20260717-211358_loWORb3JY/SREVeN7UY/SREVeN7UY.mp4.whisperx.json,28,Hello.,remove,did say this,Decision was remove but reason confirmed genuine speech; neighboring three rows on this track were kept.,keep,User confirmed that Hello. should be kept.,JH,2026-07-23T00:35:24Z

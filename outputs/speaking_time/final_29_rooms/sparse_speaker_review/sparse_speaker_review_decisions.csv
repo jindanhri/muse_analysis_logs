@@ -1,0 +1,105 @@
+review_id,transcript_relative_path,segment_index,decision,decision_reason,decided_by,decided_at_utc
+SS-80195a287eda,session_20260717-181610_1kbM_bzLq/vfmH-FgBQ/vfmH-FgBQ.mp4.whisperx.json,0,remove,TV background noise,JH,2026-07-22T23:19:31.915Z
+SS-f73099e778ab,session_20260717-192003_5Zls-JtGn/y_dUM-gUN/y_dUM-gUN.mp4.whisperx.json,3,keep,"said ""this could""",JH,2026-07-22T23:20:13.559Z
+SS-253c1dea5ff5,session_20260717-185950_GRnOcCOTe/6ohWZ7KDm/6ohWZ7KDm.mp4.whisperx.json,20,keep,"said ""Yes ma'am""",JH,2026-07-22T23:20:44.775Z
+SS-ca85d3c9139f,session_20260717-184705_LYgl9Xhhf/46V34UYbG/46V34UYbG.mp4.whisperx.json,5,remove,no speech,JH,2026-07-22T23:21:00.013Z
+SS-1a65906ab893,session_20260717-203832_NaJ7mkBdD/fZNcew5UG/fZNcew5UG.mp4.whisperx.json,2,keep,"did say ""sorry""",JH,2026-07-22T23:21:14.480Z
+SS-6d4746d894d8,session_20260717-181301_OH3o5dl0K/6hgmgM_lb/6hgmgM_lb.mp4.whisperx.json,1,keep,"did say ""oh-oh""",JH,2026-07-22T23:21:44.033Z
+SS-a4251582a049,session_20260717-195613_TO_4W6nEk/tE68YKLXy/tE68YKLXy.mp4.whisperx.json,4,remove,background noise talking,JH,2026-07-22T23:22:01.683Z
+SS-056fcb7942ac,session_20260717-211838_VR0MaNxeI/DxX2M5sFg/DxX2M5sFg.mp4.whisperx.json,5,remove,"did say this, but decide to remove due to the conversation before",JH,2026-07-22T23:30:52.717Z
+SS-f43c2cbfea49,session_20260717-182549_bi3Dh_h1d/zE7gCr5xN/zE7gCr5xN.mp4.whisperx.json,1,keep,said it,JH,2026-07-22T23:23:00.033Z
+SS-6cc521861fb0,session_20260717-210540_m5GY9IZQ_/7_rfG4c05/7_rfG4c05.mp4.whisperx.json,9,remove,no speech,JH,2026-07-22T23:23:23.670Z
+SS-8fefb464f8c6,session_20260717-185022_mMXeND8_2/ld9T3l7Ua/ld9T3l7Ua.mp4.whisperx.json,10,remove,"did say that, but not sure if it is related to the study",JH,2026-07-23T00:06:59.880Z
+SS-640d367480a7,session_20260717-181104_rjnVRWaqT/hze9Tdb-A/hze9Tdb-A.mp4.whisperx.json,3,remove,no speech,JH,2026-07-22T23:25:40.917Z
+SS-c25defedfe11,session_20260717-205351_w0hvdqHSM/o1A5sTCe2/o1A5sTCe2.mp4.whisperx.json,0,remove,no speech ,JH,2026-07-22T23:25:57.206Z
+SS-630e6bced849,session_20260717-185950_GRnOcCOTe/D7SrWrXY5/D7SrWrXY5.mp4.whisperx.json,3,keep,did say that,JH,2026-07-22T23:26:14.143Z
+SS-63a75658842f,session_20260717-185950_GRnOcCOTe/D7SrWrXY5/D7SrWrXY5.mp4.whisperx.json,4,keep,did say that,JH,2026-07-22T23:26:26.738Z
+SS-e20f7b58eefd,session_20260717-193550_Rh5h4ERlv/Q3It_4Typ/Q3It_4Typ.mp4.whisperx.json,6,remove,no speech,JH,2026-07-22T23:26:46.502Z
+SS-f92ba64b5a1a,session_20260717-193550_Rh5h4ERlv/Q3It_4Typ/Q3It_4Typ.mp4.whisperx.json,11,remove,no speech ,JH,2026-07-22T23:27:02.827Z
+SS-d8d3b851b52d,session_20260717-193240_jn5u_cZqG/A5nBt-6c6/A5nBt-6c6.mp4.whisperx.json,0,remove,no speech,JH,2026-07-22T23:27:20.853Z
+SS-ae569a278d68,session_20260717-193240_jn5u_cZqG/A5nBt-6c6/A5nBt-6c6.mp4.whisperx.json,3,keep,did say oh,JH,2026-07-22T23:27:44.043Z
+SS-fa826d1151a3,session_20260717-210540_m5GY9IZQ_/jJmw2-dvs/jJmw2-dvs.mp4.whisperx.json,3,remove,"long silence, TV background, unclear speech",JH,2026-07-22T23:28:34.276Z
+SS-af38b9c68571,session_20260717-210540_m5GY9IZQ_/jJmw2-dvs/jJmw2-dvs.mp4.whisperx.json,4,remove,no speech,JH,2026-07-22T23:28:49.968Z
+SS-65071352a64b,session_20260717-195851_7vQckUpij/nxVqfUZN8/nxVqfUZN8.mp4.whisperx.json,0,keep,did say hello,JH,2026-07-22T23:29:08.228Z
+SS-381c3df478b8,session_20260717-195851_7vQckUpij/nxVqfUZN8/nxVqfUZN8.mp4.whisperx.json,1,remove,no speech,JH,2026-07-22T23:31:12.448Z
+SS-950de56e4e8a,session_20260717-195851_7vQckUpij/nxVqfUZN8/nxVqfUZN8.mp4.whisperx.json,2,keep,did say that,JH,2026-07-22T23:31:26.088Z
+SS-8cc8eaa547ae,session_20260717-184705_LYgl9Xhhf/dTsejcK94/dTsejcK94.mp4.whisperx.json,2,keep,"said ""Yeah, I'm just focusing on on the onions.""",JH,2026-07-22T23:32:08.136Z
+SS-920ae9a2a990,session_20260717-184705_LYgl9Xhhf/dTsejcK94/dTsejcK94.mp4.whisperx.json,8,remove,background noise talking,JH,2026-07-22T23:32:38.311Z
+SS-803d709549e7,session_20260717-184705_LYgl9Xhhf/dTsejcK94/dTsejcK94.mp4.whisperx.json,9,remove,background noise talking,JH,2026-07-22T23:32:55.819Z
+SS-99e47603fb08,session_20260717-195613_TO_4W6nEk/2MtG6xZgG/2MtG6xZgG.mp4.whisperx.json,1,keep,did say this,JH,2026-07-22T23:44:34.215Z
+SS-deee93e20d7c,session_20260717-195613_TO_4W6nEk/2MtG6xZgG/2MtG6xZgG.mp4.whisperx.json,2,remove,"did say this, but seems no meaning, decide to remove",JH,2026-07-23T00:07:26.824Z
+SS-c6674e884e69,session_20260717-195613_TO_4W6nEk/2MtG6xZgG/2MtG6xZgG.mp4.whisperx.json,3,remove,no speech,JH,2026-07-22T23:33:34.213Z
+SS-70f2fb7e9951,session_20260717-211838_VR0MaNxeI/n-bnbbNFu/n-bnbbNFu.mp4.whisperx.json,4,remove,"did say that, but not sure if it is task-related",JH,2026-07-22T23:35:31.627Z
+SS-26e1de8cd425,session_20260717-211838_VR0MaNxeI/n-bnbbNFu/n-bnbbNFu.mp4.whisperx.json,5,remove,"did say that, but not sure if it is task-related",JH,2026-07-22T23:35:22.311Z
+SS-8ca79df5382c,session_20260717-211838_VR0MaNxeI/n-bnbbNFu/n-bnbbNFu.mp4.whisperx.json,6,remove,"did say that, but not sure if it is task-related",JH,2026-07-22T23:35:34.679Z
+SS-4e965f067446,session_20260717-185950_GRnOcCOTe/fBqTQrg3R/fBqTQrg3R.mp4.whisperx.json,1,remove,no speech,JH,2026-07-22T23:36:24.465Z
+SS-717a2b9ca8c5,session_20260717-185950_GRnOcCOTe/fBqTQrg3R/fBqTQrg3R.mp4.whisperx.json,27,keep,said that,JH,2026-07-22T23:36:41.425Z
+SS-d7aa6712259b,session_20260717-185950_GRnOcCOTe/fBqTQrg3R/fBqTQrg3R.mp4.whisperx.json,28,keep,said that,JH,2026-07-22T23:36:53.210Z
+SS-562ffef3b9a6,session_20260717-185950_GRnOcCOTe/fBqTQrg3R/fBqTQrg3R.mp4.whisperx.json,29,remove,"hmm sound, decide to remove",JH,2026-07-22T23:40:10.990Z
+SS-a7f85ce4f06c,session_20260717-203832_NaJ7mkBdD/Je3Nyw9o2/Je3Nyw9o2.mp4.whisperx.json,0,keep,did say that,JH,2026-07-22T23:40:48.223Z
+SS-795a2de0597f,session_20260717-203832_NaJ7mkBdD/Je3Nyw9o2/Je3Nyw9o2.mp4.whisperx.json,1,keep,"said ""that's my steak""",JH,2026-07-22T23:37:53.862Z
+SS-62974a5ded47,session_20260717-203832_NaJ7mkBdD/Je3Nyw9o2/Je3Nyw9o2.mp4.whisperx.json,2,keep,did say that,JH,2026-07-22T23:39:35.319Z
+SS-c0489ea7b054,session_20260717-203832_NaJ7mkBdD/Je3Nyw9o2/Je3Nyw9o2.mp4.whisperx.json,3,keep,did say this,JH,2026-07-22T23:40:30.726Z
+SS-69f98a2a0ed3,session_20260717-192435_TeDJgLdXM/lv8ykIjif/lv8ykIjif.mp4.whisperx.json,0,remove,no speech,JH,2026-07-22T23:41:20.718Z
+SS-8c90b3396530,session_20260717-192435_TeDJgLdXM/lv8ykIjif/lv8ykIjif.mp4.whisperx.json,1,keep,did say it ,JH,2026-07-22T23:41:54.940Z
+SS-52c224e79b1c,session_20260717-192435_TeDJgLdXM/lv8ykIjif/lv8ykIjif.mp4.whisperx.json,2,keep,"did say it, not sure if it is talking to someone though",JH,2026-07-23T00:08:52.143Z
+SS-4d0c37a9a6cc,session_20260717-192435_TeDJgLdXM/lv8ykIjif/lv8ykIjif.mp4.whisperx.json,4,keep,The reviewer heard 'No.'; raw alignment is strong and room context shows it is a timely answer to another participant asking whether anyone had played Overcooked before.,Codex-assisted review,2026-07-23T00:13:39Z
+SS-cb089ee75533,session_20260717-211358_loWORb3JY/SREVeN7UY/SREVeN7UY.mp4.whisperx.json,28,keep,User confirmed this is genuine speech and should be kept after anomaly review.,JH,2026-07-23T00:35:24Z
+SS-9767bf0cc98e,session_20260717-211358_loWORb3JY/SREVeN7UY/SREVeN7UY.mp4.whisperx.json,29,keep,did say this,JH,2026-07-22T23:43:24.516Z
+SS-74739f46a494,session_20260717-211358_loWORb3JY/SREVeN7UY/SREVeN7UY.mp4.whisperx.json,30,keep,did say this,JH,2026-07-22T23:43:35.735Z
+SS-1b003e9085f1,session_20260717-211358_loWORb3JY/SREVeN7UY/SREVeN7UY.mp4.whisperx.json,31,keep,did say this,JH,2026-07-22T23:44:11.989Z
+SS-7c9b50f3d498,session_20260717-211358_loWORb3JY/wZbk7sk27/wZbk7sk27.mp4.whisperx.json,0,keep,did say this,JH,2026-07-22T23:46:17.693Z
+SS-febe06ddedc3,session_20260717-211358_loWORb3JY/wZbk7sk27/wZbk7sk27.mp4.whisperx.json,1,keep,did say this,JH,2026-07-22T23:43:57.939Z
+SS-72e4a80c0015,session_20260717-211358_loWORb3JY/wZbk7sk27/wZbk7sk27.mp4.whisperx.json,2,keep,did say this,JH,2026-07-22T23:46:29.199Z
+SS-d49a7abfee09,session_20260717-211358_loWORb3JY/wZbk7sk27/wZbk7sk27.mp4.whisperx.json,3,keep,did say this,JH,2026-07-22T23:46:39.883Z
+SS-f9eaed1927fa,session_20260717-203832_NaJ7mkBdD/436oI0Ndk/436oI0Ndk.mp4.whisperx.json,0,remove,background noise,JH,2026-07-22T23:46:56.170Z
+SS-306148eb0cb0,session_20260717-203832_NaJ7mkBdD/436oI0Ndk/436oI0Ndk.mp4.whisperx.json,1,keep,did say it,JH,2026-07-22T23:47:36.960Z
+SS-61df53e792da,session_20260717-203832_NaJ7mkBdD/436oI0Ndk/436oI0Ndk.mp4.whisperx.json,2,keep,did say this,JH,2026-07-22T23:47:51.566Z
+SS-09abe6d31bda,session_20260717-203832_NaJ7mkBdD/436oI0Ndk/436oI0Ndk.mp4.whisperx.json,3,keep,did say this,JH,2026-07-22T23:47:58.650Z
+SS-b7ecd72c475a,session_20260717-203832_NaJ7mkBdD/436oI0Ndk/436oI0Ndk.mp4.whisperx.json,4,keep,"said ""Next""",JH,2026-07-22T23:48:24.062Z
+SS-88c23b064bc1,session_20260717-211838_VR0MaNxeI/r2LwA1Bak/r2LwA1Bak.mp4.whisperx.json,0,keep,did say this,JH,2026-07-22T23:49:06.653Z
+SS-67180d01b222,session_20260717-211838_VR0MaNxeI/r2LwA1Bak/r2LwA1Bak.mp4.whisperx.json,1,keep,did say this,JH,2026-07-22T23:49:26.119Z
+SS-d000dadfcd6f,session_20260717-211838_VR0MaNxeI/r2LwA1Bak/r2LwA1Bak.mp4.whisperx.json,4,keep,did say this,JH,2026-07-22T23:49:43.611Z
+SS-e914a4067b9f,session_20260717-211838_VR0MaNxeI/r2LwA1Bak/r2LwA1Bak.mp4.whisperx.json,5,keep,did say this,JH,2026-07-22T23:49:54.507Z
+SS-22bb2b1b1134,session_20260717-211838_VR0MaNxeI/r2LwA1Bak/r2LwA1Bak.mp4.whisperx.json,6,keep,did say this,JH,2026-07-22T23:49:59.252Z
+SS-cf3c1cf940e2,session_20260717-194536_tjN6eNtks/0L5INbcOJ/0L5INbcOJ.mp4.whisperx.json,14,keep,did say this,JH,2026-07-22T23:50:11.716Z
+SS-00b76710f827,session_20260717-194536_tjN6eNtks/0L5INbcOJ/0L5INbcOJ.mp4.whisperx.json,15,keep,did say this,JH,2026-07-22T23:50:18.279Z
+SS-25bf8a468711,session_20260717-194536_tjN6eNtks/0L5INbcOJ/0L5INbcOJ.mp4.whisperx.json,17,keep,"said ""I don't get how you get this soup""",JH,2026-07-22T23:50:41.644Z
+SS-b9ea42da0fa3,session_20260717-194536_tjN6eNtks/0L5INbcOJ/0L5INbcOJ.mp4.whisperx.json,25,keep,"did say this, but a lot of background noise",JH,2026-07-22T23:51:14.412Z
+SS-d47dc53982b8,session_20260717-194536_tjN6eNtks/0L5INbcOJ/0L5INbcOJ.mp4.whisperx.json,26,keep,"said ""I got the other steak""",JH,2026-07-22T23:52:02.691Z
+SS-7337643ccf28,session_20260717-205351_w0hvdqHSM/SyiWS__MX/SyiWS__MX.mp4.whisperx.json,1,keep,did say this,JH,2026-07-22T23:52:26.459Z
+SS-b8fcbf089533,session_20260717-205351_w0hvdqHSM/SyiWS__MX/SyiWS__MX.mp4.whisperx.json,2,keep,did say this,JH,2026-07-22T23:52:29.065Z
+SS-4ad812708ea8,session_20260717-205351_w0hvdqHSM/SyiWS__MX/SyiWS__MX.mp4.whisperx.json,3,keep,did say this,JH,2026-07-22T23:52:38.638Z
+SS-d700660bcf26,session_20260717-205351_w0hvdqHSM/SyiWS__MX/SyiWS__MX.mp4.whisperx.json,4,keep,did say this,JH,2026-07-22T23:52:52.318Z
+SS-2709cbc60ef9,session_20260717-205351_w0hvdqHSM/SyiWS__MX/SyiWS__MX.mp4.whisperx.json,5,keep,did say this,JH,2026-07-22T23:53:04.978Z
+SS-d1bdb36a7a29,session_20260717-203122_3QkrtpWXj/fG7ZMA7oM/fG7ZMA7oM.mp4.whisperx.json,0,remove,no speech,JH,2026-07-22T23:53:22.436Z
+SS-5543bedba456,session_20260717-203122_3QkrtpWXj/fG7ZMA7oM/fG7ZMA7oM.mp4.whisperx.json,1,keep,did say this,JH,2026-07-22T23:53:35.724Z
+SS-47f25fa61267,session_20260717-203122_3QkrtpWXj/fG7ZMA7oM/fG7ZMA7oM.mp4.whisperx.json,2,keep,did say this,JH,2026-07-22T23:53:39.442Z
+SS-b7214b955391,session_20260717-203122_3QkrtpWXj/fG7ZMA7oM/fG7ZMA7oM.mp4.whisperx.json,3,remove,"unclear speech, decide to remove",JH,2026-07-23T00:10:23.997Z
+SS-cf6c1fd82682,session_20260717-203122_3QkrtpWXj/fG7ZMA7oM/fG7ZMA7oM.mp4.whisperx.json,6,keep,did say this,JH,2026-07-22T23:54:20.831Z
+SS-6594ffe350c8,session_20260717-203122_3QkrtpWXj/fG7ZMA7oM/fG7ZMA7oM.mp4.whisperx.json,7,keep,did say this,JH,2026-07-22T23:54:30.213Z
+SS-9480f08afd18,session_20260717-203122_3QkrtpWXj/fG7ZMA7oM/fG7ZMA7oM.mp4.whisperx.json,11,keep,"said ""Oh shoot""",JH,2026-07-22T23:54:59.849Z
+SS-40fbb2edef07,session_20260717-192435_TeDJgLdXM/sucoC_D4T/sucoC_D4T.mp4.whisperx.json,4,remove,background noise,JH,2026-07-22T23:55:35.560Z
+SS-b6cf603bf6cd,session_20260717-192435_TeDJgLdXM/sucoC_D4T/sucoC_D4T.mp4.whisperx.json,5,remove,background noise,JH,2026-07-22T23:55:57.150Z
+SS-374643bea291,session_20260717-192435_TeDJgLdXM/sucoC_D4T/sucoC_D4T.mp4.whisperx.json,6,keep,did say this,JH,2026-07-22T23:56:03.082Z
+SS-e70988b1854d,session_20260717-192435_TeDJgLdXM/sucoC_D4T/sucoC_D4T.mp4.whisperx.json,7,remove,"baby crying, said ""this steak..."", probably self-talk, decide to remove",JH,2026-07-22T23:56:59.359Z
+SS-fe22d0e20e14,session_20260717-192435_TeDJgLdXM/sucoC_D4T/sucoC_D4T.mp4.whisperx.json,8,remove,The reviewer heard an incomplete steak-related utterance rather than 'Let's take this one.'; baby noise and uncertain wording make the stored transcript unsafe to retain or silently rewrite.,Codex-assisted review,2026-07-23T00:13:39Z
+SS-6f03c61bb420,session_20260717-192435_TeDJgLdXM/sucoC_D4T/sucoC_D4T.mp4.whisperx.json,12,remove,"The stored 'I'm not the stakes.' is unclear and likely inaccurate; the reviewer noted baby crying and possible self-talk, with no reliable replacement wording.",Codex-assisted review,2026-07-23T00:13:39Z
+SS-6cd94af84db2,session_20260717-192435_TeDJgLdXM/sucoC_D4T/sucoC_D4T.mp4.whisperx.json,13,remove,"The reviewer clearly heard 'You may get the steak.', not 'You may guess the stakes.'; remove the inaccurate source row and record the proposed wording separately rather than silently rewriting it.",Codex-assisted review,2026-07-23T00:13:39Z
+SS-49679b9ff9bf,session_20260717-181610_1kbM_bzLq/u043EQUh6/u043EQUh6.mp4.whisperx.json,0,keep,did say this,JH,2026-07-22T23:59:31.845Z
+SS-d8c1b4f3c7e3,session_20260717-181610_1kbM_bzLq/u043EQUh6/u043EQUh6.mp4.whisperx.json,1,keep,did say this,JH,2026-07-22T23:59:39.261Z
+SS-7844e285fd7d,session_20260717-181610_1kbM_bzLq/u043EQUh6/u043EQUh6.mp4.whisperx.json,2,keep,did say this,JH,2026-07-22T23:59:48.011Z
+SS-4f1e9d3b8d5a,session_20260717-181610_1kbM_bzLq/u043EQUh6/u043EQUh6.mp4.whisperx.json,3,keep,did say this,JH,2026-07-22T23:59:54.965Z
+SS-ff4dcb41a0e0,session_20260717-181610_1kbM_bzLq/u043EQUh6/u043EQUh6.mp4.whisperx.json,4,keep,did say this,JH,2026-07-23T00:00:08.687Z
+SS-0aa9b67dd6a3,session_20260717-181610_1kbM_bzLq/u043EQUh6/u043EQUh6.mp4.whisperx.json,5,keep,did say this,JH,2026-07-23T00:00:20.443Z
+SS-7f3321ed1d61,session_20260717-181610_1kbM_bzLq/u043EQUh6/u043EQUh6.mp4.whisperx.json,6,keep,did say this,JH,2026-07-23T00:00:36.383Z
+SS-6f65af7a3da6,session_20260717-181610_1kbM_bzLq/u043EQUh6/u043EQUh6.mp4.whisperx.json,7,keep,did say this,JH,2026-07-23T00:00:59.872Z
+SS-18f95ef99b1e,session_20260717-211838_VR0MaNxeI/Zm7cC1km-/Zm7cC1km-.mp4.whisperx.json,0,remove,"unclear speech, maybe not related, decide to remove",JH,2026-07-23T00:01:39.798Z
+SS-e23e38983e10,session_20260717-211838_VR0MaNxeI/Zm7cC1km-/Zm7cC1km-.mp4.whisperx.json,1,remove,"did say this, but talking to other people not in the game",JH,2026-07-23T00:06:22.552Z
+SS-be69e9cdeba9,session_20260717-211838_VR0MaNxeI/Zm7cC1km-/Zm7cC1km-.mp4.whisperx.json,2,remove,"did say this, but talking to other people not in the game",JH,2026-07-23T00:06:23.142Z
+SS-1acd015e661c,session_20260717-211838_VR0MaNxeI/Zm7cC1km-/Zm7cC1km-.mp4.whisperx.json,4,remove,"did say this, but talking to other people not in the game",JH,2026-07-23T00:06:24.022Z
+SS-54f79455ffa7,session_20260717-211838_VR0MaNxeI/Zm7cC1km-/Zm7cC1km-.mp4.whisperx.json,35,remove,"did say this, but talking to other people not in the game",JH,2026-07-23T00:03:29.422Z
+SS-24fb278a5661,session_20260717-211838_VR0MaNxeI/Zm7cC1km-/Zm7cC1km-.mp4.whisperx.json,36,remove,"did say this, but talking to other people not in the game",JH,2026-07-23T00:06:24.774Z
+SS-816b4ecb90f9,session_20260717-211838_VR0MaNxeI/Zm7cC1km-/Zm7cC1km-.mp4.whisperx.json,37,remove,"did say this, but talking to other people not in the game",JH,2026-07-23T00:06:25.426Z
+SS-9d0d2167ced4,session_20260717-211838_VR0MaNxeI/Zm7cC1km-/Zm7cC1km-.mp4.whisperx.json,38,remove,"did say this, but talking to other people not in the game",JH,2026-07-23T00:06:27.000Z
+SS-bd9013f876a6,session_20260717-211838_VR0MaNxeI/Zm7cC1km-/Zm7cC1km-.mp4.whisperx.json,39,remove,background noise,JH,2026-07-22T23:35:55.383Z

@@ -1,0 +1,73 @@
+{
+  "analysis": "combined_team_proficiency_performance",
+  "bootstrapReplicatesRequested": 20000,
+  "bootstrapReplicatesSuccessful": 20000,
+  "counts": {
+    "descriptiveTaskRows": 171,
+    "mainTaskRows": 114,
+    "participants": 228,
+    "rooms": 57
+  },
+  "createdBy": "/home/jindanhuang/Documents/github_repos/hri-muse-data-analysis/scripts/analyze_combined_team_proficiency_performance.py",
+  "defaultReproductionCommand": "python3 scripts/analyze_combined_team_proficiency_performance.py --overwrite",
+  "descriptiveGrids": [
+    4,
+    5,
+    6
+  ],
+  "excludedRooms": [
+    "JM7dHcNmL"
+  ],
+  "inputs": [
+    {
+      "cohort": "0717",
+      "path": "datafiles/participant_exports0717final/retained_30_room_proficiency_mapping.csv",
+      "role": "proficiency",
+      "sha256": "badfaa66407badbafcb4f6e3cdfe1fd1f76fa5b5fe960f416cb386d47b6d2c00"
+    },
+    {
+      "cohort": "0717",
+      "path": "datafiles/participant_exports0717final/game_scores_main.csv",
+      "role": "performance",
+      "sha256": "63c521026980035437c102bd5a46d3ecb07ffc254a066685d13b12b7df3bd374"
+    },
+    {
+      "cohort": "0723",
+      "path": "outputs/participant_exports0723_validation/proficiency_mapping/retained_28_room_proficiency_mapping.csv",
+      "role": "proficiency",
+      "sha256": "63ab77dc107df1a7770d033a81f83326280793c5ce1401f7180cb7debb0d8d82"
+    },
+    {
+      "cohort": "0723",
+      "path": "datafiles/participant_exports0723final/game_scores_main.csv",
+      "role": "performance",
+      "sha256": "71b2a52ea3f6e5592d9e70d6f6a4278785d2141c0332971e5c5283296e90c6f8"
+    }
+  ],
+  "invocation": "python3 scripts/analyze_combined_team_proficiency_performance.py --overwrite",
+  "modelConventions": {
+    "bootstrap": "rooms within cohort x task-sequence strata",
+    "mixedFixedEffectDf": "simple conservative number of rooms minus number of fixed parameters; not Satterthwaite/Kenward-Roger",
+    "mixedModel": "Gaussian random intercept, exact REML via scipy.optimize",
+    "orderModeration": "HC3 room-average sequence interactions; paired HC3 later-minus-earlier grid/position decomposition; room-clustered CR1 and random-intercept saturated crossover with nine sequence/grid/position interactions; within-grid standardized-outcome sensitivity",
+    "primaryCovariance": "HC3",
+    "taskOrder": "26 Grid 4-then-5 rooms and 31 Grid 5-then-4 rooms; timestamp sequence validated for every retained room",
+    "teamSd": "sample SD, ddof=1"
+  },
+  "packageVersions": {
+    "matplotlib": "3.5.1",
+    "numpy": "1.21.5",
+    "pandas": "1.3.5",
+    "scipy": "1.8.0"
+  },
+  "pairedOrderBootstrapReplicatesSuccessful": 20000,
+  "permutationReplicates": 20000,
+  "platform": "Linux-6.8.0-90-generic-x86_64-with-glibc2.35",
+  "primaryGrids": [
+    4,
+    5
+  ],
+  "pythonVersion": "3.10.12",
+  "scriptSha256": "8e789b3bfe780cd9d41034ef9fdb229897d2ff8d85688e6ffd7052c02078bf48",
+  "seed": 20260726
+}

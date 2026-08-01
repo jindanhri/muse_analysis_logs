@@ -1,0 +1,7 @@
+model,term,estimand,requestedReplicates,successfulReplicates,bootstrapMean,bootstrapStandardError,percentileCi95Low,percentileCi95High,proportionPositive,resampling
+paired_later_minus_earlier_decomposition,zTeamMeanProficiency,later-minus-earlier mean slope,20000,20000,-20.32749828,16.61142027,-50.32491219,16.58276753,0.107,rooms within cohort x task-sequence strata
+paired_later_minus_earlier_decomposition,zTeamSdProficiency,later-minus-earlier SD slope,20000,20000,8.437046253,12.76530267,-16.9950265,33.94236165,0.7587,rooms within cohort x task-sequence strata
+paired_later_minus_earlier_decomposition,meanBySdInteraction,later-minus-earlier mean-by-SD slope,20000,20000,-5.645302608,13.62289018,-29.97554061,23.74748308,0.30705,rooms within cohort x task-sequence strata
+paired_later_minus_earlier_decomposition,meanBySequenceOrientation,grid-5-minus-grid-4 mean slope,20000,20000,-13.23157033,16.42935072,-46.33221589,21.62154989,0.18235,rooms within cohort x task-sequence strata
+paired_later_minus_earlier_decomposition,sdBySequenceOrientation,grid-5-minus-grid-4 SD slope,20000,20000,-19.52453758,12.71229242,-43.31724883,7.745005664,0.06655,rooms within cohort x task-sequence strata
+paired_later_minus_earlier_decomposition,meanSdBySequenceOrientation,grid-5-minus-grid-4 mean-by-SD slope,20000,20000,-0.9746692542,13.64240421,-25.11773339,29.1310262,0.4327,rooms within cohort x task-sequence strata

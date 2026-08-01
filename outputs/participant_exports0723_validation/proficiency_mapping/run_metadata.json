@@ -1,0 +1,30 @@
+{
+  "counts": {
+    "multipleAttemptParticipants": 5,
+    "multipleAttemptRooms": 4,
+    "order1Rooms": 15,
+    "order2Rooms": 13,
+    "players": 112,
+    "rooms": 28,
+    "shortSelectedAttempts": 0,
+    "uniqueParticipants": 112
+  },
+  "generatedAtUtc": "2026-07-25T02:17:59.279886+00:00",
+  "minimumFullScreeningDurationMs": 120000,
+  "python": "3.10.12",
+  "selectionRule": "latest screening score timestamp <= room taskStartTime",
+  "sourceFiles": [
+    {
+      "path": "outputs/participant_exports0723_validation/postsurvey_audit/remaining_primary_task_orders.csv",
+      "sha256": "24bf6e6042f67c9da5995824b7231662c0ba31d38f5959520ad654056f0c6438"
+    },
+    {
+      "path": "datafiles/participant_exports0723final/actual_players_by_room.csv",
+      "sha256": "c13ff57647e5991d60afbe655cb405d6fcb3c0a6446a91caff57552b7e7141d9"
+    },
+    {
+      "path": "datafiles/participant_exports0723final/game_scores_screening.csv",
+      "sha256": "6fc84adc876d0749141e772708d0e91835e00adaedf184f3b37cf27864f48b62"
+    }
+  ]
+}

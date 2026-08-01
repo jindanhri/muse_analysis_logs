@@ -1,0 +1,52 @@
+{
+  "analysisScript": "scripts/analyze_proficiency_gap.py",
+  "analysisScriptSha256": "628c97fcad43bba8aecc0b09c99981898379e0e39220d38276a012bdf20eff93",
+  "bootstrapRepetitions": 20000,
+  "commandLine": [
+    "scripts/analyze_proficiency_gap.py",
+    "--exclude-room",
+    "JM7dHcNmL",
+    "--overwrite"
+  ],
+  "excludedRooms": [
+    "JM7dHcNmL"
+  ],
+  "inputFiles": {
+    "mapping": {
+      "path": "datafiles/participant_exports0717final/retained_30_room_proficiency_mapping.csv",
+      "sha256": "badfaa66407badbafcb4f6e3cdfe1fd1f76fa5b5fe960f416cb386d47b6d2c00"
+    },
+    "performance": {
+      "path": "datafiles/participant_exports0717final/game_scores_main.csv",
+      "sha256": "63c521026980035437c102bd5a46d3ecb07ffc254a066685d13b12b7df3bd374"
+    },
+    "players": {
+      "path": "datafiles/participant_exports0717final/actual_players_by_room.csv",
+      "sha256": "af726b7e5526334e09b4497c33f1ea534ab9063af66637611e3fbe554296d5dc"
+    },
+    "screening": {
+      "path": "datafiles/participant_exports0717final/game_scores_screening.csv",
+      "sha256": "888309bd62a9465f05ba86dc0c976a229cf94772d0e0ba82437758f34dc61ace"
+    },
+    "task_events": {
+      "path": "datafiles/participant_exports0717final/task_events.csv",
+      "sha256": "e17fb80540cb15e0ca491d8dc2f584358da262b588342fc94210dcd0ffd57c23"
+    }
+  },
+  "matplotlibVersion": "3.5.1",
+  "numpyVersion": "1.21.5",
+  "pythonVersion": "3.10.12",
+  "randomSeed": 20260721,
+  "rawInputsModified": false,
+  "retainedRoomsWithPriorExposure": [
+    "GRnOcCOTe",
+    "VR0MaNxeI",
+    "ZrvdjDrOf",
+    "m5GY9IZQ_"
+  ],
+  "scipyVersion": "1.8.0",
+  "scoreDurationAllowedDeltaMs": [
+    0,
+    1
+  ]
+}

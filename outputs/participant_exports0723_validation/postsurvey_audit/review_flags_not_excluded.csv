@@ -1,0 +1,9 @@
+roomId,participantId,flagCategory,primaryDecision,surveyEvidence,decisionRationale
+fSD0GoXhr,6a24be9d69598e2374765985,protocol_nonparticipation_candidate,retain_and_test_as_sensitivity,Teammate reported that Bear did almost/absolutely nothing.,"Objective gap exceeds 300 s, but the player scored 0 in screening; automatic exclusion could condition on proficiency."
+XBWT3SP6u,69fcce84d48d3926173b5b64,possible_core_control_failure,retain_and_test_as_sensitivity,Participant reported being unable to pick up items or chop and suspected a nonworking player.,"All four moved throughout both tasks; affected player also scored 0 in screening, so technical failure and low proficiency cannot be separated."
+T5rgzmUBY,6990045689cf6bafc0d83c99,control_difficulty_possible_user_error,retain,Participant reported difficulty picking up food and explicitly considered user error.,Behavior is continuous with a screening score of 0; do not exclude measured low proficiency.
+UlrRepXO_,5d093f05c79e5a0016796b18,self_reported_severe_lag,retain,Participant reported that the game was very laggy.,Movement was continuous and substantial throughout both tasks.
+1ISDT166k,664e835c732628231a08fff5,mild_lag,retain,Participant described the game as a bit laggy.,No corroborating participation failure.
+OqWzxt3pU,5fd6dd92bd1eb165c677833c,mild_glitch_or_lag,retain,Controls were described as a little glitchy/laggy.,All four remained active across both tasks.
+SyI-6emLi,662c0114735b9f2e17f0a8be,minor_lag_or_microphone_concern,retain,Participant described slight lag and an uncertain microphone issue.,The participant called the lag minor and all players were active.
+fuphCpn-4,6a036a0e15a20dd5d24965af,missing_postsurvey_only,retain,One assigned participant has no post-survey.,That participant moved throughout both intended tasks.

@@ -1,0 +1,37 @@
+{
+  "analysis": "paired_grid4_grid5_comparison",
+  "analysisVersion": "1.0.0",
+  "command": "python3 scripts/compare_grid_scores.py --overwrite",
+  "dataDirectory": "datafiles/participant_exports0717final",
+  "outputDirectory": "outputs/grid_score_comparison",
+  "excludedRooms": [
+    "JM7dHcNmL"
+  ],
+  "expectedRoomCount": 29,
+  "observedRoomCount": 29,
+  "uniqueParticipantCount": 116,
+  "taskOrderCounts": {
+    "4_to_5": 13,
+    "5_to_4": 16
+  },
+  "seed": 20260723,
+  "twoSidedTests": true,
+  "inputFiles": {
+    "retainedRoomMapping": {
+      "path": "datafiles/participant_exports0717final/retained_30_room_proficiency_mapping.csv",
+      "sha256": "badfaa66407badbafcb4f6e3cdfe1fd1f76fa5b5fe960f416cb386d47b6d2c00"
+    },
+    "performanceScores": {
+      "path": "datafiles/participant_exports0717final/game_scores_main.csv",
+      "sha256": "63c521026980035437c102bd5a46d3ecb07ffc254a066685d13b12b7df3bd374"
+    }
+  },
+  "software": {
+    "python": "3.10.12",
+    "numpy": "1.21.5",
+    "scipy": "1.8.0",
+    "matplotlib": "3.5.1",
+    "platform": "Linux-6.8.0-90-generic-x86_64-with-glibc2.35"
+  },
+  "rawInputsModified": false
+}

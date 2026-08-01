@@ -1,0 +1,152 @@
+analysisFamily,model,sample,outcome,term,estimate,standardError,ci95Low,ci95High,pValue,covarianceType,nObservations,degreesFreedom
+room_level_HC3,unadjusted_mean,57 pooled rooms,mean grid-4/grid-5 score,Intercept,790.877193,18.25860961,754.2861217,827.4682643,3.431349309e-44,HC3,57,55
+room_level_HC3,unadjusted_mean,57 pooled rooms,mean grid-4/grid-5 score,zTeamMeanProficiency,145.8769603,17.39658721,111.0134205,180.7405001,2.062620281e-11,HC3,57,55
+room_level_HC3,unadjusted_sd,57 pooled rooms,mean grid-4/grid-5 score,Intercept,790.877193,25.47038295,739.8334049,841.920981,1.495400486e-36,HC3,57,55
+room_level_HC3,unadjusted_sd,57 pooled rooms,mean grid-4/grid-5 score,zTeamSdProficiency,64.44756268,24.04085777,16.26860712,112.6265182,0.009675389893,HC3,57,55
+room_level_HC3,mean_only_adjusted,57 pooled rooms,mean grid-4/grid-5 score,Intercept,782.9387114,31.1015882,720.5568255,845.3205973,3.74418423e-31,HC3,57,53
+room_level_HC3,mean_only_adjusted,57 pooled rooms,mean grid-4/grid-5 score,zTeamMeanProficiency,143.3183318,18.30083505,106.6115052,180.0251584,2.082771421e-10,HC3,57,53
+room_level_HC3,mean_only_adjusted,57 pooled rooms,mean grid-4/grid-5 score,cohort0723,-23.86320603,37.90462832,-99.89026242,52.16385037,0.5316876789,HC3,57,53
+room_level_HC3,mean_only_adjusted,57 pooled rooms,mean grid-4/grid-5 score,sequence5Then4,36.15042646,38.01530836,-40.09862599,112.3994789,0.3459494133,HC3,57,53
+room_level_HC3,sd_only_adjusted,57 pooled rooms,mean grid-4/grid-5 score,Intercept,741.8902032,43.62746659,654.3845869,829.3958196,4.060931537e-23,HC3,57,53
+room_level_HC3,sd_only_adjusted,57 pooled rooms,mean grid-4/grid-5 score,zTeamSdProficiency,58.76701892,25.36800872,7.885237058,109.6488008,0.02442371171,HC3,57,53
+room_level_HC3,sd_only_adjusted,57 pooled rooms,mean grid-4/grid-5 score,cohort0723,15.77280133,52.24910309,-89.02562785,120.5712305,0.7639272534,HC3,57,53
+room_level_HC3,sd_only_adjusted,57 pooled rooms,mean grid-4/grid-5 score,sequence5Then4,75.82645092,53.55430352,-31.58987881,183.2427807,0.1626608631,HC3,57,53
+room_level_HC3,additive_primary,57 pooled rooms,mean grid-4/grid-5 score,Intercept,783.2020519,31.68071333,719.6300498,846.774054,2.055150824e-30,HC3,57,52
+room_level_HC3,additive_primary,57 pooled rooms,mean grid-4/grid-5 score,zTeamMeanProficiency,145.5450084,17.88552045,109.6550859,181.4349308,7.721126813e-11,HC3,57,52
+room_level_HC3,additive_primary,57 pooled rooms,mean grid-4/grid-5 score,zTeamSdProficiency,-4.998497844,17.08016065,-39.27234761,29.27535192,0.7709547861,HC3,57,52
+room_level_HC3,additive_primary,57 pooled rooms,mean grid-4/grid-5 score,cohort0723,-25.22321091,39.34867964,-104.1821131,53.73569131,0.5243262174,HC3,57,52
+room_level_HC3,additive_primary,57 pooled rooms,mean grid-4/grid-5 score,sequence5Then4,36.89461119,38.19805025,-39.75538423,113.5446066,0.3385765775,HC3,57,52
+room_level_HC3,interaction_secondary,57 pooled rooms,mean grid-4/grid-5 score,Intercept,794.2146485,35.20131097,723.545068,864.884229,3.382613002e-28,HC3,57,51
+room_level_HC3,interaction_secondary,57 pooled rooms,mean grid-4/grid-5 score,zTeamMeanProficiency,141.8501275,18.76287585,104.1820825,179.5181725,7.116192762e-10,HC3,57,51
+room_level_HC3,interaction_secondary,57 pooled rooms,mean grid-4/grid-5 score,zTeamSdProficiency,-3.253368498,19.17269084,-41.74415141,35.23741442,0.8659271113,HC3,57,51
+room_level_HC3,interaction_secondary,57 pooled rooms,mean grid-4/grid-5 score,meanBySdInteraction,-17.90450585,20.38201972,-58.82311779,23.0141061,0.3838216473,HC3,57,51
+room_level_HC3,interaction_secondary,57 pooled rooms,mean grid-4/grid-5 score,cohort0723,-29.45015188,41.46892215,-112.7024869,53.80218311,0.4808310717,HC3,57,51
+room_level_HC3,interaction_secondary,57 pooled rooms,mean grid-4/grid-5 score,sequence5Then4,34.93322156,38.90920594,-43.18026873,113.0467118,0.3735038792,HC3,57,51
+cohort_replication_HC3,cohort_0717_additive,29 0717 rooms,mean grid-4/grid-5 score,Intercept,815.9238657,39.65907165,734.2444787,897.6032527,3.468864068e-17,HC3,29,25
+cohort_replication_HC3,cohort_0717_additive,29 0717 rooms,mean grid-4/grid-5 score,zTeamMeanProficiency,131.7639634,48.90339714,31.04553167,232.4823952,0.01241890136,HC3,29,25
+cohort_replication_HC3,cohort_0717_additive,29 0717 rooms,mean grid-4/grid-5 score,zTeamSdProficiency,0.2418061026,40.84237506,-83.87463991,84.35825212,0.9953231666,HC3,29,25
+cohort_replication_HC3,cohort_0717_additive,29 0717 rooms,mean grid-4/grid-5 score,sequence5Then4,-25.68413263,58.07247834,-145.2866406,93.91837537,0.6620913308,HC3,29,25
+cohort_replication_HC3,cohort_0723_additive,28 0723 rooms,mean grid-4/grid-5 score,Intercept,723.5241157,40.21659792,640.5211371,806.5270943,1.950838393e-15,HC3,28,24
+cohort_replication_HC3,cohort_0723_additive,28 0723 rooms,mean grid-4/grid-5 score,zTeamMeanProficiency,140.6349338,21.87877419,95.47936323,185.7905044,1.201272546e-06,HC3,28,24
+cohort_replication_HC3,cohort_0723_additive,28 0723 rooms,mean grid-4/grid-5 score,zTeamSdProficiency,-0.5035355481,24.63402325,-51.34566069,50.33858959,0.9838608464,HC3,28,24
+cohort_replication_HC3,cohort_0723_additive,28 0723 rooms,mean grid-4/grid-5 score,sequence5Then4,102.9209392,48.17614568,3.490261434,202.351617,0.04305196835,HC3,28,24
+grid_specific_HC3,grid4_interaction,57 pooled rooms,grid-4 score,Intercept,806.9835553,36.93050359,732.8424757,881.1246348,1.489077028e-27,HC3,57,51
+grid_specific_HC3,grid4_interaction,57 pooled rooms,grid-4 score,zTeamMeanProficiency,144.7191122,23.60759207,97.32489356,192.1133309,1.281681616e-07,HC3,57,51
+grid_specific_HC3,grid4_interaction,57 pooled rooms,grid-4 score,zTeamSdProficiency,9.499714978,22.26545008,-35.20004119,54.19947115,0.6714246964,HC3,57,51
+grid_specific_HC3,grid4_interaction,57 pooled rooms,grid-4 score,meanBySdInteraction,-13.16338958,22.25930051,-57.85079998,31.52402081,0.5568875393,HC3,57,51
+grid_specific_HC3,grid4_interaction,57 pooled rooms,grid-4 score,cohort0723,-18.25882283,46.07360682,-110.755448,74.23780236,0.6935393645,HC3,57,51
+grid_specific_HC3,grid4_interaction,57 pooled rooms,grid-4 score,secondMainTaskForGrid,121.7085823,44.00328282,33.36830592,210.0488586,0.007885473544,HC3,57,51
+grid_specific_HC3,grid5_interaction,57 pooled rooms,grid-5 score,Intercept,729.6036026,34.50586529,660.3301875,798.8770177,6.767061064e-27,HC3,57,51
+grid_specific_HC3,grid5_interaction,57 pooled rooms,grid-5 score,zTeamMeanProficiency,138.9811428,16.058601,106.7421561,171.2201295,1.398108976e-11,HC3,57,51
+grid_specific_HC3,grid5_interaction,57 pooled rooms,grid-5 score,zTeamSdProficiency,-16.00645197,17.18729414,-50.51138471,18.49848076,0.356088427,HC3,57,51
+grid_specific_HC3,grid5_interaction,57 pooled rooms,grid-5 score,meanBySdInteraction,-22.64562211,20.23894224,-63.27699404,17.98574983,0.2684195972,HC3,57,51
+grid_specific_HC3,grid5_interaction,57 pooled rooms,grid-5 score,cohort0723,-40.64148093,38.92468816,-118.7860531,37.50309119,0.3013604941,HC3,57,51
+grid_specific_HC3,grid5_interaction,57 pooled rooms,grid-5 score,secondMainTaskForGrid,51.84213913,36.27170981,-20.97635672,124.660635,0.1590231345,HC3,57,51
+paired_grid_difference_HC3,paired_grid_slope_heterogeneity,57 pooled paired rooms,grid-4 minus grid-5 score,Intercept,25.53781352,15.96466874,-6.5125963,57.58822335,0.1158546332,HC3,57,51
+paired_grid_difference_HC3,paired_grid_slope_heterogeneity,57 pooled paired rooms,grid-4 minus grid-5 score,zTeamMeanProficiency,5.737969358,14.90678029,-24.18864078,35.6645795,0.7018947546,HC3,57,51
+paired_grid_difference_HC3,paired_grid_slope_heterogeneity,57 pooled paired rooms,grid-4 minus grid-5 score,zTeamSdProficiency,25.50616695,10.58009444,4.265741086,46.74659282,0.01956116005,HC3,57,51
+paired_grid_difference_HC3,paired_grid_slope_heterogeneity,57 pooled paired rooms,grid-4 minus grid-5 score,meanBySdInteraction,9.482232523,12.18505534,-14.98028679,33.94475183,0.4400551687,HC3,57,51
+paired_grid_difference_HC3,paired_grid_slope_heterogeneity,57 pooled paired rooms,grid-4 minus grid-5 score,cohort0723,22.38265811,19.92815016,-17.62477268,62.3900889,0.2666257243,HC3,57,51
+paired_grid_difference_HC3,paired_grid_slope_heterogeneity,57 pooled paired rooms,grid-4 minus grid-5 score,sequence5Then4,173.5507214,21.16946938,131.0512383,216.0502045,7.128368387e-11,HC3,57,51
+cohort_heterogeneity_HC3,cohort_slope_heterogeneity,57 pooled rooms,mean grid-4/grid-5 score,Intercept,783.8112873,35.30433623,712.9004412,854.7221334,1.50138004e-27,HC3,57,50
+cohort_heterogeneity_HC3,cohort_slope_heterogeneity,57 pooled rooms,mean grid-4/grid-5 score,zTeamMeanProficiency,137.7518196,49.81837651,37.6886656,237.8149736,0.007950178855,HC3,57,50
+cohort_heterogeneity_HC3,cohort_slope_heterogeneity,57 pooled rooms,mean grid-4/grid-5 score,zTeamSdProficiency,-8.34842943,40.88712191,-90.4726306,73.77577174,0.8390398223,HC3,57,50
+cohort_heterogeneity_HC3,cohort_slope_heterogeneity,57 pooled rooms,mean grid-4/grid-5 score,cohort0723,-24.49405172,41.48723486,-107.8236152,58.8355118,0.5575818913,HC3,57,50
+cohort_heterogeneity_HC3,cohort_slope_heterogeneity,57 pooled rooms,mean grid-4/grid-5 score,sequence5Then4,34.99481899,38.93758345,-43.21361897,113.2032569,0.3730982554,HC3,57,50
+cohort_heterogeneity_HC3,cohort_slope_heterogeneity,57 pooled rooms,mean grid-4/grid-5 score,meanByCohort,11.87941417,53.91679062,-96.41564679,120.1744751,0.8265123711,HC3,57,50
+cohort_heterogeneity_HC3,cohort_slope_heterogeneity,57 pooled rooms,mean grid-4/grid-5 score,sdByCohort,10.96672534,48.84627349,-87.14390226,109.0773529,0.8232715129,HC3,57,50
+order_sequence_moderation_HC3,sequence_moderated_additive,57 pooled rooms,mean grid-4/grid-5 score,Intercept,785.2684315,32.84999541,719.287274,851.249589,5.095126664e-29,HC3,57,50
+order_sequence_moderation_HC3,sequence_moderated_additive,57 pooled rooms,mean grid-4/grid-5 score,zTeamMeanProficiency,183.0907718,48.06367139,86.55204681,279.6294969,0.0003823320123,HC3,57,50
+order_sequence_moderation_HC3,sequence_moderated_additive,57 pooled rooms,mean grid-4/grid-5 score,zTeamSdProficiency,-26.62267003,31.08526401,-89.05926023,35.81392017,0.3958404016,HC3,57,50
+order_sequence_moderation_HC3,sequence_moderated_additive,57 pooled rooms,mean grid-4/grid-5 score,cohort0723,-20.5085315,39.19508681,-99.23418017,58.21711717,0.6031168983,HC3,57,50
+order_sequence_moderation_HC3,sequence_moderated_additive,57 pooled rooms,mean grid-4/grid-5 score,sequence5Then4,33.59428599,39.00011968,-44.73975967,111.9283316,0.3931359001,HC3,57,50
+order_sequence_moderation_HC3,sequence_moderated_additive,57 pooled rooms,mean grid-4/grid-5 score,meanBySequence,-48.70025671,50.05799057,-149.2446897,51.84417627,0.3352978079,HC3,57,50
+order_sequence_moderation_HC3,sequence_moderated_additive,57 pooled rooms,mean grid-4/grid-5 score,sdBySequence,28.40686999,37.90903179,-47.73566115,104.5494011,0.4571616312,HC3,57,50
+order_sequence_moderation_HC3,sequence_moderated_mean_sd_interaction,57 pooled rooms,mean grid-4/grid-5 score,Intercept,822.2334302,35.45553383,750.9453017,893.5215588,1.001437473e-27,HC3,57,48
+order_sequence_moderation_HC3,sequence_moderated_mean_sd_interaction,57 pooled rooms,mean grid-4/grid-5 score,zTeamMeanProficiency,215.4348739,55.50916033,103.8262269,327.0435209,0.0003168744277,HC3,57,48
+order_sequence_moderation_HC3,sequence_moderated_mean_sd_interaction,57 pooled rooms,mean grid-4/grid-5 score,zTeamSdProficiency,-49.45878606,28.58015107,-106.9230311,8.005458981,0.08996084076,HC3,57,48
+order_sequence_moderation_HC3,sequence_moderated_mean_sd_interaction,57 pooled rooms,mean grid-4/grid-5 score,meanBySdInteraction,-62.82131762,48.72964055,-160.7988265,35.15619125,0.203513391,HC3,57,48
+order_sequence_moderation_HC3,sequence_moderated_mean_sd_interaction,57 pooled rooms,mean grid-4/grid-5 score,cohort0723,-22.36014271,41.19220162,-105.1826149,60.46232949,0.5897623456,HC3,57,48
+order_sequence_moderation_HC3,sequence_moderated_mean_sd_interaction,57 pooled rooms,mean grid-4/grid-5 score,sequence5Then4,2.922010457,40.67391502,-78.85837669,84.70239761,0.9430278166,HC3,57,48
+order_sequence_moderation_HC3,sequence_moderated_mean_sd_interaction,57 pooled rooms,mean grid-4/grid-5 score,meanBySequence,-86.58361258,59.03614733,-205.2837422,32.11651704,0.1490008155,HC3,57,48
+order_sequence_moderation_HC3,sequence_moderated_mean_sd_interaction,57 pooled rooms,mean grid-4/grid-5 score,sdBySequence,54.84697941,39.04029216,-23.64878884,133.3427477,0.1664953669,HC3,57,48
+order_sequence_moderation_HC3,sequence_moderated_mean_sd_interaction,57 pooled rooms,mean grid-4/grid-5 score,meanSdBySequence,49.45762079,55.78413459,-62.70389898,161.6191406,0.3797206187,HC3,57,48
+order_sequence_moderation_HC3,sequence_moderated_with_cohort_sequence_block,57 pooled rooms,mean grid-4/grid-5 score,Intercept,855.9228932,40.43480612,774.5785557,937.2672307,1.13156759e-25,HC3,57,47
+order_sequence_moderation_HC3,sequence_moderated_with_cohort_sequence_block,57 pooled rooms,mean grid-4/grid-5 score,zTeamMeanProficiency,212.0914496,48.82292122,113.8724012,310.310498,7.415070026e-05,HC3,57,47
+order_sequence_moderation_HC3,sequence_moderated_with_cohort_sequence_block,57 pooled rooms,mean grid-4/grid-5 score,zTeamSdProficiency,-51.1238397,31.38902118,-114.2704052,12.02272579,0.1100584369,HC3,57,47
+order_sequence_moderation_HC3,sequence_moderated_with_cohort_sequence_block,57 pooled rooms,mean grid-4/grid-5 score,meanBySdInteraction,-62.63600967,41.0470521,-145.2120272,19.94000787,0.1337225958,HC3,57,47
+order_sequence_moderation_HC3,sequence_moderated_with_cohort_sequence_block,57 pooled rooms,mean grid-4/grid-5 score,cohort0723,-92.0337981,58.1080044,-208.9320245,24.86442834,0.1199365597,HC3,57,47
+order_sequence_moderation_HC3,sequence_moderated_with_cohort_sequence_block,57 pooled rooms,mean grid-4/grid-5 score,sequence5Then4,-63.4017787,61.75891425,-187.6446884,60.84113097,0.3098629736,HC3,57,47
+order_sequence_moderation_HC3,sequence_moderated_with_cohort_sequence_block,57 pooled rooms,mean grid-4/grid-5 score,cohortBySequence,134.2009339,79.92433887,-26.58609641,294.9879642,0.09976979005,HC3,57,47
+order_sequence_moderation_HC3,sequence_moderated_with_cohort_sequence_block,57 pooled rooms,mean grid-4/grid-5 score,meanBySequence,-89.52148741,53.59446282,-197.3396394,18.29666459,0.1014976479,HC3,57,47
+order_sequence_moderation_HC3,sequence_moderated_with_cohort_sequence_block,57 pooled rooms,mean grid-4/grid-5 score,sdBySequence,61.15647005,40.83787212,-20.99873165,143.3116717,0.1409383807,HC3,57,47
+order_sequence_moderation_HC3,sequence_moderated_with_cohort_sequence_block,57 pooled rooms,mean grid-4/grid-5 score,meanSdBySequence,54.37210864,48.42091936,-43.03821639,151.7824337,0.2671811509,HC3,57,47
+order_scale_sensitivity_HC3,sequence_moderation_grid_standardized_outcome,57 pooled rooms,mean within-grid-standardized Grid-4/Grid-5 score,Intercept,0.3537432297,0.1972121809,-0.04299650389,0.7504829632,0.07929287932,HC3,57,47
+order_scale_sensitivity_HC3,sequence_moderation_grid_standardized_outcome,57 pooled rooms,mean within-grid-standardized Grid-4/Grid-5 score,zTeamMeanProficiency,1.036278709,0.2384202167,0.5566391006,1.515918318,7.358925201e-05,HC3,57,47
+order_scale_sensitivity_HC3,sequence_moderation_grid_standardized_outcome,57 pooled rooms,mean within-grid-standardized Grid-4/Grid-5 score,zTeamSdProficiency,-0.2563895522,0.1538897509,-0.5659757982,0.0531966939,0.1023536407,HC3,57,47
+order_scale_sensitivity_HC3,sequence_moderation_grid_standardized_outcome,57 pooled rooms,mean within-grid-standardized Grid-4/Grid-5 score,meanBySdInteraction,-0.3133042646,0.1989964408,-0.7136334661,0.08702493685,0.1220982315,HC3,57,47
+order_scale_sensitivity_HC3,sequence_moderation_grid_standardized_outcome,57 pooled rooms,mean within-grid-standardized Grid-4/Grid-5 score,cohort0723,-0.4623248743,0.2832619392,-1.032174393,0.1075246439,0.1093317855,HC3,57,47
+order_scale_sensitivity_HC3,sequence_moderation_grid_standardized_outcome,57 pooled rooms,mean within-grid-standardized Grid-4/Grid-5 score,sequence5Then4,-0.3667529145,0.3010915097,-0.972470902,0.238965073,0.2292739992,HC3,57,47
+order_scale_sensitivity_HC3,sequence_moderation_grid_standardized_outcome,57 pooled rooms,mean within-grid-standardized Grid-4/Grid-5 score,cohortBySequence,0.6635962038,0.3903020596,-0.1215902607,1.448782668,0.09570038985,HC3,57,47
+order_scale_sensitivity_HC3,sequence_moderation_grid_standardized_outcome,57 pooled rooms,mean within-grid-standardized Grid-4/Grid-5 score,meanBySequence,-0.4280426198,0.260950136,-0.9530065796,0.09692133987,0.1076146413,HC3,57,47
+order_scale_sensitivity_HC3,sequence_moderation_grid_standardized_outcome,57 pooled rooms,mean within-grid-standardized Grid-4/Grid-5 score,sdBySequence,0.2967837792,0.1992960019,-0.1041480614,0.6977156198,0.143125163,HC3,57,47
+order_scale_sensitivity_HC3,sequence_moderation_grid_standardized_outcome,57 pooled rooms,mean within-grid-standardized Grid-4/Grid-5 score,meanSdBySequence,0.2736691901,0.235771327,-0.2006415397,0.7479799199,0.2516095094,HC3,57,47
+repeated_grid_CR1,repeated_grid_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,Intercept,812.0992639,34.52395567,742.9394701,881.2590576,1.046309907e-30,CR1,114,56
+repeated_grid_CR1,repeated_grid_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,zTeamMeanProficiency,141.8501275,16.1732757,109.4511631,174.249092,4.243511549e-12,CR1,114,56
+repeated_grid_CR1,repeated_grid_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,zTeamSdProficiency,-3.253368498,17.13634902,-37.58160061,31.07486361,0.8501116831,CR1,114,56
+repeated_grid_CR1,repeated_grid_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,meanBySdInteraction,-17.90450585,18.10816728,-54.17952385,18.37051216,0.3270370287,CR1,114,56
+repeated_grid_CR1,repeated_grid_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,cohort0723,-29.45015188,39.03832045,-107.653305,48.7530012,0.4537753048,CR1,114,56
+repeated_grid_CR1,repeated_grid_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,sequence5Then4,34.93322156,36.51809467,-38.22131261,108.0877557,0.3428806325,CR1,114,56
+repeated_grid_CR1,repeated_grid_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,grid5Indicator,-127.0781638,10.14941704,-147.4098892,-106.7464383,7.201730353e-18,CR1,114,56
+repeated_grid_CR1,repeated_grid_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,secondMainTask,91.308933,10.14941704,70.97720753,111.6406585,1.827185061e-12,CR1,114,56
+task_position_moderation_CR1,position_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,Intercept,810.8059788,35.00402344,740.6844938,880.9274638,2.290668839e-30,CR1,114,56
+task_position_moderation_CR1,position_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,zTeamMeanProficiency,150.9679127,15.55515851,119.8071858,182.1286396,1.336341602e-13,CR1,114,56
+task_position_moderation_CR1,position_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,zTeamSdProficiency,-7.382867715,16.94550634,-41.32879599,26.56306056,0.6647416235,CR1,114,56
+task_position_moderation_CR1,position_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,meanBySdInteraction,-13.00680146,19.50746655,-52.08495275,26.07134982,0.5076633098,CR1,114,56
+task_position_moderation_CR1,position_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,cohort0723,-29.45015188,39.60275919,-108.7840116,49.88370786,0.4602037386,CR1,114,56
+task_position_moderation_CR1,position_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,sequence5Then4,34.93322156,37.04609452,-39.2790234,109.1454665,0.3497485951,CR1,114,56
+task_position_moderation_CR1,position_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,grid5Indicator,-128.6583142,10.7565685,-150.2063102,-107.1103182,4.701814158e-17,CR1,114,56
+task_position_moderation_CR1,position_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,secondMainTask,95.4756536,10.07988252,75.2832225,115.6680847,3.145227169e-13,CR1,114,56
+task_position_moderation_CR1,position_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,meanBySecond,-18.23557034,11.60681612,-41.48681698,5.015676307,0.1217909713,CR1,114,56
+task_position_moderation_CR1,position_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,sdBySecond,8.258998435,9.621272194,-11.01472578,27.53272265,0.3943253388,CR1,114,56
+task_position_moderation_CR1,position_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,meanSdBySecond,-9.795408767,11.21646201,-32.26468217,12.67386464,0.3862255863,CR1,114,56
+full_order_moderation_CR1,full_order_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,Intercept,824.2220039,29.86103113,764.4031704,884.0408373,2.72219478e-34,CR1,114,56
+full_order_moderation_CR1,full_order_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,zTeamMeanProficiency,167.3307059,23.58601867,120.0822329,214.5791789,2.41569598e-09,CR1,114,56
+full_order_moderation_CR1,full_order_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,zTeamSdProficiency,-20.54560468,18.21248699,-57.02960019,15.93839083,0.264085468,CR1,114,56
+full_order_moderation_CR1,full_order_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,meanBySdInteraction,-35.44995535,20.93508079,-77.3879616,6.488050905,0.0959494364,CR1,114,56
+full_order_moderation_CR1,full_order_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,cohort0723,-24.93333116,37.0936659,-99.24087306,49.37421074,0.5042380234,CR1,114,56
+full_order_moderation_CR1,full_order_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,sequenceContrast,-63.4017787,59.72206226,-183.0394455,56.23588815,0.2929679723,CR1,114,56
+full_order_moderation_CR1,full_order_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,gridContrast,-115.969835,15.44184729,-146.9035723,-85.03609777,4.967409882e-10,CR1,114,56
+full_order_moderation_CR1,full_order_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,positionContrast,89.80335487,15.44184729,58.86961762,120.7370921,3.027206375e-07,CR1,114,56
+full_order_moderation_CR1,full_order_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,cohortBySequenceContrast,134.2009339,74.18733181,-14.41414993,282.8160177,0.07582847929,CR1,114,56
+full_order_moderation_CR1,full_order_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,cohortByGridContrast,-24.78842242,19.40038037,-63.65205431,14.07520947,0.2066165997,CR1,114,56
+full_order_moderation_CR1,full_order_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,cohortByPositionContrast,-1.552868024,19.40038037,-40.41649992,37.31076387,0.9364882843,CR1,114,56
+full_order_moderation_CR1,full_order_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,meanBySequenceContrast,-89.52148741,47.17203734,-184.0184333,4.975458523,0.06288631999,CR1,114,56
+full_order_moderation_CR1,full_order_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,sdBySequenceContrast,61.15647005,36.42497399,-11.81152098,134.1244611,0.09872983562,CR1,114,56
+full_order_moderation_CR1,full_order_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,meanSdBySequenceContrast,54.37210864,41.87016157,-29.50390386,138.2481211,0.1994073997,CR1,114,56
+full_order_moderation_CR1,full_order_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,meanByGridContrast,-13.38729571,12.32263255,-38.07249498,11.29790356,0.2819568318,CR1,114,56
+full_order_moderation_CR1,full_order_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,sdByGridContrast,-21.90090801,10.55875148,-43.0526289,-0.7491871218,0.04267045452,CR1,114,56
+full_order_moderation_CR1,full_order_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,meanSdByGridContrast,-4.757908879,10.01953346,-24.82944627,15.31362852,0.6367311755,CR1,114,56
+full_order_moderation_CR1,full_order_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,meanByPositionContrast,-23.4260625,12.32263255,-48.11126177,1.259136775,0.06244480909,CR1,114,56
+full_order_moderation_CR1,full_order_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,sdByPositionContrast,8.697937838,10.55875148,-12.45378305,29.84965873,0.4135673093,CR1,114,56
+full_order_moderation_CR1,full_order_moderation_cluster_robust,57 rooms; 114 task rows,grid-4/grid-5 score,meanSdByPositionContrast,-8.675961717,10.01953346,-28.74749911,11.39557568,0.3902371083,CR1,114,56
+paired_order_decomposition_HC3,paired_later_minus_earlier_decomposition,57 pooled rooms,later-minus-earlier main-task score,Intercept,89.80335487,17.04303484,55.51719127,124.0895185,3.366666179e-06,HC3,57,47
+paired_order_decomposition_HC3,paired_later_minus_earlier_decomposition,57 pooled rooms,later-minus-earlier main-task score,cohort0723,-1.552868024,20.94293418,-43.68461712,40.57888107,0.9412076352,HC3,57,47
+paired_order_decomposition_HC3,paired_later_minus_earlier_decomposition,57 pooled rooms,later-minus-earlier main-task score,sequenceOrientation,-115.969835,17.04303484,-150.2559986,-81.68367142,1.618234649e-08,HC3,57,47
+paired_order_decomposition_HC3,paired_later_minus_earlier_decomposition,57 pooled rooms,later-minus-earlier main-task score,cohortBySequenceOrientation,-24.78842242,20.94293418,-66.92017151,17.34332668,0.2425165895,HC3,57,47
+paired_order_decomposition_HC3,paired_later_minus_earlier_decomposition,57 pooled rooms,later-minus-earlier main-task score,zTeamMeanProficiency,-23.4260625,16.01468853,-55.64346017,8.791335175,0.1501814332,HC3,57,47
+paired_order_decomposition_HC3,paired_later_minus_earlier_decomposition,57 pooled rooms,later-minus-earlier main-task score,zTeamSdProficiency,8.697937838,12.7665714,-16.98509103,34.38096671,0.4990214382,HC3,57,47
+paired_order_decomposition_HC3,paired_later_minus_earlier_decomposition,57 pooled rooms,later-minus-earlier main-task score,meanBySdInteraction,-8.675961717,13.42792389,-35.68946017,18.33753674,0.5213483993,HC3,57,47
+paired_order_decomposition_HC3,paired_later_minus_earlier_decomposition,57 pooled rooms,later-minus-earlier main-task score,meanBySequenceOrientation,-13.38729571,16.01468853,-45.60469338,18.83010196,0.4074192944,HC3,57,47
+paired_order_decomposition_HC3,paired_later_minus_earlier_decomposition,57 pooled rooms,later-minus-earlier main-task score,sdBySequenceOrientation,-21.90090801,12.7665714,-47.58393689,3.782120861,0.09284210697,HC3,57,47
+paired_order_decomposition_HC3,paired_later_minus_earlier_decomposition,57 pooled rooms,later-minus-earlier main-task score,meanSdBySequenceOrientation,-4.757908879,13.42792389,-31.77140733,22.25558957,0.7246768389,HC3,57,47
+order_scale_sensitivity_HC3,paired_order_grid_standardized_outcome,57 pooled rooms,later-minus-earlier within-grid-standardized score,Intercept,0.4813383683,0.0774478277,0.3255334359,0.6371433007,1.271371001e-07,HC3,57,47
+order_scale_sensitivity_HC3,paired_order_grid_standardized_outcome,57 pooled rooms,later-minus-earlier within-grid-standardized score,cohort0723,-0.08789046834,0.09696445735,-0.2829577953,0.1071768586,0.3693375944,HC3,57,47
+order_scale_sensitivity_HC3,paired_order_grid_standardized_outcome,57 pooled rooms,later-minus-earlier within-grid-standardized score,sequenceOrientation,0.1342674956,0.0774478277,-0.02153743688,0.290072428,0.08953634126,HC3,57,47
+order_scale_sensitivity_HC3,paired_order_grid_standardized_outcome,57 pooled rooms,later-minus-earlier within-grid-standardized score,cohortBySequenceOrientation,-0.1522115013,0.09696445735,-0.3472788282,0.04285582564,0.1231782477,HC3,57,47
+order_scale_sensitivity_HC3,paired_order_grid_standardized_outcome,57 pooled rooms,later-minus-earlier within-grid-standardized score,zTeamMeanProficiency,-0.06216092649,0.07243803288,-0.2078874517,0.08356559876,0.3951782517,HC3,57,47
+order_scale_sensitivity_HC3,paired_order_grid_standardized_outcome,57 pooled rooms,later-minus-earlier within-grid-standardized score,zTeamSdProficiency,0.006391265339,0.05972355794,-0.1137570356,0.1265395663,0.9152332575,HC3,57,47
+order_scale_sensitivity_HC3,paired_order_grid_standardized_outcome,57 pooled rooms,later-minus-earlier within-grid-standardized score,meanBySdInteraction,-0.0753433894,0.05992261608,-0.1958921437,0.04520536487,0.2148408909,HC3,57,47
+order_scale_sensitivity_HC3,paired_order_grid_standardized_outcome,57 pooled rooms,later-minus-earlier within-grid-standardized score,meanBySequenceOrientation,0.1339489573,0.07243803288,-0.01177756798,0.2796754825,0.07073062822,HC3,57,47
+order_scale_sensitivity_HC3,paired_order_grid_standardized_outcome,57 pooled rooms,later-minus-earlier within-grid-standardized score,sdBySequenceOrientation,-0.1327075178,0.05972355794,-0.2528558187,-0.01255921686,0.03113225211,HC3,57,47
+order_scale_sensitivity_HC3,paired_order_grid_standardized_outcome,57 pooled rooms,later-minus-earlier within-grid-standardized score,meanSdBySequenceOrientation,-0.06587650441,0.05992261608,-0.1864252587,0.05467224985,0.2772107078,HC3,57,47

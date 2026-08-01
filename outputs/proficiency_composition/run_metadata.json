@@ -1,0 +1,26 @@
+{
+  "analysis": "individual_proficiency_and_team_composition",
+  "analysisVersion": "1.0.0",
+  "command": "python3 scripts/summarize_proficiency_composition.py --overwrite",
+  "input": {
+    "path": "outputs/proficiency_gap/analytic_team_data.csv",
+    "sha256": "2d75b87f9aa0ebf81b3e76ad443a792296eafe44632a6961cbdce5fdfc3da0aa"
+  },
+  "outputDirectory": "outputs/proficiency_composition",
+  "expectedRoomCount": 29,
+  "observedRoomCount": 29,
+  "scoreRecords": 116,
+  "forbiddenRooms": [
+    "JM7dHcNmL"
+  ],
+  "permutationRepetitions": 200000,
+  "seed": 20260723,
+  "software": {
+    "python": "3.10.12",
+    "numpy": "1.21.5",
+    "scipy": "1.8.0",
+    "matplotlib": "3.5.1",
+    "platform": "Linux-6.8.0-90-generic-x86_64-with-glibc2.35"
+  },
+  "sourceInputModified": false
+}

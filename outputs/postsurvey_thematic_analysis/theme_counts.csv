@@ -1,0 +1,27 @@
+item,category,label,responseCount,roomsRepresented,percentOf116
+nonverbal_strats,substantive_theme,Watching and reading the shared workspace,65,28,56.0
+nonverbal_strats,substantive_theme,Filling gaps and complementing others' work,39,24,33.6
+nonverbal_strats,substantive_theme,Using object placement as a practical signal,21,15,18.1
+nonverbal_strats,substantive_theme,Settling into stable roles or zones,20,16,17.2
+nonverbal_strats,substantive_theme,Chaining work through handoffs,16,13,13.8
+nonverbal_strats,substantive_theme,"Developing routines through flow, imitation, and learning",14,12,12.1
+nonverbal_strats,substantive_theme,Coordinating movement and avoiding interference,11,9,9.5
+effective_comm_strats,substantive_theme,Role division and shared planning,32,19,27.6
+effective_comm_strats,substantive_theme,Real-time task talk,31,17,26.7
+effective_comm_strats,substantive_theme,"Quiet, visual, and action-based coordination",19,13,16.4
+effective_comm_strats,substantive_theme,Material staging and handoffs,16,12,13.8
+effective_comm_strats,substantive_theme,"Guidance, help-seeking, and leadership",15,11,12.9
+effective_comm_strats,substantive_theme,Adaptive mutual support,12,9,10.3
+effective_comm_strats,substantive_theme,Relational climate and encouragement,5,4,4.3
+effective_comm_strats,response_category,Counterfactual recommendation,1,1,0.9
+coord_challenges,substantive_theme,Communication gaps and low responsiveness,20,16,17.2
+coord_challenges,substantive_theme,Role ambiguity and weak task planning,16,14,13.8
+coord_challenges,substantive_theme,"Controls, mechanics, and game-learning difficulties",12,10,10.3
+coord_challenges,substantive_theme,Duplicated effort and uneven task coverage,9,7,7.8
+coord_challenges,substantive_theme,"Time pressure, workload, and monitoring demands",9,6,7.8
+coord_challenges,substantive_theme,"Technical, audio, and spatial/interface friction",8,8,6.9
+coord_challenges,substantive_theme,Uneven participation and disengagement,7,5,6.0
+coord_challenges,substantive_theme,Interpersonal inhibition around directing others,4,3,3.4
+coord_challenges,cross_cutting_outcome,Successful adaptation or emergent coordination,37,20,31.9
+coord_challenges,response_category,No challenge explicitly reported,34,24,29.3
+coord_challenges,response_category,Unclear or nonresponsive answer,10,8,8.6

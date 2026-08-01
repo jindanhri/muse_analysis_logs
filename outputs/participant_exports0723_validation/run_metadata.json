@@ -1,0 +1,45 @@
+{
+  "analysis": "participant_export_room_validation",
+  "analysisVersion": "1.0.0",
+  "command": "python3 scripts/audit_participant_exports.py --overwrite",
+  "dataDirectory": "datafiles/participant_exports0723final",
+  "outputDirectory": "outputs/participant_exports0723_validation",
+  "roomCount": 57,
+  "completeRoomCount": 34,
+  "incompleteRoomCount": 23,
+  "duplicateParticipantIdCount": 13,
+  "duplicateAffectedRoomCount": 26,
+  "movementAnyGridThreeOfFourRoomCount": 2,
+  "movementIntendedGridThreeOfFourRoomCount": 4,
+  "inputs": {
+    "roster": {
+      "path": "datafiles/participant_exports0723final/actual_players_by_room.csv",
+      "sha256": "c13ff57647e5991d60afbe655cb405d6fcb3c0a6446a91caff57552b7e7141d9"
+    },
+    "scores": {
+      "path": "datafiles/participant_exports0723final/game_scores_main.csv",
+      "sha256": "71b2a52ea3f6e5592d9e70d6f6a4278785d2141c0332971e5c5283296e90c6f8"
+    },
+    "screening": {
+      "path": "datafiles/participant_exports0723final/game_scores_screening.csv",
+      "sha256": "6fc84adc876d0749141e772708d0e91835e00adaedf184f3b37cf27864f48b62"
+    },
+    "orders": {
+      "path": "datafiles/participant_exports0723final/grid_order_summary_main.csv",
+      "sha256": "e17712fd4a0e36b24603efe988d6dfa8074cf4b89814ce857efd31a86b154ea7"
+    },
+    "movements": {
+      "path": "datafiles/participant_exports0723final/player_movements.csv",
+      "sha256": "b7bcef41b15e2d7f709d7e9be78d3499f224494e3849a8ec7bb48dcfbe6a3db3"
+    },
+    "events": {
+      "path": "datafiles/participant_exports0723final/task_events.csv",
+      "sha256": "306c2eea0c587d69754a2660964d61d69edf2f0db28f7f1ec6c954528ad11467"
+    }
+  },
+  "software": {
+    "python": "3.10.12",
+    "platform": "Linux-6.8.0-90-generic-x86_64-with-glibc2.35"
+  },
+  "sourceFilesModified": false
+}

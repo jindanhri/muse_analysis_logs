@@ -1,0 +1,59 @@
+{
+  "analysisCode": {
+    "requirements": {
+      "path": "requirements-speaking-relationships.txt",
+      "sha256": "825036f8cc93efd7fef092a2d452feff6b6366d86661b36a826652faaab72f96"
+    },
+    "script": {
+      "path": "scripts/analyze_top_speaker_proficiency.py",
+      "sha256": "9db1872afc977d669f8875ed9dfe4c9a490fc77cf7f65124e0a58f92cac00db5"
+    }
+  },
+  "command": "python3 scripts/analyze_top_speaker_proficiency.py --input outputs/speaking_relationships/participant_analytic_data.csv --output-dir outputs/top_speaker_proficiency --resamples 99999 --seed 20260723 --overwrite",
+  "generatedAtUtc": "2026-07-23T07:00:23.751566+00:00",
+  "input": {
+    "path": "outputs/speaking_relationships/participant_analytic_data.csv",
+    "sha256": "aa7a91e90ec347dde76101030df56ab4395b93b5f703e49cf8e2e6fafaaa5a4a"
+  },
+  "outputs": {
+    "models": {
+      "path": "outputs/top_speaker_proficiency/conditional_choice_models.csv",
+      "sha256": "5d4b297822dc67d69d876cb936f6f3164b5aa0b02844691f92f2558f181c1fff"
+    },
+    "primary_rooms": {
+      "path": "outputs/top_speaker_proficiency/primary_room_comparisons.csv",
+      "sha256": "b65066099e3f8b9ba3633388a082164ba3dd8bfa160cee8c8ed662b443364af6"
+    },
+    "report": {
+      "path": "outputs/top_speaker_proficiency/analysis_report.md",
+      "sha256": "7eb89d3ae58af1b293326a41bcd0ad73cdaacd1db87678dede49fcd4c8a0c6bd"
+    },
+    "scope_rooms": {
+      "path": "outputs/top_speaker_proficiency/scope_room_comparisons.csv",
+      "sha256": "8d181c2ccb3cdb999f14066d7e49633f49b0014e329d289e454d9b1e8ad92720"
+    },
+    "summaries": {
+      "path": "outputs/top_speaker_proficiency/analysis_summary.csv",
+      "sha256": "f863773a9785d3633c46b82c3571a93683d55ee451571070df39e4bb3ab9ae30"
+    }
+  },
+  "packageVersions": {
+    "numpy": "1.21.5",
+    "python": "3.10.12",
+    "scipy": "1.8.0"
+  },
+  "primaryDefinition": {
+    "allZeroRooms": "undefined and excluded",
+    "excludedRoom": "JM7dHcNmL",
+    "highestProficiency": "membership in room maximum, inclusive of ties",
+    "speakingAmount": "sum of grid-4 and grid-5 speaker-seconds",
+    "topSpeaker": "unique maximum speaking amount in room"
+  },
+  "resamples": 99999,
+  "sample": {
+    "participants": 116,
+    "primaryAnalyzableRooms": 27,
+    "rooms": 29
+  },
+  "seed": 20260723
+}

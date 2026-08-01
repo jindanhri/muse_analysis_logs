@@ -1,0 +1,13 @@
+analysis,estimate,standardError,confidenceLow,confidenceHigh,statisticName,statistic,degreesFreedom,pValue,effectSizeName,effectSize,effectSizeCiLow,effectSizeCiHigh,note
+Unadjusted paired Grid 4 minus Grid 5 comparison,128.620689655,22.6056585288,82.3150972798,174.926282031,t,5.6897563719,28,4.23076760352e-06,Cohen_dz,1.05656123363,0.594069779503,1.50690902221,Two-sided paired t-test; room is the independent unit.
+Exact paired sign-flip sensitivity,128.620689655,,,,absolute_observed_signed_sum,3730,,5.30481338501e-06,,,,,Two-sided exact randomization test over all within-room signs.
+Wilcoxon signed-rank sensitivity,110,,,,W,21,,5.39207461007e-05,,,,,Two-sided normal approximation because differences include ties/zeros.
+Exact sign-test sensitivity,23,,,,positive_nonzero_differences,23,27,0.000310748815536,,,,,"23 positive, 4 negative, and 2 tied rooms."
+Paired-difference normality diagnostic,,,,,Shapiro_W,0.954154253006,,0.23427195847,,,,,Failure to reject is not proof of normality; inspect the Q-Q plot.
+Task-sequence contrast in Grid 4 minus Grid 5 differences,184.326923077,29.0336534481,124.754402046,243.899444108,Welch_t,6.34873332102,26.9962724601,8.49094177913e-07,,,,,5-to-4 sequence minus 4-to-5 sequence; Welch-Satterthwaite inference.
+Order-balanced Grid 4 minus Grid 5 contrast,119.086538462,14.5168267241,89.3002779462,148.872798977,Welch_t,8.20334503712,26.9962724601,8.2782982639e-09,,,,,Effect-coded two-sequence estimate; assumes additive grid and period effects and no differential carryover.
+Second intended-task minus first intended-task effect,92.1634615385,14.5168267241,62.3772010231,121.949722054,Welch_t,6.34873332102,26.9962724601,8.49094177913e-07,,,,,"Period/order estimate; may reflect learning, fatigue, or other time-varying effects and should not be called causal learning."
+Sequence-specific paired contrast: 4_to_5,26.9230769231,19.2282049572,-14.9715827292,68.8177365753,t,1.40018670401,12,0.186778440001,Cohen_dz,0.388341919733,,,Exploratory sequence-specific paired contrast.
+Sequence-specific paired contrast: 5_to_4,211.25,21.7538310802,164.88280663,257.61719337,t,9.71093317867,15,7.34004372505e-08,Cohen_dz,2.42773329467,,,Exploratory sequence-specific paired contrast.
+Order-model residual normality diagnostic,,,,,Shapiro_W,0.988025665283,,0.979584574699,,,,,Q-Q plot should also be inspected.
+Difference-variance diagnostic across task sequences,,,,,Brown_Forsythe_F,1.4037454205,,0.246421923068,,,,,Welch inference is used regardless of this diagnostic.

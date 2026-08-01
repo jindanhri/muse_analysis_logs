@@ -1,0 +1,85 @@
+cohort,gridId,gridName,operation,operationLabel,locationType,locationName,itemId,itemName,eventsContainingItem,itemUnits
+0717,4,grid_task_3,pickup_from_source,Pick up from source,spawner,,256,onion,1622,1622
+0717,4,grid_task_3,pickup_from_source,Pick up from source,spawner,,257,plate,1637,1637
+0717,4,grid_task_3,pickup_from_source,Pick up from source,spawner,,261,steak,1115,1115
+0717,4,grid_task_3,pickup_from_source,Pick up from source,station,chopping_board,263,onion_sliced,1574,1574
+0717,4,grid_task_3,pickup_from_source,Pick up from source,station,frying_pan,262,steak_cooked,1075,1075
+0717,4,grid_task_3,pickup_from_source,Pick up from source,station,stove,258,soup,498,498
+0717,4,grid_task_3,pickup_from_source,Pick up from source,tabletop,,256,onion,362,362
+0717,4,grid_task_3,pickup_from_source,Pick up from source,tabletop,,263,onion_sliced,57,57
+0717,4,grid_task_3,pickup_from_source,Pick up from source,tabletop,,257,plate,666,666
+0717,4,grid_task_3,pickup_from_source,Pick up from source,tabletop,,258,soup,11,11
+0717,4,grid_task_3,pickup_from_source,Pick up from source,tabletop,,261,steak,153,153
+0717,4,grid_task_3,pickup_from_source,Pick up from source,tabletop,,262,steak_cooked,43,43
+0717,4,grid_task_3,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,256,onion,378,378
+0717,4,grid_task_3,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,263,onion_sliced,66,66
+0717,4,grid_task_3,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,257,plate,696,696
+0717,4,grid_task_3,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,258,soup,12,12
+0717,4,grid_task_3,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,261,steak,158,158
+0717,4,grid_task_3,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,262,steak_cooked,45,45
+0717,4,grid_task_3,drop_into_station,Drop into station,station,chopping_board,256,onion,1589,1589
+0717,4,grid_task_3,drop_into_station,Drop into station,station,frying_pan,261,steak,1104,1104
+0717,4,grid_task_3,drop_into_station,Drop into station,station,stove,263,onion_sliced,504,504
+0717,5,grid_task_4,pickup_from_source,Pick up from source,spawner,,256,onion,1372,1372
+0717,5,grid_task_4,pickup_from_source,Pick up from source,spawner,,257,plate,1487,1487
+0717,5,grid_task_4,pickup_from_source,Pick up from source,spawner,,261,steak,1032,1032
+0717,5,grid_task_4,pickup_from_source,Pick up from source,station,chopping_board,263,onion_sliced,1291,1291
+0717,5,grid_task_4,pickup_from_source,Pick up from source,station,frying_pan,262,steak_cooked,979,979
+0717,5,grid_task_4,pickup_from_source,Pick up from source,station,stove,258,soup,408,408
+0717,5,grid_task_4,pickup_from_source,Pick up from source,tabletop,,256,onion,1029,1029
+0717,5,grid_task_4,pickup_from_source,Pick up from source,tabletop,,263,onion_sliced,40,40
+0717,5,grid_task_4,pickup_from_source,Pick up from source,tabletop,,257,plate,896,896
+0717,5,grid_task_4,pickup_from_source,Pick up from source,tabletop,,258,soup,89,89
+0717,5,grid_task_4,pickup_from_source,Pick up from source,tabletop,,261,steak,481,481
+0717,5,grid_task_4,pickup_from_source,Pick up from source,tabletop,,262,steak_cooked,45,45
+0717,5,grid_task_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,256,onion,1086,1086
+0717,5,grid_task_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,263,onion_sliced,42,42
+0717,5,grid_task_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,257,plate,973,973
+0717,5,grid_task_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,258,soup,93,93
+0717,5,grid_task_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,261,steak,501,501
+0717,5,grid_task_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,262,steak_cooked,46,46
+0717,5,grid_task_4,drop_into_station,Drop into station,station,chopping_board,256,onion,1304,1304
+0717,5,grid_task_4,drop_into_station,Drop into station,station,frying_pan,261,steak,1006,1006
+0717,5,grid_task_4,drop_into_station,Drop into station,station,stove,263,onion_sliced,418,418
+0723,4,grid_task_3,pickup_from_source,Pick up from source,spawner,,256,onion,1657,1657
+0723,4,grid_task_3,pickup_from_source,Pick up from source,spawner,,257,plate,1538,1538
+0723,4,grid_task_3,pickup_from_source,Pick up from source,spawner,,261,steak,1003,1003
+0723,4,grid_task_3,pickup_from_source,Pick up from source,station,chopping_board,263,onion_sliced,1603,1603
+0723,4,grid_task_3,pickup_from_source,Pick up from source,station,frying_pan,262,steak_cooked,962,962
+0723,4,grid_task_3,pickup_from_source,Pick up from source,station,stove,258,soup,516,516
+0723,4,grid_task_3,pickup_from_source,Pick up from source,tabletop,,256,onion,282,282
+0723,4,grid_task_3,pickup_from_source,Pick up from source,tabletop,,263,onion_sliced,22,22
+0723,4,grid_task_3,pickup_from_source,Pick up from source,tabletop,,257,plate,609,609
+0723,4,grid_task_3,pickup_from_source,Pick up from source,tabletop,,258,soup,27,27
+0723,4,grid_task_3,pickup_from_source,Pick up from source,tabletop,,261,steak,111,111
+0723,4,grid_task_3,pickup_from_source,Pick up from source,tabletop,,262,steak_cooked,51,51
+0723,4,grid_task_3,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,256,onion,290,290
+0723,4,grid_task_3,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,263,onion_sliced,23,23
+0723,4,grid_task_3,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,257,plate,635,635
+0723,4,grid_task_3,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,258,soup,30,30
+0723,4,grid_task_3,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,261,steak,116,116
+0723,4,grid_task_3,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,262,steak_cooked,51,51
+0723,4,grid_task_3,drop_into_station,Drop into station,station,chopping_board,256,onion,1618,1618
+0723,4,grid_task_3,drop_into_station,Drop into station,station,frying_pan,261,steak,991,991
+0723,4,grid_task_3,drop_into_station,Drop into station,station,stove,263,onion_sliced,525,525
+0723,5,grid_task_4,pickup_from_source,Pick up from source,spawner,,256,onion,1361,1361
+0723,5,grid_task_4,pickup_from_source,Pick up from source,spawner,,257,plate,1373,1373
+0723,5,grid_task_4,pickup_from_source,Pick up from source,spawner,,261,steak,945,945
+0723,5,grid_task_4,pickup_from_source,Pick up from source,station,chopping_board,263,onion_sliced,1278,1278
+0723,5,grid_task_4,pickup_from_source,Pick up from source,station,frying_pan,262,steak_cooked,889,889
+0723,5,grid_task_4,pickup_from_source,Pick up from source,station,stove,258,soup,405,405
+0723,5,grid_task_4,pickup_from_source,Pick up from source,tabletop,,256,onion,913,913
+0723,5,grid_task_4,pickup_from_source,Pick up from source,tabletop,,263,onion_sliced,33,33
+0723,5,grid_task_4,pickup_from_source,Pick up from source,tabletop,,257,plate,885,885
+0723,5,grid_task_4,pickup_from_source,Pick up from source,tabletop,,258,soup,105,105
+0723,5,grid_task_4,pickup_from_source,Pick up from source,tabletop,,261,steak,393,393
+0723,5,grid_task_4,pickup_from_source,Pick up from source,tabletop,,262,steak_cooked,31,31
+0723,5,grid_task_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,256,onion,956,956
+0723,5,grid_task_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,263,onion_sliced,33,33
+0723,5,grid_task_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,257,plate,937,937
+0723,5,grid_task_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,258,soup,106,106
+0723,5,grid_task_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,261,steak,408,408
+0723,5,grid_task_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),tabletop,,262,steak_cooked,32,32
+0723,5,grid_task_4,drop_into_station,Drop into station,station,chopping_board,256,onion,1298,1298
+0723,5,grid_task_4,drop_into_station,Drop into station,station,frying_pan,261,steak,914,914
+0723,5,grid_task_4,drop_into_station,Drop into station,station,stove,263,onion_sliced,417,417

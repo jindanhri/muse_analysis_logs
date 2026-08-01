@@ -1,0 +1,118 @@
+{
+  "analysisDecisions": {
+    "allZeroEvenness": "undefined, never recoded to zero",
+    "participantInference": "room fixed effects, CR1 t(G-1), wild cluster bootstrap, within-room permutation",
+    "participantPrimaryGrids": [
+      4,
+      5
+    ],
+    "participantPrimaryOutcome": "ratio of summed player speaker-seconds to summed room speaker-seconds",
+    "performancePrimaryModel": "score ~ evenness/0.10 + grid5 + secondTask + order5First",
+    "personalityMultiplicity": "Benjamini-Hochberg across five primary wild-cluster p-values",
+    "personalityScoring": "TIPI-compatible positive item averaged with 8 minus reverse item",
+    "practiceGrid": 6,
+    "teamEvenness": "fixed four-player Shannon entropy divided by ln(4)"
+  },
+  "command": "python3 scripts/analyze_speaking_relationships.py --data-dir datafiles/participant_exports0717final --speaking-dir outputs/speaking_time/final_29_rooms_sparse_reviewed --proficiency-dir outputs/proficiency_gap --output-dir outputs/speaking_relationships --resamples 9999 --seed 20260722 --exclude-room JM7dHcNmL --overwrite",
+  "excludedRooms": [
+    "JM7dHcNmL"
+  ],
+  "generatedAtUtc": "2026-07-23T02:17:32.084075+00:00",
+  "inputs": {
+    "demographics": {
+      "path": "datafiles/participant_exports0717final/demographics.csv",
+      "sha256": "76271c2c3021d13e4dce6b98aa4d59c2506c395c2cbc7abc8fd1a61174d0e847"
+    },
+    "evenness": {
+      "path": "outputs/speaking_time/final_29_rooms_sparse_reviewed/room_grid_speaking_evenness.csv",
+      "sha256": "5e5cd467439f689317010c1d70cab0b621d46bd8fb1ffb84d16a8ec516dce687"
+    },
+    "issue_evidence": {
+      "path": "datafiles/participant_exports0717final/transcript_alignment/final_transcript_review_29_rooms/participant_recording_issue_evidence.csv",
+      "sha256": "1dec667c98762f03a4f6ee0b2913a5d13159eeee51bcbec1642712997054a0d7"
+    },
+    "performance": {
+      "path": "datafiles/participant_exports0717final/game_scores_main.csv",
+      "sha256": "63c521026980035437c102bd5a46d3ecb07ffc254a066685d13b12b7df3bd374"
+    },
+    "prior_exposure": {
+      "path": "outputs/proficiency_gap/prior_room_exposure_audit.csv",
+      "sha256": "cf72af2562868b26a88eff9a59cd68cfc472edacbce63452cdac4301093d0b65"
+    },
+    "proficiency_mapping": {
+      "path": "datafiles/participant_exports0717final/retained_30_room_proficiency_mapping.csv",
+      "sha256": "badfaa66407badbafcb4f6e3cdfe1fd1f76fa5b5fe960f416cb386d47b6d2c00"
+    },
+    "recording_info": {
+      "path": "datafiles/participant_exports0717final/transcript_alignment/recording_info.csv",
+      "sha256": "df980c5cb7cba678ad34248142e35ee454212d53236f5f09aaa10cd3240bc202"
+    },
+    "screening_audit": {
+      "path": "outputs/proficiency_gap/screening_mapping_audit.csv",
+      "sha256": "2348e4f03fceefb4460648029edc33137e0a249d8392b600c70543bdca259d17"
+    },
+    "sparse_removals": {
+      "path": "datafiles/participant_exports0717final/transcript_alignment/final_transcript_review_29_rooms/sparse_speaker_review_removed_transcript_segments.csv",
+      "sha256": "d3ec7fac3e3d5a21a52dd53a4efa5aae37a563420e4fd7be8a992519ade6e7c4"
+    },
+    "speaking_summary": {
+      "path": "outputs/speaking_time/final_29_rooms_sparse_reviewed/room_grid_speaking_summary.csv",
+      "sha256": "16b8aadb181be021231633cc156ce0522a75359ecbcaad11fc0f423ba2983d35"
+    }
+  },
+  "outputs": {
+    "active_distribution": {
+      "path": "outputs/speaking_relationships/active_speaker_distribution.csv",
+      "sha256": "e29c893c69b16892aab09ef554319944ea3350327b16808b704f56d86299e3c5"
+    },
+    "correlations": {
+      "path": "outputs/speaking_relationships/correlations.csv",
+      "sha256": "dc1ceda1bc16878f768f0b776fe207f4208ba538901738699da5680e16dda5fb"
+    },
+    "leave_one_out": {
+      "path": "outputs/speaking_relationships/performance_leave_one_room_out.csv",
+      "sha256": "c0ad102de5ba6808ada0fe720b51130b6581228fb2a27f49af8e719e1568e8f0"
+    },
+    "models": {
+      "path": "outputs/speaking_relationships/model_coefficients.csv",
+      "sha256": "f8d079f45efd911838bd7364835e281fddf67ea5914ad4e4708970aab1b2b756"
+    },
+    "paired_data": {
+      "path": "outputs/speaking_relationships/within_room_performance_pairs.csv",
+      "sha256": "2fa8042afc199ac957cfc5a6d8b664d9d3ef4bfbe32b2fb1eb4e638262a595c6"
+    },
+    "participant_data": {
+      "path": "outputs/speaking_relationships/participant_analytic_data.csv",
+      "sha256": "aa7a91e90ec347dde76101030df56ab4395b93b5f703e49cf8e2e6fafaaa5a4a"
+    },
+    "personality_scoring": {
+      "path": "outputs/speaking_relationships/personality_scoring.csv",
+      "sha256": "235317694cd42eb0d4cad76f09c29d42ee58e8c3d6e2cfcddd0d08709d5b5085"
+    },
+    "report": {
+      "path": "outputs/speaking_relationships/analysis_report.md",
+      "sha256": "66c1f66b5ef53505a89293ba82f1ce1b99f3cf5797f9dab4fdc2c3b29ac3bcc1"
+    },
+    "room_grid_data": {
+      "path": "outputs/speaking_relationships/room_grid_analytic_data.csv",
+      "sha256": "f11248a40001dff93348fa8f1e4df67d2e6b9285a53792bfc6e5e52a0c430757"
+    },
+    "sample_summary": {
+      "path": "outputs/speaking_relationships/analysis_sample_summary.csv",
+      "sha256": "4211685f4bd22f7ac83149c5a459e1920675af49eb1b2eb44b889b0e5d5efb20"
+    }
+  },
+  "packageVersions": {
+    "numpy": "1.21.5",
+    "python": "3.10.12",
+    "scipy": "1.8.0"
+  },
+  "resamples": 9999,
+  "sample": {
+    "definedEvennessRows": 53,
+    "participants": 116,
+    "roomGridRows": 58,
+    "rooms": 29
+  },
+  "seed": 20260722
+}

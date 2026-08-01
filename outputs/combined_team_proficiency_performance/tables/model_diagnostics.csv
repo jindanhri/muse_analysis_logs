@@ -1,0 +1,11 @@
+diagnostic,termOrRoom,value,reference
+VIF,zTeamMeanProficiency,1.364215597,Values above 5 merit attention
+VIF,zTeamSdProficiency,1.301844711,Values above 5 merit attention
+VIF,meanBySdInteraction,1.075056783,Values above 5 merit attention
+VIF,cohort0723,1.052946314,Values above 5 merit attention
+VIF,sequence5Then4,1.056768652,Values above 5 merit attention
+condition_number,full interaction design,3.802873693,Computed on centered/scaled predictors
+Shapiro_Wilk_p,interaction model residuals,0.05933546275,Diagnostic only; small-sample power is limited
+Breusch_Pagan_p,interaction model residuals,0.04053767491,HC3 inference does not require homoskedasticity
+maximum_Cooks_D,vybjyFa28,0.1294716627,Descriptive 4/N = 0.0702
+maximum_leverage,aH04eFVUH,0.3553596773,Descriptive 2p/N = 0.2105

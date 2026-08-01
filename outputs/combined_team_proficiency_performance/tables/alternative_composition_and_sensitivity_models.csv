@@ -1,0 +1,20 @@
+analysisFamily,model,sample,outcome,term,estimate,standardError,ci95Low,ci95High,pValue,covarianceType,nObservations,degreesFreedom
+alternative_or_sensitivity_HC3,range_instead_of_sd,57 pooled rooms,mainPerformanceMean,zTeamRangeProficiency,-4.221204226,17.22624477,-38.78819323,30.34578478,0.8073861069,HC3,57,52
+alternative_or_sensitivity_HC3,pairwise_gap_instead_of_sd,57 pooled rooms,mainPerformanceMean,zTeamMeanPairwiseGap,-5.128546013,18.47720821,-42.20577681,31.94868478,0.7824501783,HC3,57,52
+alternative_or_sensitivity_HC3,weakest_and_strongest_member,57 pooled rooms,mainPerformanceMean,zTeamMinProficiency,82.18188087,22.38587608,37.26133421,127.1024275,0.0005700021991,HC3,57,52
+alternative_or_sensitivity_HC3,weakest_and_strongest_member,57 pooled rooms,mainPerformanceMean,zTeamMaxProficiency,86.67323512,22.03063377,42.4655343,130.880936,0.0002486609305,HC3,57,52
+alternative_or_sensitivity_HC3,zero_burden_adjusted_for_mean,57 pooled rooms,mainPerformanceMean,zTeamZeroCount,-28.66898986,24.21991718,-77.26980925,19.93182953,0.2419169057,HC3,57,52
+alternative_or_sensitivity_HC3,grid_standardized_outcome,57 pooled rooms,mainPerformanceGridStandardizedMean,zTeamMeanProficiency,0.6987237004,0.09034220883,0.5173541483,0.8800932524,3.790438283e-10,HC3,57,51
+alternative_or_sensitivity_HC3,grid_standardized_outcome,57 pooled rooms,mainPerformanceGridStandardizedMean,zTeamSdProficiency,-0.02368827341,0.09315137485,-0.2106974616,0.1633209147,0.8002873503,HC3,57,51
+alternative_or_sensitivity_HC3,grid_standardized_outcome,57 pooled rooms,mainPerformanceGridStandardizedMean,meanBySdInteraction,-0.09124442085,0.1000786951,-0.2921607846,0.1096719429,0.3662021686,HC3,57,51
+alternative_or_sensitivity_HC3,score_rate_per_minute,57 pooled rooms,mainPerformanceRatePerMinuteMean,zTeamMeanProficiency,14.34842966,1.854160593,10.62604695,18.07081237,3.731766174e-10,HC3,57,51
+alternative_or_sensitivity_HC3,score_rate_per_minute,57 pooled rooms,mainPerformanceRatePerMinuteMean,zTeamSdProficiency,-0.3836847023,1.91133509,-4.220850005,3.4534806,0.8416989538,HC3,57,51
+alternative_or_sensitivity_HC3,score_rate_per_minute,57 pooled rooms,mainPerformanceRatePerMinuteMean,meanBySdInteraction,-1.747284426,2.054043459,-5.870948734,2.376379881,0.3989367206,HC3,57,51
+alternative_or_sensitivity_HC3,adjust_for_grid6_practice,57 pooled rooms,mainPerformanceMean,zTeamMeanProficiency,103.8018994,19.39868028,64.8385034,142.7652954,2.18889593e-06,HC3,57,50
+alternative_or_sensitivity_HC3,adjust_for_grid6_practice,57 pooled rooms,mainPerformanceMean,zTeamSdProficiency,-23.88282167,16.11078599,-56.24228763,8.476644296,0.1445064998,HC3,57,50
+alternative_or_sensitivity_HC3,adjust_for_grid6_practice,57 pooled rooms,mainPerformanceMean,meanBySdInteraction,-10.709722,18.70927858,-48.28841393,26.86896993,0.5695969047,HC3,57,50
+alternative_or_sensitivity_HC3,adjust_for_grid6_practice,57 pooled rooms,mainPerformanceMean,zGrid6PracticeScore,71.47964644,30.2589821,10.70269229,132.2566006,0.02209732548,HC3,57,50
+alternative_or_sensitivity_HC3,cohort_by_sequence_fixed_effect,57 pooled rooms,mainPerformanceMean,zTeamMeanProficiency,135.6919357,18.94865494,97.63244216,173.7514291,3.360319783e-09,HC3,57,50
+alternative_or_sensitivity_HC3,cohort_by_sequence_fixed_effect,57 pooled rooms,mainPerformanceMean,zTeamSdProficiency,-0.6437941495,19.59149859,-39.99447712,38.70688882,0.9739163488,HC3,57,50
+alternative_or_sensitivity_HC3,cohort_by_sequence_fixed_effect,57 pooled rooms,mainPerformanceMean,meanBySdInteraction,-14.1767441,19.1384099,-52.61737165,24.26388345,0.4623107534,HC3,57,50
+alternative_or_sensitivity_HC3,cohort_by_sequence_fixed_effect,57 pooled rooms,mainPerformanceMean,cohortBySequence,125.0108728,74.94668803,-25.52398016,275.5457258,0.1015680259,HC3,57,50

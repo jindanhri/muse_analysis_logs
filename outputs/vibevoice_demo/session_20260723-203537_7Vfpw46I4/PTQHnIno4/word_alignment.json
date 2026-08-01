@@ -1,0 +1,2752 @@
+{
+  "schema_version": "1.0",
+  "method": "whisperx_forced_alignment",
+  "authoritative_transcript": "VibeVoice-ASR",
+  "score_note": "alignment_score measures acoustic/text alignment compatibility; it is not an ASR correctness probability",
+  "speaker_assignment": "Inherited only when the aligned span is contained in exactly one native VibeVoice speech interval.",
+  "segments": [
+    {
+      "id": "aligned_segment_0000",
+      "native_segment_id": "segment_0001",
+      "start_s": 7.232,
+      "end_s": 7.916,
+      "speaker_id": "SPEAKER_00",
+      "text": "What's going on?",
+      "words": [
+        {
+          "index": 0,
+          "word": "What's",
+          "start_s": 7.232,
+          "end_s": 7.413,
+          "alignment_score": 0.245,
+          "native_segment_id": "segment_0001",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 1,
+          "word": "going",
+          "start_s": 7.433,
+          "end_s": 7.614,
+          "alignment_score": 0.765,
+          "native_segment_id": "segment_0001",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 2,
+          "word": "on?",
+          "start_s": 7.816,
+          "end_s": 7.916,
+          "alignment_score": 0.969,
+          "native_segment_id": "segment_0001",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0001",
+      "native_segment_id": "segment_0002",
+      "start_s": 10.073,
+      "end_s": 10.337,
+      "speaker_id": "SPEAKER_00",
+      "text": "Yo.",
+      "words": [
+        {
+          "index": 3,
+          "word": "Yo.",
+          "start_s": 10.073,
+          "end_s": 10.337,
+          "alignment_score": 0.941,
+          "native_segment_id": "segment_0002",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0002",
+      "native_segment_id": "segment_0003",
+      "start_s": 12.632,
+      "end_s": 13.744,
+      "speaker_id": "SPEAKER_00",
+      "text": "Let me get my headphones on.",
+      "words": [
+        {
+          "index": 4,
+          "word": "Let",
+          "start_s": 12.632,
+          "end_s": 12.754,
+          "alignment_score": 0.709,
+          "native_segment_id": "segment_0003",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 5,
+          "word": "me",
+          "start_s": 12.774,
+          "end_s": 12.855,
+          "alignment_score": 0.747,
+          "native_segment_id": "segment_0003",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 6,
+          "word": "get",
+          "start_s": 12.875,
+          "end_s": 12.996,
+          "alignment_score": 0.875,
+          "native_segment_id": "segment_0003",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 7,
+          "word": "my",
+          "start_s": 13.037,
+          "end_s": 13.138,
+          "alignment_score": 0.859,
+          "native_segment_id": "segment_0003",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 8,
+          "word": "headphones",
+          "start_s": 13.158,
+          "end_s": 13.562,
+          "alignment_score": 0.775,
+          "native_segment_id": "segment_0003",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 9,
+          "word": "on.",
+          "start_s": 13.663,
+          "end_s": 13.744,
+          "alignment_score": 0.952,
+          "native_segment_id": "segment_0003",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0003",
+      "native_segment_id": "segment_0004",
+      "start_s": 15.893,
+      "end_s": 16.678,
+      "speaker_id": "SPEAKER_00",
+      "text": "What's going on, guys?",
+      "words": [
+        {
+          "index": 10,
+          "word": "What's",
+          "start_s": 15.893,
+          "end_s": 16.014,
+          "alignment_score": 0.178,
+          "native_segment_id": "segment_0004",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 11,
+          "word": "going",
+          "start_s": 16.034,
+          "end_s": 16.215,
+          "alignment_score": 0.655,
+          "native_segment_id": "segment_0004",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 12,
+          "word": "on,",
+          "start_s": 16.235,
+          "end_s": 16.295,
+          "alignment_score": 0.023,
+          "native_segment_id": "segment_0004",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 13,
+          "word": "guys?",
+          "start_s": 16.336,
+          "end_s": 16.678,
+          "alignment_score": 0.685,
+          "native_segment_id": "segment_0004",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0004",
+      "native_segment_id": "segment_0004",
+      "start_s": 16.718,
+      "end_s": 17.926,
+      "speaker_id": "SPEAKER_00",
+      "text": "You ready to get this shit done?",
+      "words": [
+        {
+          "index": 14,
+          "word": "You",
+          "start_s": 16.718,
+          "end_s": 16.879,
+          "alignment_score": 0.668,
+          "native_segment_id": "segment_0004",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 15,
+          "word": "ready",
+          "start_s": 16.92,
+          "end_s": 17.081,
+          "alignment_score": 0.848,
+          "native_segment_id": "segment_0004",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 16,
+          "word": "to",
+          "start_s": 17.101,
+          "end_s": 17.161,
+          "alignment_score": 0.726,
+          "native_segment_id": "segment_0004",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 17,
+          "word": "get",
+          "start_s": 17.201,
+          "end_s": 17.322,
+          "alignment_score": 0.885,
+          "native_segment_id": "segment_0004",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 18,
+          "word": "this",
+          "start_s": 17.363,
+          "end_s": 17.463,
+          "alignment_score": 0.636,
+          "native_segment_id": "segment_0004",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 19,
+          "word": "shit",
+          "start_s": 17.504,
+          "end_s": 17.685,
+          "alignment_score": 0.875,
+          "native_segment_id": "segment_0004",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 20,
+          "word": "done?",
+          "start_s": 17.705,
+          "end_s": 17.926,
+          "alignment_score": 0.849,
+          "native_segment_id": "segment_0004",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0005",
+      "native_segment_id": "segment_0006",
+      "start_s": 23.012,
+      "end_s": 24.335,
+      "speaker_id": "SPEAKER_00",
+      "text": "Alright, let's get this shit done then.",
+      "words": [
+        {
+          "index": 21,
+          "word": "Alright,",
+          "start_s": 23.012,
+          "end_s": 23.292,
+          "alignment_score": 0.697,
+          "native_segment_id": "segment_0006",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 22,
+          "word": "let's",
+          "start_s": 23.312,
+          "end_s": 23.453,
+          "alignment_score": 0.136,
+          "native_segment_id": "segment_0006",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 23,
+          "word": "get",
+          "start_s": 23.493,
+          "end_s": 23.593,
+          "alignment_score": 0.4,
+          "native_segment_id": "segment_0006",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 24,
+          "word": "this",
+          "start_s": 23.633,
+          "end_s": 23.713,
+          "alignment_score": 0.245,
+          "native_segment_id": "segment_0006",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 25,
+          "word": "shit",
+          "start_s": 23.733,
+          "end_s": 23.894,
+          "alignment_score": 0.381,
+          "native_segment_id": "segment_0006",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 26,
+          "word": "done",
+          "start_s": 23.934,
+          "end_s": 24.114,
+          "alignment_score": 0.766,
+          "native_segment_id": "segment_0006",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 27,
+          "word": "then.",
+          "start_s": 24.134,
+          "end_s": 24.335,
+          "alignment_score": 0.668,
+          "native_segment_id": "segment_0006",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0006",
+      "native_segment_id": "segment_0006",
+      "start_s": 26.039,
+      "end_s": 26.259,
+      "speaker_id": "SPEAKER_00",
+      "text": "Alright.",
+      "words": [
+        {
+          "index": 28,
+          "word": "Alright.",
+          "start_s": 26.039,
+          "end_s": 26.259,
+          "alignment_score": 0.419,
+          "native_segment_id": "segment_0006",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0007",
+      "native_segment_id": "segment_0008",
+      "start_s": 28.802,
+      "end_s": 30.326,
+      "speaker_id": "SPEAKER_00",
+      "text": "I need to put this steak somewhere.",
+      "words": [
+        {
+          "index": 29,
+          "word": "I",
+          "start_s": 28.802,
+          "end_s": 28.842,
+          "alignment_score": 0.995,
+          "native_segment_id": "segment_0008",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 30,
+          "word": "need",
+          "start_s": 28.882,
+          "end_s": 29.022,
+          "alignment_score": 0.924,
+          "native_segment_id": "segment_0008",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 31,
+          "word": "to",
+          "start_s": 29.042,
+          "end_s": 29.163,
+          "alignment_score": 0.122,
+          "native_segment_id": "segment_0008",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 32,
+          "word": "put",
+          "start_s": 29.183,
+          "end_s": 29.343,
+          "alignment_score": 0.685,
+          "native_segment_id": "segment_0008",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 33,
+          "word": "this",
+          "start_s": 29.363,
+          "end_s": 29.504,
+          "alignment_score": 0.692,
+          "native_segment_id": "segment_0008",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 34,
+          "word": "steak",
+          "start_s": 29.584,
+          "end_s": 29.925,
+          "alignment_score": 0.709,
+          "native_segment_id": "segment_0008",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 35,
+          "word": "somewhere.",
+          "start_s": 29.965,
+          "end_s": 30.326,
+          "alignment_score": 0.62,
+          "native_segment_id": "segment_0008",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0008",
+      "native_segment_id": "segment_0008",
+      "start_s": 30.346,
+      "end_s": 31.288,
+      "speaker_id": "SPEAKER_00",
+      "text": "We'll put it down right here.",
+      "words": [
+        {
+          "index": 36,
+          "word": "We'll",
+          "start_s": 30.346,
+          "end_s": 30.466,
+          "alignment_score": 0.115,
+          "native_segment_id": "segment_0008",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 37,
+          "word": "put",
+          "start_s": 30.486,
+          "end_s": 30.546,
+          "alignment_score": 0.002,
+          "native_segment_id": "segment_0008",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 38,
+          "word": "it",
+          "start_s": 30.566,
+          "end_s": 30.667,
+          "alignment_score": 0.542,
+          "native_segment_id": "segment_0008",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 39,
+          "word": "down",
+          "start_s": 30.687,
+          "end_s": 30.867,
+          "alignment_score": 0.976,
+          "native_segment_id": "segment_0008",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 40,
+          "word": "right",
+          "start_s": 30.907,
+          "end_s": 31.088,
+          "alignment_score": 0.801,
+          "native_segment_id": "segment_0008",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 41,
+          "word": "here.",
+          "start_s": 31.128,
+          "end_s": 31.288,
+          "alignment_score": 0.856,
+          "native_segment_id": "segment_0008",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0009",
+      "native_segment_id": "segment_0010",
+      "start_s": 33.861,
+      "end_s": 34.181,
+      "speaker_id": "SPEAKER_00",
+      "text": "Okay.",
+      "words": [
+        {
+          "index": 42,
+          "word": "Okay.",
+          "start_s": 33.861,
+          "end_s": 34.181,
+          "alignment_score": 0.64,
+          "native_segment_id": "segment_0010",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0010",
+      "native_segment_id": "segment_0010",
+      "start_s": 34.943,
+      "end_s": 36.585,
+      "speaker_id": "SPEAKER_00",
+      "text": "I got a steak right here.",
+      "words": [
+        {
+          "index": 43,
+          "word": "I",
+          "start_s": 34.943,
+          "end_s": 35.023,
+          "alignment_score": 0.739,
+          "native_segment_id": "segment_0010",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 44,
+          "word": "got",
+          "start_s": 35.043,
+          "end_s": 35.243,
+          "alignment_score": 0.882,
+          "native_segment_id": "segment_0010",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 45,
+          "word": "a",
+          "start_s": 35.283,
+          "end_s": 35.363,
+          "alignment_score": 0.67,
+          "native_segment_id": "segment_0010",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 46,
+          "word": "steak",
+          "start_s": 35.403,
+          "end_s": 35.764,
+          "alignment_score": 0.746,
+          "native_segment_id": "segment_0010",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 47,
+          "word": "right",
+          "start_s": 35.884,
+          "end_s": 36.145,
+          "alignment_score": 0.88,
+          "native_segment_id": "segment_0010",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 48,
+          "word": "here.",
+          "start_s": 36.245,
+          "end_s": 36.585,
+          "alignment_score": 0.926,
+          "native_segment_id": "segment_0010",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0011",
+      "native_segment_id": "segment_0010",
+      "start_s": 36.605,
+      "end_s": 38.709,
+      "speaker_id": "SPEAKER_00",
+      "text": "You got it, cool.",
+      "words": [
+        {
+          "index": 49,
+          "word": "You",
+          "start_s": 36.605,
+          "end_s": 36.666,
+          "alignment_score": 0.0,
+          "native_segment_id": "segment_0010",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 50,
+          "word": "got",
+          "start_s": 38.028,
+          "end_s": 38.228,
+          "alignment_score": 0.966,
+          "native_segment_id": "segment_0010",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 51,
+          "word": "it,",
+          "start_s": 38.288,
+          "end_s": 38.368,
+          "alignment_score": 0.706,
+          "native_segment_id": "segment_0010",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 52,
+          "word": "cool.",
+          "start_s": 38.409,
+          "end_s": 38.709,
+          "alignment_score": 0.93,
+          "native_segment_id": "segment_0010",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0012",
+      "native_segment_id": "segment_0012",
+      "start_s": 42.274,
+      "end_s": 42.435,
+      "speaker_id": "SPEAKER_00",
+      "text": "But.",
+      "words": [
+        {
+          "index": 53,
+          "word": "But.",
+          "start_s": 42.274,
+          "end_s": 42.435,
+          "alignment_score": 0.714,
+          "native_segment_id": "segment_0012",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0013",
+      "native_segment_id": "segment_0012",
+      "start_s": 43.421,
+      "end_s": 44.166,
+      "speaker_id": "SPEAKER_00",
+      "text": "Let me put it down.",
+      "words": [
+        {
+          "index": 54,
+          "word": "Let",
+          "start_s": 43.421,
+          "end_s": 43.502,
+          "alignment_score": 0.496,
+          "native_segment_id": "segment_0012",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 55,
+          "word": "me",
+          "start_s": 43.542,
+          "end_s": 43.582,
+          "alignment_score": 0.004,
+          "native_segment_id": "segment_0012",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 56,
+          "word": "put",
+          "start_s": 43.602,
+          "end_s": 43.743,
+          "alignment_score": 0.915,
+          "native_segment_id": "segment_0012",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 57,
+          "word": "it",
+          "start_s": 43.784,
+          "end_s": 43.844,
+          "alignment_score": 0.74,
+          "native_segment_id": "segment_0012",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 58,
+          "word": "down.",
+          "start_s": 43.884,
+          "end_s": 44.166,
+          "alignment_score": 0.926,
+          "native_segment_id": "segment_0012",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0014",
+      "native_segment_id": "segment_0014",
+      "start_s": 48.781,
+      "end_s": 49.543,
+      "speaker_id": "SPEAKER_00",
+      "text": "Okay, plate.",
+      "words": [
+        {
+          "index": 59,
+          "word": "Okay,",
+          "start_s": 48.781,
+          "end_s": 48.982,
+          "alignment_score": 0.394,
+          "native_segment_id": "segment_0014",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 60,
+          "word": "plate.",
+          "start_s": 49.182,
+          "end_s": 49.543,
+          "alignment_score": 0.82,
+          "native_segment_id": "segment_0014",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0015",
+      "native_segment_id": "segment_0014",
+      "start_s": 50.425,
+      "end_s": 51.788,
+      "speaker_id": "SPEAKER_00",
+      "text": "Alright, I got the steak down.",
+      "words": [
+        {
+          "index": 61,
+          "word": "Alright,",
+          "start_s": 50.425,
+          "end_s": 50.626,
+          "alignment_score": 0.215,
+          "native_segment_id": "segment_0014",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 62,
+          "word": "I",
+          "start_s": 50.666,
+          "end_s": 50.746,
+          "alignment_score": 0.622,
+          "native_segment_id": "segment_0014",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 63,
+          "word": "got",
+          "start_s": 50.786,
+          "end_s": 50.926,
+          "alignment_score": 0.975,
+          "native_segment_id": "segment_0014",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 64,
+          "word": "the",
+          "start_s": 50.966,
+          "end_s": 51.067,
+          "alignment_score": 0.945,
+          "native_segment_id": "segment_0014",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 65,
+          "word": "steak",
+          "start_s": 51.107,
+          "end_s": 51.428,
+          "alignment_score": 0.793,
+          "native_segment_id": "segment_0014",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 66,
+          "word": "down.",
+          "start_s": 51.468,
+          "end_s": 51.788,
+          "alignment_score": 0.988,
+          "native_segment_id": "segment_0014",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0016",
+      "native_segment_id": "segment_0016",
+      "start_s": 55.311,
+      "end_s": 57.057,
+      "speaker_id": "SPEAKER_00",
+      "text": "Okay, now we just gotta get the onion soup.",
+      "words": [
+        {
+          "index": 67,
+          "word": "Okay,",
+          "start_s": 55.311,
+          "end_s": 55.592,
+          "alignment_score": 0.573,
+          "native_segment_id": "segment_0016",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 68,
+          "word": "now",
+          "start_s": 55.632,
+          "end_s": 55.713,
+          "alignment_score": 0.624,
+          "native_segment_id": "segment_0016",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 69,
+          "word": "we",
+          "start_s": 55.733,
+          "end_s": 55.773,
+          "alignment_score": 0.077,
+          "native_segment_id": "segment_0016",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 70,
+          "word": "just",
+          "start_s": 55.793,
+          "end_s": 55.893,
+          "alignment_score": 0.325,
+          "native_segment_id": "segment_0016",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 71,
+          "word": "gotta",
+          "start_s": 55.913,
+          "end_s": 56.074,
+          "alignment_score": 0.266,
+          "native_segment_id": "segment_0016",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 72,
+          "word": "get",
+          "start_s": 56.094,
+          "end_s": 56.214,
+          "alignment_score": 0.868,
+          "native_segment_id": "segment_0016",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 73,
+          "word": "the",
+          "start_s": 56.255,
+          "end_s": 56.315,
+          "alignment_score": 0.931,
+          "native_segment_id": "segment_0016",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 74,
+          "word": "onion",
+          "start_s": 56.395,
+          "end_s": 56.696,
+          "alignment_score": 0.612,
+          "native_segment_id": "segment_0016",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 75,
+          "word": "soup.",
+          "start_s": 56.756,
+          "end_s": 57.057,
+          "alignment_score": 0.889,
+          "native_segment_id": "segment_0016",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0017",
+      "native_segment_id": "segment_0018",
+      "start_s": 62.213,
+      "end_s": 62.736,
+      "speaker_id": "SPEAKER_00",
+      "text": "Oh, you got it?",
+      "words": [
+        {
+          "index": 76,
+          "word": "Oh,",
+          "start_s": 62.213,
+          "end_s": 62.314,
+          "alignment_score": 0.432,
+          "native_segment_id": "segment_0018",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 77,
+          "word": "you",
+          "start_s": 62.334,
+          "end_s": 62.454,
+          "alignment_score": 0.251,
+          "native_segment_id": "segment_0018",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 78,
+          "word": "got",
+          "start_s": 62.474,
+          "end_s": 62.595,
+          "alignment_score": 0.387,
+          "native_segment_id": "segment_0018",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 79,
+          "word": "it?",
+          "start_s": 62.655,
+          "end_s": 62.736,
+          "alignment_score": 0.346,
+          "native_segment_id": "segment_0018",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0018",
+      "native_segment_id": "segment_0018",
+      "start_s": 62.756,
+      "end_s": 63.097,
+      "speaker_id": "SPEAKER_00",
+      "text": "Okay, cool.",
+      "words": [
+        {
+          "index": 80,
+          "word": "Okay,",
+          "start_s": 62.756,
+          "end_s": 62.876,
+          "alignment_score": 0.13,
+          "native_segment_id": "segment_0018",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 81,
+          "word": "cool.",
+          "start_s": 62.916,
+          "end_s": 63.097,
+          "alignment_score": 0.636,
+          "native_segment_id": "segment_0018",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0019",
+      "native_segment_id": "segment_0020",
+      "start_s": 66.412,
+      "end_s": 68.096,
+      "speaker_id": "SPEAKER_00",
+      "text": "Here, I'll go ahead and put another one down.",
+      "words": [
+        {
+          "index": 82,
+          "word": "Here,",
+          "start_s": 66.412,
+          "end_s": 66.592,
+          "alignment_score": 0.728,
+          "native_segment_id": "segment_0020",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 83,
+          "word": "I'll",
+          "start_s": 66.632,
+          "end_s": 66.753,
+          "alignment_score": 0.286,
+          "native_segment_id": "segment_0020",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 84,
+          "word": "go",
+          "start_s": 66.773,
+          "end_s": 66.913,
+          "alignment_score": 0.968,
+          "native_segment_id": "segment_0020",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 85,
+          "word": "ahead",
+          "start_s": 66.933,
+          "end_s": 67.094,
+          "alignment_score": 0.464,
+          "native_segment_id": "segment_0020",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 86,
+          "word": "and",
+          "start_s": 67.114,
+          "end_s": 67.214,
+          "alignment_score": 0.835,
+          "native_segment_id": "segment_0020",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 87,
+          "word": "put",
+          "start_s": 67.234,
+          "end_s": 67.374,
+          "alignment_score": 0.899,
+          "native_segment_id": "segment_0020",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 88,
+          "word": "another",
+          "start_s": 67.394,
+          "end_s": 67.615,
+          "alignment_score": 0.293,
+          "native_segment_id": "segment_0020",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 89,
+          "word": "one",
+          "start_s": 67.695,
+          "end_s": 67.816,
+          "alignment_score": 0.956,
+          "native_segment_id": "segment_0020",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 90,
+          "word": "down.",
+          "start_s": 67.856,
+          "end_s": 68.096,
+          "alignment_score": 0.98,
+          "native_segment_id": "segment_0020",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0020",
+      "native_segment_id": "segment_0022",
+      "start_s": 73.533,
+      "end_s": 74.517,
+      "speaker_id": "SPEAKER_00",
+      "text": "Cool, we got that one.",
+      "words": [
+        {
+          "index": 91,
+          "word": "Cool,",
+          "start_s": 73.533,
+          "end_s": 73.713,
+          "alignment_score": 0.572,
+          "native_segment_id": "segment_0022",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 92,
+          "word": "we",
+          "start_s": 73.774,
+          "end_s": 73.854,
+          "alignment_score": 0.324,
+          "native_segment_id": "segment_0022",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 93,
+          "word": "got",
+          "start_s": 73.894,
+          "end_s": 74.035,
+          "alignment_score": 0.849,
+          "native_segment_id": "segment_0022",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 94,
+          "word": "that",
+          "start_s": 74.075,
+          "end_s": 74.236,
+          "alignment_score": 0.826,
+          "native_segment_id": "segment_0022",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 95,
+          "word": "one.",
+          "start_s": 74.396,
+          "end_s": 74.517,
+          "alignment_score": 0.944,
+          "native_segment_id": "segment_0022",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0021",
+      "native_segment_id": "segment_0024",
+      "start_s": 80.175,
+      "end_s": 80.763,
+      "speaker_id": "SPEAKER_00",
+      "text": "Sounds good.",
+      "words": [
+        {
+          "index": 96,
+          "word": "Sounds",
+          "start_s": 80.175,
+          "end_s": 80.459,
+          "alignment_score": 0.814,
+          "native_segment_id": "segment_0024",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 97,
+          "word": "good.",
+          "start_s": 80.499,
+          "end_s": 80.763,
+          "alignment_score": 0.953,
+          "native_segment_id": "segment_0024",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0022",
+      "native_segment_id": "segment_0026",
+      "start_s": 84.982,
+      "end_s": 85.243,
+      "speaker_id": "SPEAKER_00",
+      "text": "Okay.",
+      "words": [
+        {
+          "index": 98,
+          "word": "Okay.",
+          "start_s": 84.982,
+          "end_s": 85.243,
+          "alignment_score": 0.492,
+          "native_segment_id": "segment_0026",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0023",
+      "native_segment_id": "segment_0026",
+      "start_s": 85.785,
+      "end_s": 86.768,
+      "speaker_id": "SPEAKER_00",
+      "text": "We got the rest of it down.",
+      "words": [
+        {
+          "index": 99,
+          "word": "We",
+          "start_s": 85.785,
+          "end_s": 85.905,
+          "alignment_score": 0.828,
+          "native_segment_id": "segment_0026",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 100,
+          "word": "got",
+          "start_s": 85.925,
+          "end_s": 86.046,
+          "alignment_score": 0.571,
+          "native_segment_id": "segment_0026",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 101,
+          "word": "the",
+          "start_s": 86.066,
+          "end_s": 86.126,
+          "alignment_score": 0.996,
+          "native_segment_id": "segment_0026",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 102,
+          "word": "rest",
+          "start_s": 86.166,
+          "end_s": 86.327,
+          "alignment_score": 0.805,
+          "native_segment_id": "segment_0026",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 103,
+          "word": "of",
+          "start_s": 86.367,
+          "end_s": 86.407,
+          "alignment_score": 0.994,
+          "native_segment_id": "segment_0026",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 104,
+          "word": "it",
+          "start_s": 86.427,
+          "end_s": 86.507,
+          "alignment_score": 0.166,
+          "native_segment_id": "segment_0026",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 105,
+          "word": "down.",
+          "start_s": 86.547,
+          "end_s": 86.768,
+          "alignment_score": 0.884,
+          "native_segment_id": "segment_0026",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0024",
+      "native_segment_id": "segment_0027",
+      "start_s": 88.98,
+      "end_s": 90.942,
+      "speaker_id": "SPEAKER_00",
+      "text": "Alright, I'll cook it and I'll go ahead and deliver it.",
+      "words": [
+        {
+          "index": 106,
+          "word": "Alright,",
+          "start_s": 88.98,
+          "end_s": 89.16,
+          "alignment_score": 0.075,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 107,
+          "word": "I'll",
+          "start_s": 89.221,
+          "end_s": 89.361,
+          "alignment_score": 0.539,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 108,
+          "word": "cook",
+          "start_s": 89.401,
+          "end_s": 89.601,
+          "alignment_score": 0.798,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 109,
+          "word": "it",
+          "start_s": 89.621,
+          "end_s": 89.681,
+          "alignment_score": 0.246,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 110,
+          "word": "and",
+          "start_s": 89.701,
+          "end_s": 89.781,
+          "alignment_score": 0.547,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 111,
+          "word": "I'll",
+          "start_s": 89.841,
+          "end_s": 90.061,
+          "alignment_score": 0.538,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 112,
+          "word": "go",
+          "start_s": 90.101,
+          "end_s": 90.141,
+          "alignment_score": 0.477,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 113,
+          "word": "ahead",
+          "start_s": 90.161,
+          "end_s": 90.282,
+          "alignment_score": 0.127,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 114,
+          "word": "and",
+          "start_s": 90.322,
+          "end_s": 90.422,
+          "alignment_score": 0.752,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 115,
+          "word": "deliver",
+          "start_s": 90.462,
+          "end_s": 90.802,
+          "alignment_score": 0.928,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 116,
+          "word": "it.",
+          "start_s": 90.862,
+          "end_s": 90.942,
+          "alignment_score": 0.812,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0025",
+      "native_segment_id": "segment_0027",
+      "start_s": 91.543,
+      "end_s": 92.344,
+      "speaker_id": "SPEAKER_00",
+      "text": "Oh, you got it, Fox?",
+      "words": [
+        {
+          "index": 117,
+          "word": "Oh,",
+          "start_s": 91.543,
+          "end_s": 91.643,
+          "alignment_score": 0.569,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 118,
+          "word": "you",
+          "start_s": 91.663,
+          "end_s": 91.783,
+          "alignment_score": 0.554,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 119,
+          "word": "got",
+          "start_s": 91.823,
+          "end_s": 91.963,
+          "alignment_score": 0.836,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 120,
+          "word": "it,",
+          "start_s": 92.003,
+          "end_s": 92.063,
+          "alignment_score": 0.584,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 121,
+          "word": "Fox?",
+          "start_s": 92.083,
+          "end_s": 92.344,
+          "alignment_score": 0.706,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0026",
+      "native_segment_id": "segment_0027",
+      "start_s": 92.384,
+      "end_s": 92.904,
+      "speaker_id": "SPEAKER_00",
+      "text": "Okay, cool.",
+      "words": [
+        {
+          "index": 122,
+          "word": "Okay,",
+          "start_s": 92.384,
+          "end_s": 92.664,
+          "alignment_score": 0.48,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 123,
+          "word": "cool.",
+          "start_s": 92.684,
+          "end_s": 92.904,
+          "alignment_score": 0.832,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0027",
+      "native_segment_id": "segment_0027",
+      "start_s": 94.726,
+      "end_s": 94.946,
+      "speaker_id": "SPEAKER_00",
+      "text": "Cool.",
+      "words": [
+        {
+          "index": 124,
+          "word": "Cool.",
+          "start_s": 94.726,
+          "end_s": 94.946,
+          "alignment_score": 0.614,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    },
+    {
+      "id": "aligned_segment_0028",
+      "native_segment_id": "segment_0027",
+      "start_s": 96.848,
+      "end_s": 97.609,
+      "speaker_id": "SPEAKER_00",
+      "text": "Damn, that was fast.",
+      "words": [
+        {
+          "index": 125,
+          "word": "Damn,",
+          "start_s": 96.848,
+          "end_s": 97.129,
+          "alignment_score": 0.709,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 126,
+          "word": "that",
+          "start_s": 97.149,
+          "end_s": 97.249,
+          "alignment_score": 0.119,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 127,
+          "word": "was",
+          "start_s": 97.269,
+          "end_s": 97.369,
+          "alignment_score": 0.389,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        },
+        {
+          "index": 128,
+          "word": "fast.",
+          "start_s": 97.409,
+          "end_s": 97.609,
+          "alignment_score": 0.647,
+          "native_segment_id": "segment_0027",
+          "speaker_id": "SPEAKER_00"
+        }
+      ]
+    }
+  ],
+  "word_segments": [
+    {
+      "segment_id": "aligned_segment_0000",
+      "index": 0,
+      "word": "What's",
+      "start_s": 7.232,
+      "end_s": 7.413,
+      "alignment_score": 0.245,
+      "native_segment_id": "segment_0001",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0000",
+      "index": 1,
+      "word": "going",
+      "start_s": 7.433,
+      "end_s": 7.614,
+      "alignment_score": 0.765,
+      "native_segment_id": "segment_0001",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0000",
+      "index": 2,
+      "word": "on?",
+      "start_s": 7.816,
+      "end_s": 7.916,
+      "alignment_score": 0.969,
+      "native_segment_id": "segment_0001",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0001",
+      "index": 3,
+      "word": "Yo.",
+      "start_s": 10.073,
+      "end_s": 10.337,
+      "alignment_score": 0.941,
+      "native_segment_id": "segment_0002",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0002",
+      "index": 4,
+      "word": "Let",
+      "start_s": 12.632,
+      "end_s": 12.754,
+      "alignment_score": 0.709,
+      "native_segment_id": "segment_0003",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0002",
+      "index": 5,
+      "word": "me",
+      "start_s": 12.774,
+      "end_s": 12.855,
+      "alignment_score": 0.747,
+      "native_segment_id": "segment_0003",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0002",
+      "index": 6,
+      "word": "get",
+      "start_s": 12.875,
+      "end_s": 12.996,
+      "alignment_score": 0.875,
+      "native_segment_id": "segment_0003",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0002",
+      "index": 7,
+      "word": "my",
+      "start_s": 13.037,
+      "end_s": 13.138,
+      "alignment_score": 0.859,
+      "native_segment_id": "segment_0003",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0002",
+      "index": 8,
+      "word": "headphones",
+      "start_s": 13.158,
+      "end_s": 13.562,
+      "alignment_score": 0.775,
+      "native_segment_id": "segment_0003",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0002",
+      "index": 9,
+      "word": "on.",
+      "start_s": 13.663,
+      "end_s": 13.744,
+      "alignment_score": 0.952,
+      "native_segment_id": "segment_0003",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0003",
+      "index": 10,
+      "word": "What's",
+      "start_s": 15.893,
+      "end_s": 16.014,
+      "alignment_score": 0.178,
+      "native_segment_id": "segment_0004",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0003",
+      "index": 11,
+      "word": "going",
+      "start_s": 16.034,
+      "end_s": 16.215,
+      "alignment_score": 0.655,
+      "native_segment_id": "segment_0004",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0003",
+      "index": 12,
+      "word": "on,",
+      "start_s": 16.235,
+      "end_s": 16.295,
+      "alignment_score": 0.023,
+      "native_segment_id": "segment_0004",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0003",
+      "index": 13,
+      "word": "guys?",
+      "start_s": 16.336,
+      "end_s": 16.678,
+      "alignment_score": 0.685,
+      "native_segment_id": "segment_0004",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0004",
+      "index": 14,
+      "word": "You",
+      "start_s": 16.718,
+      "end_s": 16.879,
+      "alignment_score": 0.668,
+      "native_segment_id": "segment_0004",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0004",
+      "index": 15,
+      "word": "ready",
+      "start_s": 16.92,
+      "end_s": 17.081,
+      "alignment_score": 0.848,
+      "native_segment_id": "segment_0004",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0004",
+      "index": 16,
+      "word": "to",
+      "start_s": 17.101,
+      "end_s": 17.161,
+      "alignment_score": 0.726,
+      "native_segment_id": "segment_0004",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0004",
+      "index": 17,
+      "word": "get",
+      "start_s": 17.201,
+      "end_s": 17.322,
+      "alignment_score": 0.885,
+      "native_segment_id": "segment_0004",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0004",
+      "index": 18,
+      "word": "this",
+      "start_s": 17.363,
+      "end_s": 17.463,
+      "alignment_score": 0.636,
+      "native_segment_id": "segment_0004",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0004",
+      "index": 19,
+      "word": "shit",
+      "start_s": 17.504,
+      "end_s": 17.685,
+      "alignment_score": 0.875,
+      "native_segment_id": "segment_0004",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0004",
+      "index": 20,
+      "word": "done?",
+      "start_s": 17.705,
+      "end_s": 17.926,
+      "alignment_score": 0.849,
+      "native_segment_id": "segment_0004",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0005",
+      "index": 21,
+      "word": "Alright,",
+      "start_s": 23.012,
+      "end_s": 23.292,
+      "alignment_score": 0.697,
+      "native_segment_id": "segment_0006",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0005",
+      "index": 22,
+      "word": "let's",
+      "start_s": 23.312,
+      "end_s": 23.453,
+      "alignment_score": 0.136,
+      "native_segment_id": "segment_0006",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0005",
+      "index": 23,
+      "word": "get",
+      "start_s": 23.493,
+      "end_s": 23.593,
+      "alignment_score": 0.4,
+      "native_segment_id": "segment_0006",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0005",
+      "index": 24,
+      "word": "this",
+      "start_s": 23.633,
+      "end_s": 23.713,
+      "alignment_score": 0.245,
+      "native_segment_id": "segment_0006",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0005",
+      "index": 25,
+      "word": "shit",
+      "start_s": 23.733,
+      "end_s": 23.894,
+      "alignment_score": 0.381,
+      "native_segment_id": "segment_0006",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0005",
+      "index": 26,
+      "word": "done",
+      "start_s": 23.934,
+      "end_s": 24.114,
+      "alignment_score": 0.766,
+      "native_segment_id": "segment_0006",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0005",
+      "index": 27,
+      "word": "then.",
+      "start_s": 24.134,
+      "end_s": 24.335,
+      "alignment_score": 0.668,
+      "native_segment_id": "segment_0006",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0006",
+      "index": 28,
+      "word": "Alright.",
+      "start_s": 26.039,
+      "end_s": 26.259,
+      "alignment_score": 0.419,
+      "native_segment_id": "segment_0006",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0007",
+      "index": 29,
+      "word": "I",
+      "start_s": 28.802,
+      "end_s": 28.842,
+      "alignment_score": 0.995,
+      "native_segment_id": "segment_0008",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0007",
+      "index": 30,
+      "word": "need",
+      "start_s": 28.882,
+      "end_s": 29.022,
+      "alignment_score": 0.924,
+      "native_segment_id": "segment_0008",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0007",
+      "index": 31,
+      "word": "to",
+      "start_s": 29.042,
+      "end_s": 29.163,
+      "alignment_score": 0.122,
+      "native_segment_id": "segment_0008",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0007",
+      "index": 32,
+      "word": "put",
+      "start_s": 29.183,
+      "end_s": 29.343,
+      "alignment_score": 0.685,
+      "native_segment_id": "segment_0008",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0007",
+      "index": 33,
+      "word": "this",
+      "start_s": 29.363,
+      "end_s": 29.504,
+      "alignment_score": 0.692,
+      "native_segment_id": "segment_0008",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0007",
+      "index": 34,
+      "word": "steak",
+      "start_s": 29.584,
+      "end_s": 29.925,
+      "alignment_score": 0.709,
+      "native_segment_id": "segment_0008",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0007",
+      "index": 35,
+      "word": "somewhere.",
+      "start_s": 29.965,
+      "end_s": 30.326,
+      "alignment_score": 0.62,
+      "native_segment_id": "segment_0008",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0008",
+      "index": 36,
+      "word": "We'll",
+      "start_s": 30.346,
+      "end_s": 30.466,
+      "alignment_score": 0.115,
+      "native_segment_id": "segment_0008",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0008",
+      "index": 37,
+      "word": "put",
+      "start_s": 30.486,
+      "end_s": 30.546,
+      "alignment_score": 0.002,
+      "native_segment_id": "segment_0008",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0008",
+      "index": 38,
+      "word": "it",
+      "start_s": 30.566,
+      "end_s": 30.667,
+      "alignment_score": 0.542,
+      "native_segment_id": "segment_0008",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0008",
+      "index": 39,
+      "word": "down",
+      "start_s": 30.687,
+      "end_s": 30.867,
+      "alignment_score": 0.976,
+      "native_segment_id": "segment_0008",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0008",
+      "index": 40,
+      "word": "right",
+      "start_s": 30.907,
+      "end_s": 31.088,
+      "alignment_score": 0.801,
+      "native_segment_id": "segment_0008",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0008",
+      "index": 41,
+      "word": "here.",
+      "start_s": 31.128,
+      "end_s": 31.288,
+      "alignment_score": 0.856,
+      "native_segment_id": "segment_0008",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0009",
+      "index": 42,
+      "word": "Okay.",
+      "start_s": 33.861,
+      "end_s": 34.181,
+      "alignment_score": 0.64,
+      "native_segment_id": "segment_0010",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0010",
+      "index": 43,
+      "word": "I",
+      "start_s": 34.943,
+      "end_s": 35.023,
+      "alignment_score": 0.739,
+      "native_segment_id": "segment_0010",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0010",
+      "index": 44,
+      "word": "got",
+      "start_s": 35.043,
+      "end_s": 35.243,
+      "alignment_score": 0.882,
+      "native_segment_id": "segment_0010",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0010",
+      "index": 45,
+      "word": "a",
+      "start_s": 35.283,
+      "end_s": 35.363,
+      "alignment_score": 0.67,
+      "native_segment_id": "segment_0010",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0010",
+      "index": 46,
+      "word": "steak",
+      "start_s": 35.403,
+      "end_s": 35.764,
+      "alignment_score": 0.746,
+      "native_segment_id": "segment_0010",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0010",
+      "index": 47,
+      "word": "right",
+      "start_s": 35.884,
+      "end_s": 36.145,
+      "alignment_score": 0.88,
+      "native_segment_id": "segment_0010",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0010",
+      "index": 48,
+      "word": "here.",
+      "start_s": 36.245,
+      "end_s": 36.585,
+      "alignment_score": 0.926,
+      "native_segment_id": "segment_0010",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0011",
+      "index": 49,
+      "word": "You",
+      "start_s": 36.605,
+      "end_s": 36.666,
+      "alignment_score": 0.0,
+      "native_segment_id": "segment_0010",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0011",
+      "index": 50,
+      "word": "got",
+      "start_s": 38.028,
+      "end_s": 38.228,
+      "alignment_score": 0.966,
+      "native_segment_id": "segment_0010",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0011",
+      "index": 51,
+      "word": "it,",
+      "start_s": 38.288,
+      "end_s": 38.368,
+      "alignment_score": 0.706,
+      "native_segment_id": "segment_0010",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0011",
+      "index": 52,
+      "word": "cool.",
+      "start_s": 38.409,
+      "end_s": 38.709,
+      "alignment_score": 0.93,
+      "native_segment_id": "segment_0010",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0012",
+      "index": 53,
+      "word": "But.",
+      "start_s": 42.274,
+      "end_s": 42.435,
+      "alignment_score": 0.714,
+      "native_segment_id": "segment_0012",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0013",
+      "index": 54,
+      "word": "Let",
+      "start_s": 43.421,
+      "end_s": 43.502,
+      "alignment_score": 0.496,
+      "native_segment_id": "segment_0012",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0013",
+      "index": 55,
+      "word": "me",
+      "start_s": 43.542,
+      "end_s": 43.582,
+      "alignment_score": 0.004,
+      "native_segment_id": "segment_0012",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0013",
+      "index": 56,
+      "word": "put",
+      "start_s": 43.602,
+      "end_s": 43.743,
+      "alignment_score": 0.915,
+      "native_segment_id": "segment_0012",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0013",
+      "index": 57,
+      "word": "it",
+      "start_s": 43.784,
+      "end_s": 43.844,
+      "alignment_score": 0.74,
+      "native_segment_id": "segment_0012",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0013",
+      "index": 58,
+      "word": "down.",
+      "start_s": 43.884,
+      "end_s": 44.166,
+      "alignment_score": 0.926,
+      "native_segment_id": "segment_0012",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0014",
+      "index": 59,
+      "word": "Okay,",
+      "start_s": 48.781,
+      "end_s": 48.982,
+      "alignment_score": 0.394,
+      "native_segment_id": "segment_0014",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0014",
+      "index": 60,
+      "word": "plate.",
+      "start_s": 49.182,
+      "end_s": 49.543,
+      "alignment_score": 0.82,
+      "native_segment_id": "segment_0014",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0015",
+      "index": 61,
+      "word": "Alright,",
+      "start_s": 50.425,
+      "end_s": 50.626,
+      "alignment_score": 0.215,
+      "native_segment_id": "segment_0014",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0015",
+      "index": 62,
+      "word": "I",
+      "start_s": 50.666,
+      "end_s": 50.746,
+      "alignment_score": 0.622,
+      "native_segment_id": "segment_0014",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0015",
+      "index": 63,
+      "word": "got",
+      "start_s": 50.786,
+      "end_s": 50.926,
+      "alignment_score": 0.975,
+      "native_segment_id": "segment_0014",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0015",
+      "index": 64,
+      "word": "the",
+      "start_s": 50.966,
+      "end_s": 51.067,
+      "alignment_score": 0.945,
+      "native_segment_id": "segment_0014",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0015",
+      "index": 65,
+      "word": "steak",
+      "start_s": 51.107,
+      "end_s": 51.428,
+      "alignment_score": 0.793,
+      "native_segment_id": "segment_0014",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0015",
+      "index": 66,
+      "word": "down.",
+      "start_s": 51.468,
+      "end_s": 51.788,
+      "alignment_score": 0.988,
+      "native_segment_id": "segment_0014",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0016",
+      "index": 67,
+      "word": "Okay,",
+      "start_s": 55.311,
+      "end_s": 55.592,
+      "alignment_score": 0.573,
+      "native_segment_id": "segment_0016",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0016",
+      "index": 68,
+      "word": "now",
+      "start_s": 55.632,
+      "end_s": 55.713,
+      "alignment_score": 0.624,
+      "native_segment_id": "segment_0016",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0016",
+      "index": 69,
+      "word": "we",
+      "start_s": 55.733,
+      "end_s": 55.773,
+      "alignment_score": 0.077,
+      "native_segment_id": "segment_0016",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0016",
+      "index": 70,
+      "word": "just",
+      "start_s": 55.793,
+      "end_s": 55.893,
+      "alignment_score": 0.325,
+      "native_segment_id": "segment_0016",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0016",
+      "index": 71,
+      "word": "gotta",
+      "start_s": 55.913,
+      "end_s": 56.074,
+      "alignment_score": 0.266,
+      "native_segment_id": "segment_0016",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0016",
+      "index": 72,
+      "word": "get",
+      "start_s": 56.094,
+      "end_s": 56.214,
+      "alignment_score": 0.868,
+      "native_segment_id": "segment_0016",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0016",
+      "index": 73,
+      "word": "the",
+      "start_s": 56.255,
+      "end_s": 56.315,
+      "alignment_score": 0.931,
+      "native_segment_id": "segment_0016",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0016",
+      "index": 74,
+      "word": "onion",
+      "start_s": 56.395,
+      "end_s": 56.696,
+      "alignment_score": 0.612,
+      "native_segment_id": "segment_0016",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0016",
+      "index": 75,
+      "word": "soup.",
+      "start_s": 56.756,
+      "end_s": 57.057,
+      "alignment_score": 0.889,
+      "native_segment_id": "segment_0016",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0017",
+      "index": 76,
+      "word": "Oh,",
+      "start_s": 62.213,
+      "end_s": 62.314,
+      "alignment_score": 0.432,
+      "native_segment_id": "segment_0018",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0017",
+      "index": 77,
+      "word": "you",
+      "start_s": 62.334,
+      "end_s": 62.454,
+      "alignment_score": 0.251,
+      "native_segment_id": "segment_0018",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0017",
+      "index": 78,
+      "word": "got",
+      "start_s": 62.474,
+      "end_s": 62.595,
+      "alignment_score": 0.387,
+      "native_segment_id": "segment_0018",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0017",
+      "index": 79,
+      "word": "it?",
+      "start_s": 62.655,
+      "end_s": 62.736,
+      "alignment_score": 0.346,
+      "native_segment_id": "segment_0018",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0018",
+      "index": 80,
+      "word": "Okay,",
+      "start_s": 62.756,
+      "end_s": 62.876,
+      "alignment_score": 0.13,
+      "native_segment_id": "segment_0018",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0018",
+      "index": 81,
+      "word": "cool.",
+      "start_s": 62.916,
+      "end_s": 63.097,
+      "alignment_score": 0.636,
+      "native_segment_id": "segment_0018",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0019",
+      "index": 82,
+      "word": "Here,",
+      "start_s": 66.412,
+      "end_s": 66.592,
+      "alignment_score": 0.728,
+      "native_segment_id": "segment_0020",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0019",
+      "index": 83,
+      "word": "I'll",
+      "start_s": 66.632,
+      "end_s": 66.753,
+      "alignment_score": 0.286,
+      "native_segment_id": "segment_0020",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0019",
+      "index": 84,
+      "word": "go",
+      "start_s": 66.773,
+      "end_s": 66.913,
+      "alignment_score": 0.968,
+      "native_segment_id": "segment_0020",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0019",
+      "index": 85,
+      "word": "ahead",
+      "start_s": 66.933,
+      "end_s": 67.094,
+      "alignment_score": 0.464,
+      "native_segment_id": "segment_0020",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0019",
+      "index": 86,
+      "word": "and",
+      "start_s": 67.114,
+      "end_s": 67.214,
+      "alignment_score": 0.835,
+      "native_segment_id": "segment_0020",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0019",
+      "index": 87,
+      "word": "put",
+      "start_s": 67.234,
+      "end_s": 67.374,
+      "alignment_score": 0.899,
+      "native_segment_id": "segment_0020",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0019",
+      "index": 88,
+      "word": "another",
+      "start_s": 67.394,
+      "end_s": 67.615,
+      "alignment_score": 0.293,
+      "native_segment_id": "segment_0020",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0019",
+      "index": 89,
+      "word": "one",
+      "start_s": 67.695,
+      "end_s": 67.816,
+      "alignment_score": 0.956,
+      "native_segment_id": "segment_0020",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0019",
+      "index": 90,
+      "word": "down.",
+      "start_s": 67.856,
+      "end_s": 68.096,
+      "alignment_score": 0.98,
+      "native_segment_id": "segment_0020",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0020",
+      "index": 91,
+      "word": "Cool,",
+      "start_s": 73.533,
+      "end_s": 73.713,
+      "alignment_score": 0.572,
+      "native_segment_id": "segment_0022",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0020",
+      "index": 92,
+      "word": "we",
+      "start_s": 73.774,
+      "end_s": 73.854,
+      "alignment_score": 0.324,
+      "native_segment_id": "segment_0022",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0020",
+      "index": 93,
+      "word": "got",
+      "start_s": 73.894,
+      "end_s": 74.035,
+      "alignment_score": 0.849,
+      "native_segment_id": "segment_0022",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0020",
+      "index": 94,
+      "word": "that",
+      "start_s": 74.075,
+      "end_s": 74.236,
+      "alignment_score": 0.826,
+      "native_segment_id": "segment_0022",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0020",
+      "index": 95,
+      "word": "one.",
+      "start_s": 74.396,
+      "end_s": 74.517,
+      "alignment_score": 0.944,
+      "native_segment_id": "segment_0022",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0021",
+      "index": 96,
+      "word": "Sounds",
+      "start_s": 80.175,
+      "end_s": 80.459,
+      "alignment_score": 0.814,
+      "native_segment_id": "segment_0024",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0021",
+      "index": 97,
+      "word": "good.",
+      "start_s": 80.499,
+      "end_s": 80.763,
+      "alignment_score": 0.953,
+      "native_segment_id": "segment_0024",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0022",
+      "index": 98,
+      "word": "Okay.",
+      "start_s": 84.982,
+      "end_s": 85.243,
+      "alignment_score": 0.492,
+      "native_segment_id": "segment_0026",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0023",
+      "index": 99,
+      "word": "We",
+      "start_s": 85.785,
+      "end_s": 85.905,
+      "alignment_score": 0.828,
+      "native_segment_id": "segment_0026",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0023",
+      "index": 100,
+      "word": "got",
+      "start_s": 85.925,
+      "end_s": 86.046,
+      "alignment_score": 0.571,
+      "native_segment_id": "segment_0026",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0023",
+      "index": 101,
+      "word": "the",
+      "start_s": 86.066,
+      "end_s": 86.126,
+      "alignment_score": 0.996,
+      "native_segment_id": "segment_0026",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0023",
+      "index": 102,
+      "word": "rest",
+      "start_s": 86.166,
+      "end_s": 86.327,
+      "alignment_score": 0.805,
+      "native_segment_id": "segment_0026",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0023",
+      "index": 103,
+      "word": "of",
+      "start_s": 86.367,
+      "end_s": 86.407,
+      "alignment_score": 0.994,
+      "native_segment_id": "segment_0026",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0023",
+      "index": 104,
+      "word": "it",
+      "start_s": 86.427,
+      "end_s": 86.507,
+      "alignment_score": 0.166,
+      "native_segment_id": "segment_0026",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0023",
+      "index": 105,
+      "word": "down.",
+      "start_s": 86.547,
+      "end_s": 86.768,
+      "alignment_score": 0.884,
+      "native_segment_id": "segment_0026",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0024",
+      "index": 106,
+      "word": "Alright,",
+      "start_s": 88.98,
+      "end_s": 89.16,
+      "alignment_score": 0.075,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0024",
+      "index": 107,
+      "word": "I'll",
+      "start_s": 89.221,
+      "end_s": 89.361,
+      "alignment_score": 0.539,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0024",
+      "index": 108,
+      "word": "cook",
+      "start_s": 89.401,
+      "end_s": 89.601,
+      "alignment_score": 0.798,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0024",
+      "index": 109,
+      "word": "it",
+      "start_s": 89.621,
+      "end_s": 89.681,
+      "alignment_score": 0.246,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0024",
+      "index": 110,
+      "word": "and",
+      "start_s": 89.701,
+      "end_s": 89.781,
+      "alignment_score": 0.547,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0024",
+      "index": 111,
+      "word": "I'll",
+      "start_s": 89.841,
+      "end_s": 90.061,
+      "alignment_score": 0.538,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0024",
+      "index": 112,
+      "word": "go",
+      "start_s": 90.101,
+      "end_s": 90.141,
+      "alignment_score": 0.477,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0024",
+      "index": 113,
+      "word": "ahead",
+      "start_s": 90.161,
+      "end_s": 90.282,
+      "alignment_score": 0.127,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0024",
+      "index": 114,
+      "word": "and",
+      "start_s": 90.322,
+      "end_s": 90.422,
+      "alignment_score": 0.752,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0024",
+      "index": 115,
+      "word": "deliver",
+      "start_s": 90.462,
+      "end_s": 90.802,
+      "alignment_score": 0.928,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0024",
+      "index": 116,
+      "word": "it.",
+      "start_s": 90.862,
+      "end_s": 90.942,
+      "alignment_score": 0.812,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0025",
+      "index": 117,
+      "word": "Oh,",
+      "start_s": 91.543,
+      "end_s": 91.643,
+      "alignment_score": 0.569,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0025",
+      "index": 118,
+      "word": "you",
+      "start_s": 91.663,
+      "end_s": 91.783,
+      "alignment_score": 0.554,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0025",
+      "index": 119,
+      "word": "got",
+      "start_s": 91.823,
+      "end_s": 91.963,
+      "alignment_score": 0.836,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0025",
+      "index": 120,
+      "word": "it,",
+      "start_s": 92.003,
+      "end_s": 92.063,
+      "alignment_score": 0.584,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0025",
+      "index": 121,
+      "word": "Fox?",
+      "start_s": 92.083,
+      "end_s": 92.344,
+      "alignment_score": 0.706,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0026",
+      "index": 122,
+      "word": "Okay,",
+      "start_s": 92.384,
+      "end_s": 92.664,
+      "alignment_score": 0.48,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0026",
+      "index": 123,
+      "word": "cool.",
+      "start_s": 92.684,
+      "end_s": 92.904,
+      "alignment_score": 0.832,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0027",
+      "index": 124,
+      "word": "Cool.",
+      "start_s": 94.726,
+      "end_s": 94.946,
+      "alignment_score": 0.614,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0028",
+      "index": 125,
+      "word": "Damn,",
+      "start_s": 96.848,
+      "end_s": 97.129,
+      "alignment_score": 0.709,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0028",
+      "index": 126,
+      "word": "that",
+      "start_s": 97.149,
+      "end_s": 97.249,
+      "alignment_score": 0.119,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0028",
+      "index": 127,
+      "word": "was",
+      "start_s": 97.269,
+      "end_s": 97.369,
+      "alignment_score": 0.389,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    },
+    {
+      "segment_id": "aligned_segment_0028",
+      "index": 128,
+      "word": "fast.",
+      "start_s": 97.409,
+      "end_s": 97.609,
+      "alignment_score": 0.647,
+      "native_segment_id": "segment_0027",
+      "speaker_id": "SPEAKER_00"
+    }
+  ]
+}

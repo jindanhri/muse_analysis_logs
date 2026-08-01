@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "path": "/home/jindanhuang/Documents/github_repos/hri-muse-data-analysis/0723recordings/session_20260723-203537_7Vfpw46I4/PTQHnIno4/PTQHnIno4.mp4",
+    "recording_id": "PTQHnIno4",
+    "publisher_identity": "PTQHnIno4",
+    "size_bytes": 1490515,
+    "sha256": "5ec78715f1b8b2780797468bb2fc2aef1ac6b04481297e90d8c2f2ff98f75213",
+    "duration_s": 98.615011
+  },
+  "counts": {
+    "all_segments": 28,
+    "speech_segments": 16,
+    "acoustic_events": 12,
+    "speakers": 1
+  },
+  "acoustic_events": [
+    {
+      "segment_id": "segment_0000",
+      "start_s": 0.0,
+      "end_s": 6.93,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0005",
+      "start_s": 18.47,
+      "end_s": 22.37,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0007",
+      "start_s": 26.64,
+      "end_s": 28.2,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0009",
+      "start_s": 31.89,
+      "end_s": 33.42,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0011",
+      "start_s": 39.27,
+      "end_s": 41.69,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0013",
+      "start_s": 44.77,
+      "end_s": 48.26,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0015",
+      "start_s": 52.45,
+      "end_s": 54.91,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0017",
+      "start_s": 57.88,
+      "end_s": 61.57,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0019",
+      "start_s": 63.66,
+      "end_s": 65.81,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0021",
+      "start_s": 69.36,
+      "end_s": 72.93,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0023",
+      "start_s": 75.2,
+      "end_s": 79.73,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0025",
+      "start_s": 81.35,
+      "end_s": 84.48,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    }
+  ],
+  "background_noise": {
+    "status": "unknown",
+    "native_coarse_event_labels": [],
+    "native_event_method": "vibevoice_native_tag",
+    "background_under_speech_status": "not_evaluated",
+    "confidence": null,
+    "note": "No native background-noise tag was generated; this does not establish that the recording is noise-free."
+  },
+  "timeline_coverage": {
+    "native_interval_coverage_s": 93.23,
+    "native_interval_coverage_fraction": 0.945394,
+    "unlabeled_gap_duration_s": 5.385,
+    "unlabeled_gaps": [
+      {
+        "start_s": 8.48,
+        "end_s": 9.91,
+        "duration_s": 1.43
+      },
+      {
+        "start_s": 11.09,
+        "end_s": 12.41,
+        "duration_s": 1.32
+      },
+      {
+        "start_s": 14.27,
+        "end_s": 15.49,
+        "duration_s": 1.22
+      },
+      {
+        "start_s": 87.31,
+        "end_s": 88.7,
+        "duration_s": 1.39
+      },
+      {
+        "start_s": 98.59,
+        "end_s": 98.615,
+        "duration_s": 0.025
+      }
+    ],
+    "note": "Unlabeled gaps are not automatically classified as silence or background noise."
+  },
+  "warnings": [
+    "VibeVoice timestamps are generated utterance boundaries, not forced word alignment.",
+    "VibeVoice does not return timestamp or transcript confidence.",
+    "Speaker labels are anonymous model-local IDs and do not identify a person by name.",
+    "Background noise underneath speech was not evaluated by a dedicated detector.",
+    "The native intervals do not cover the full source timeline; unlabeled gaps are not assumed to be silence."
+  ]
+}

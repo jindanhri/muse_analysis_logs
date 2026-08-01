@@ -1,0 +1,579 @@
+{
+  "schema_version": "1.0",
+  "time_unit": "seconds",
+  "source": {
+    "path": "/home/jindanhuang/Documents/github_repos/hri-muse-data-analysis/0723recordings/session_20260723-203537_7Vfpw46I4/PTQHnIno4/PTQHnIno4.mp4",
+    "recording_id": "PTQHnIno4",
+    "publisher_identity": "PTQHnIno4",
+    "size_bytes": 1490515,
+    "sha256": "5ec78715f1b8b2780797468bb2fc2aef1ac6b04481297e90d8c2f2ff98f75213",
+    "duration_s": 98.615011
+  },
+  "inference": {
+    "model": "microsoft/VibeVoice-ASR",
+    "model_revision": "d0c9efdb8d614685062c04425d91e01b6f37d944",
+    "source_code_revision": "94da20d98b2fa7688e9cbfaf7692ddb4954f7600",
+    "device": "cpu",
+    "dtype": "float32",
+    "attention": "sdpa",
+    "seed": null,
+    "max_new_tokens": 2048,
+    "input_tokens": 800,
+    "generated_tokens": 819,
+    "hit_max_new_tokens": false,
+    "model_load_seconds": 3.396,
+    "generation_seconds": 488.6,
+    "total_seconds": 492.416,
+    "generation_real_time_factor": 4.9558,
+    "timestamp_scope": "speaker_utterance",
+    "audio_input": {
+      "path_at_export": "/tmp/vibevoice-demo/PTQHnIno4.wav",
+      "recorded_runner_path": "/tmp/vibevoice-demo/PTQHnIno4.wav",
+      "size_bytes": 4732490,
+      "sha256": "5419b545d41b2972d78d8f0336e233894c6e424aed4b6064aedad179a1b07c70",
+      "duration_s": 98.591917,
+      "description": "Derived from the MP4 first audio stream with FFmpeg as mono 24,000 Hz PCM signed 16-bit little-endian WAV.",
+      "same_bytes_as_source": false,
+      "provenance_verified_at_export": true
+    }
+  },
+  "speaker_map": {
+    "0": "SPEAKER_00"
+  },
+  "speakers": [
+    {
+      "id": "SPEAKER_00",
+      "raw_model_id": 0,
+      "resolved_identity": null,
+      "identity_resolution": "unresolved"
+    }
+  ],
+  "segments": [
+    {
+      "id": "segment_0000",
+      "kind": "acoustic_event",
+      "start_s": 0.0,
+      "end_s": 6.93,
+      "duration_s": 6.93,
+      "speaker_id": null,
+      "raw_speaker_id": null,
+      "text": "[Silence]",
+      "confidence": null,
+      "native_event_tags": [
+        "[Silence]"
+      ]
+    },
+    {
+      "id": "segment_0001",
+      "kind": "speech",
+      "start_s": 6.93,
+      "end_s": 8.48,
+      "duration_s": 1.55,
+      "speaker_id": "SPEAKER_00",
+      "raw_speaker_id": 0,
+      "text": "What's going on?",
+      "confidence": null,
+      "native_event_tags": []
+    },
+    {
+      "id": "segment_0002",
+      "kind": "speech",
+      "start_s": 9.91,
+      "end_s": 11.09,
+      "duration_s": 1.18,
+      "speaker_id": "SPEAKER_00",
+      "raw_speaker_id": 0,
+      "text": "Yo.",
+      "confidence": null,
+      "native_event_tags": []
+    },
+    {
+      "id": "segment_0003",
+      "kind": "speech",
+      "start_s": 12.41,
+      "end_s": 14.27,
+      "duration_s": 1.86,
+      "speaker_id": "SPEAKER_00",
+      "raw_speaker_id": 0,
+      "text": "Let me get my headphones on.",
+      "confidence": null,
+      "native_event_tags": []
+    },
+    {
+      "id": "segment_0004",
+      "kind": "speech",
+      "start_s": 15.49,
+      "end_s": 18.47,
+      "duration_s": 2.98,
+      "speaker_id": "SPEAKER_00",
+      "raw_speaker_id": 0,
+      "text": "What's going on, guys? You ready to get this shit done?",
+      "confidence": null,
+      "native_event_tags": []
+    },
+    {
+      "id": "segment_0005",
+      "kind": "acoustic_event",
+      "start_s": 18.47,
+      "end_s": 22.37,
+      "duration_s": 3.9,
+      "speaker_id": null,
+      "raw_speaker_id": null,
+      "text": "[Silence]",
+      "confidence": null,
+      "native_event_tags": [
+        "[Silence]"
+      ]
+    },
+    {
+      "id": "segment_0006",
+      "kind": "speech",
+      "start_s": 22.37,
+      "end_s": 26.64,
+      "duration_s": 4.27,
+      "speaker_id": "SPEAKER_00",
+      "raw_speaker_id": 0,
+      "text": "Alright, let's get this shit done then. Alright.",
+      "confidence": null,
+      "native_event_tags": []
+    },
+    {
+      "id": "segment_0007",
+      "kind": "acoustic_event",
+      "start_s": 26.64,
+      "end_s": 28.2,
+      "duration_s": 1.56,
+      "speaker_id": null,
+      "raw_speaker_id": null,
+      "text": "[Silence]",
+      "confidence": null,
+      "native_event_tags": [
+        "[Silence]"
+      ]
+    },
+    {
+      "id": "segment_0008",
+      "kind": "speech",
+      "start_s": 28.2,
+      "end_s": 31.89,
+      "duration_s": 3.69,
+      "speaker_id": "SPEAKER_00",
+      "raw_speaker_id": 0,
+      "text": "I need to put this steak somewhere. We'll put it down right here.",
+      "confidence": null,
+      "native_event_tags": []
+    },
+    {
+      "id": "segment_0009",
+      "kind": "acoustic_event",
+      "start_s": 31.89,
+      "end_s": 33.42,
+      "duration_s": 1.53,
+      "speaker_id": null,
+      "raw_speaker_id": null,
+      "text": "[Silence]",
+      "confidence": null,
+      "native_event_tags": [
+        "[Silence]"
+      ]
+    },
+    {
+      "id": "segment_0010",
+      "kind": "speech",
+      "start_s": 33.42,
+      "end_s": 39.27,
+      "duration_s": 5.85,
+      "speaker_id": "SPEAKER_00",
+      "raw_speaker_id": 0,
+      "text": "Okay. I got a steak right here. You got it, cool.",
+      "confidence": null,
+      "native_event_tags": []
+    },
+    {
+      "id": "segment_0011",
+      "kind": "acoustic_event",
+      "start_s": 39.27,
+      "end_s": 41.69,
+      "duration_s": 2.42,
+      "speaker_id": null,
+      "raw_speaker_id": null,
+      "text": "[Silence]",
+      "confidence": null,
+      "native_event_tags": [
+        "[Silence]"
+      ]
+    },
+    {
+      "id": "segment_0012",
+      "kind": "speech",
+      "start_s": 41.69,
+      "end_s": 44.77,
+      "duration_s": 3.08,
+      "speaker_id": "SPEAKER_00",
+      "raw_speaker_id": 0,
+      "text": "But. Let me put it down.",
+      "confidence": null,
+      "native_event_tags": []
+    },
+    {
+      "id": "segment_0013",
+      "kind": "acoustic_event",
+      "start_s": 44.77,
+      "end_s": 48.26,
+      "duration_s": 3.49,
+      "speaker_id": null,
+      "raw_speaker_id": null,
+      "text": "[Silence]",
+      "confidence": null,
+      "native_event_tags": [
+        "[Silence]"
+      ]
+    },
+    {
+      "id": "segment_0014",
+      "kind": "speech",
+      "start_s": 48.26,
+      "end_s": 52.45,
+      "duration_s": 4.19,
+      "speaker_id": "SPEAKER_00",
+      "raw_speaker_id": 0,
+      "text": "Okay, plate. Alright, I got the steak down.",
+      "confidence": null,
+      "native_event_tags": []
+    },
+    {
+      "id": "segment_0015",
+      "kind": "acoustic_event",
+      "start_s": 52.45,
+      "end_s": 54.91,
+      "duration_s": 2.46,
+      "speaker_id": null,
+      "raw_speaker_id": null,
+      "text": "[Silence]",
+      "confidence": null,
+      "native_event_tags": [
+        "[Silence]"
+      ]
+    },
+    {
+      "id": "segment_0016",
+      "kind": "speech",
+      "start_s": 54.91,
+      "end_s": 57.88,
+      "duration_s": 2.97,
+      "speaker_id": "SPEAKER_00",
+      "raw_speaker_id": 0,
+      "text": "Okay, now we just gotta get the onion soup.",
+      "confidence": null,
+      "native_event_tags": []
+    },
+    {
+      "id": "segment_0017",
+      "kind": "acoustic_event",
+      "start_s": 57.88,
+      "end_s": 61.57,
+      "duration_s": 3.69,
+      "speaker_id": null,
+      "raw_speaker_id": null,
+      "text": "[Silence]",
+      "confidence": null,
+      "native_event_tags": [
+        "[Silence]"
+      ]
+    },
+    {
+      "id": "segment_0018",
+      "kind": "speech",
+      "start_s": 61.57,
+      "end_s": 63.66,
+      "duration_s": 2.09,
+      "speaker_id": "SPEAKER_00",
+      "raw_speaker_id": 0,
+      "text": "Oh, you got it? Okay, cool.",
+      "confidence": null,
+      "native_event_tags": []
+    },
+    {
+      "id": "segment_0019",
+      "kind": "acoustic_event",
+      "start_s": 63.66,
+      "end_s": 65.81,
+      "duration_s": 2.15,
+      "speaker_id": null,
+      "raw_speaker_id": null,
+      "text": "[Silence]",
+      "confidence": null,
+      "native_event_tags": [
+        "[Silence]"
+      ]
+    },
+    {
+      "id": "segment_0020",
+      "kind": "speech",
+      "start_s": 65.81,
+      "end_s": 69.36,
+      "duration_s": 3.55,
+      "speaker_id": "SPEAKER_00",
+      "raw_speaker_id": 0,
+      "text": "Here, I'll go ahead and put another one down.",
+      "confidence": null,
+      "native_event_tags": []
+    },
+    {
+      "id": "segment_0021",
+      "kind": "acoustic_event",
+      "start_s": 69.36,
+      "end_s": 72.93,
+      "duration_s": 3.57,
+      "speaker_id": null,
+      "raw_speaker_id": null,
+      "text": "[Silence]",
+      "confidence": null,
+      "native_event_tags": [
+        "[Silence]"
+      ]
+    },
+    {
+      "id": "segment_0022",
+      "kind": "speech",
+      "start_s": 72.93,
+      "end_s": 75.2,
+      "duration_s": 2.27,
+      "speaker_id": "SPEAKER_00",
+      "raw_speaker_id": 0,
+      "text": "Cool, we got that one.",
+      "confidence": null,
+      "native_event_tags": []
+    },
+    {
+      "id": "segment_0023",
+      "kind": "acoustic_event",
+      "start_s": 75.2,
+      "end_s": 79.73,
+      "duration_s": 4.53,
+      "speaker_id": null,
+      "raw_speaker_id": null,
+      "text": "[Silence]",
+      "confidence": null,
+      "native_event_tags": [
+        "[Silence]"
+      ]
+    },
+    {
+      "id": "segment_0024",
+      "kind": "speech",
+      "start_s": 79.73,
+      "end_s": 81.35,
+      "duration_s": 1.62,
+      "speaker_id": "SPEAKER_00",
+      "raw_speaker_id": 0,
+      "text": "Sounds good.",
+      "confidence": null,
+      "native_event_tags": []
+    },
+    {
+      "id": "segment_0025",
+      "kind": "acoustic_event",
+      "start_s": 81.35,
+      "end_s": 84.48,
+      "duration_s": 3.13,
+      "speaker_id": null,
+      "raw_speaker_id": null,
+      "text": "[Silence]",
+      "confidence": null,
+      "native_event_tags": [
+        "[Silence]"
+      ]
+    },
+    {
+      "id": "segment_0026",
+      "kind": "speech",
+      "start_s": 84.48,
+      "end_s": 87.31,
+      "duration_s": 2.83,
+      "speaker_id": "SPEAKER_00",
+      "raw_speaker_id": 0,
+      "text": "Okay. We got the rest of it down.",
+      "confidence": null,
+      "native_event_tags": []
+    },
+    {
+      "id": "segment_0027",
+      "kind": "speech",
+      "start_s": 88.7,
+      "end_s": 98.59,
+      "duration_s": 9.89,
+      "speaker_id": "SPEAKER_00",
+      "raw_speaker_id": 0,
+      "text": "Alright, I'll cook it and I'll go ahead and deliver it. Oh, you got it, Fox? Okay, cool. Cool. Damn, that was fast.",
+      "confidence": null,
+      "native_event_tags": []
+    }
+  ],
+  "acoustic_events": [
+    {
+      "segment_id": "segment_0000",
+      "start_s": 0.0,
+      "end_s": 6.93,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0005",
+      "start_s": 18.47,
+      "end_s": 22.37,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0007",
+      "start_s": 26.64,
+      "end_s": 28.2,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0009",
+      "start_s": 31.89,
+      "end_s": 33.42,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0011",
+      "start_s": 39.27,
+      "end_s": 41.69,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0013",
+      "start_s": 44.77,
+      "end_s": 48.26,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0015",
+      "start_s": 52.45,
+      "end_s": 54.91,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0017",
+      "start_s": 57.88,
+      "end_s": 61.57,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0019",
+      "start_s": 63.66,
+      "end_s": 65.81,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0021",
+      "start_s": 69.36,
+      "end_s": 72.93,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0023",
+      "start_s": 75.2,
+      "end_s": 79.73,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0025",
+      "start_s": 81.35,
+      "end_s": 84.48,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    }
+  ],
+  "background_noise": {
+    "status": "unknown",
+    "native_coarse_event_labels": [],
+    "native_event_method": "vibevoice_native_tag",
+    "background_under_speech_status": "not_evaluated",
+    "confidence": null,
+    "note": "No native background-noise tag was generated; this does not establish that the recording is noise-free."
+  },
+  "timeline_coverage": {
+    "native_interval_coverage_s": 93.23,
+    "native_interval_coverage_fraction": 0.945394,
+    "unlabeled_gap_duration_s": 5.385,
+    "unlabeled_gaps": [
+      {
+        "start_s": 8.48,
+        "end_s": 9.91,
+        "duration_s": 1.43
+      },
+      {
+        "start_s": 11.09,
+        "end_s": 12.41,
+        "duration_s": 1.32
+      },
+      {
+        "start_s": 14.27,
+        "end_s": 15.49,
+        "duration_s": 1.22
+      },
+      {
+        "start_s": 87.31,
+        "end_s": 88.7,
+        "duration_s": 1.39
+      },
+      {
+        "start_s": 98.59,
+        "end_s": 98.615,
+        "duration_s": 0.025
+      }
+    ],
+    "note": "Unlabeled gaps are not automatically classified as silence or background noise."
+  },
+  "refined_alignment": {
+    "method": "whisperx_forced_alignment",
+    "file": "word_alignment.json",
+    "segments": 29,
+    "words": 129,
+    "canonical_transcript_and_turn_structure": "VibeVoice-ASR",
+    "timing_role": "optional_boundary_refinement"
+  },
+  "warnings": [
+    "VibeVoice timestamps are generated utterance boundaries, not forced word alignment.",
+    "VibeVoice does not return timestamp or transcript confidence.",
+    "Speaker labels are anonymous model-local IDs and do not identify a person by name.",
+    "Background noise underneath speech was not evaluated by a dedicated detector.",
+    "The native intervals do not cover the full source timeline; unlabeled gaps are not assumed to be silence."
+  ]
+}

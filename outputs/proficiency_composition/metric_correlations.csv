@@ -1,0 +1,7 @@
+metric1,metric2,nRooms,pearsonR,pearsonP,spearmanRho,spearmanP,note
+teamMeanProficiency,teamSdProficiency,29,0.7422660614669586,4.036864814478697e-06,0.757523121854909,1.9567176083085205e-06,Exploratory descriptive association; p-values are unadjusted and are not model-selection criteria.
+teamMeanProficiency,teamRangeProficiency,29,0.7928161188339642,2.938577862893289e-07,0.8003028964388528,1.875464540440668e-07,Exploratory descriptive association; p-values are unadjusted and are not model-selection criteria.
+teamMeanProficiency,meanPairwiseGap,29,0.8059587818109825,1.31914436599074e-07,0.809714599911627,1.0376615811378722e-07,Exploratory descriptive association; p-values are unadjusted and are not model-selection criteria.
+teamSdProficiency,teamRangeProficiency,29,0.9822835953687503,3.583158806864028e-21,0.9794296647205992,2.6465529213235782e-20,Exploratory descriptive association; p-values are unadjusted and are not model-selection criteria.
+teamSdProficiency,meanPairwiseGap,29,0.9870969122701778,5.102772849127127e-23,0.9817219921584253,5.44257738200028e-21,Exploratory descriptive association; p-values are unadjusted and are not model-selection criteria.
+teamRangeProficiency,meanPairwiseGap,29,0.979217295795429,3.0363947745068056e-20,0.9820389475156153,4.305776576918262e-21,Exploratory descriptive association; p-values are unadjusted and are not model-selection criteria.

@@ -1,0 +1,5 @@
+review_id,decision,decision_reason,resolved_by,resolved_at_utc
+SS-4d0c37a9a6cc,keep,"The reviewer heard 'No.'; raw alignment is strong and room context shows it is a timely answer to another participant asking whether anyone had played Overcooked before.",Codex-assisted review,2026-07-23T00:13:39Z
+SS-fe22d0e20e14,remove,"The reviewer heard an incomplete steak-related utterance rather than 'Let's take this one.'; baby noise and uncertain wording make the stored transcript unsafe to retain or silently rewrite.",Codex-assisted review,2026-07-23T00:13:39Z
+SS-6f03c61bb420,remove,"The stored 'I'm not the stakes.' is unclear and likely inaccurate; the reviewer noted baby crying and possible self-talk, with no reliable replacement wording.",Codex-assisted review,2026-07-23T00:13:39Z
+SS-6cd94af84db2,remove,"The reviewer clearly heard 'You may get the steak.', not 'You may guess the stakes.'; remove the inaccurate source row and record the proposed wording separately rather than silently rewriting it.",Codex-assisted review,2026-07-23T00:13:39Z

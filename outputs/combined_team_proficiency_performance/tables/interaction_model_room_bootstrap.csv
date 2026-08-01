@@ -1,0 +1,7 @@
+model,term,requestedReplicates,successfulReplicates,bootstrapMean,bootstrapStandardError,percentileCi95Low,percentileCi95High,proportionPositive,resampling
+interaction_secondary,Intercept,20000,20000,797.0045777,31.64787199,734.3038996,858.3096383,1,rooms within cohort x task-sequence strata
+interaction_secondary,zTeamMeanProficiency,20000,20000,144.8609092,19.83773466,111.7558688,191.735237,1,rooms within cohort x task-sequence strata
+interaction_secondary,zTeamSdProficiency,20000,20000,-4.465141816,18.98756175,-41.84576891,33.38192044,0.39985,rooms within cohort x task-sequence strata
+interaction_secondary,meanBySdInteraction,20000,20000,-21.30107976,19.91639176,-64.64750675,14.100223,0.1274,rooms within cohort x task-sequence strata
+interaction_secondary,cohort0723,20000,20000,-30.93923588,37.20603235,-104.1924326,41.79713781,0.1987,rooms within cohort x task-sequence strata
+interaction_secondary,sequence5Then4,20000,20000,35.03338172,35.86420736,-36.51692789,103.9392368,0.8362,rooms within cohort x task-sequence strata

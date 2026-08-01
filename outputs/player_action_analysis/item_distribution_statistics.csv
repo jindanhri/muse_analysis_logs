@@ -1,0 +1,136 @@
+cohort,scope,operation,operationLabel,itemId,itemName,nPlayers,eventsContainingItem,totalItemUnits,playersWithItem,playerCoveragePercent,meanUnitsPerPlayer,sampleSd,q1,median,q3,min,max,zeroPlayers
+combined,two_tasks,pickup_from_source,Pick up from source,256,onion,228,8598,8598,225,98.684211,37.710526,28.369564,13.000000,35.000000,54.000000,0,131,3
+combined,two_tasks,pickup_from_source,Pick up from source,263,onion_sliced,228,5898,5898,205,89.912281,25.868421,21.127894,7.000000,23.000000,41.000000,0,81,23
+combined,two_tasks,pickup_from_source,Pick up from source,257,plate,228,9091,9091,224,98.245614,39.872807,26.166807,21.000000,36.500000,53.000000,0,142,4
+combined,two_tasks,pickup_from_source,Pick up from source,258,soup,228,2059,2059,184,80.701754,9.030702,8.815981,1.000000,6.000000,14.250000,0,40,44
+combined,two_tasks,pickup_from_source,Pick up from source,261,steak,228,5233,5233,218,95.614035,22.951754,19.852148,7.750000,18.000000,32.250000,0,104,10
+combined,two_tasks,pickup_from_source,Pick up from source,262,steak_cooked,228,4075,4075,202,88.596491,17.872807,18.813871,3.000000,12.000000,25.250000,0,89,26
+combined,two_tasks,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),256,onion,228,2710,2710,172,75.438596,11.885965,17.085305,1.000000,6.000000,15.250000,0,118,56
+combined,two_tasks,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),263,onion_sliced,228,164,164,66,28.947368,0.719298,1.746028,0.000000,0.000000,1.000000,0,13,162
+combined,two_tasks,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),257,plate,228,3241,3241,212,92.982456,14.214912,14.283238,3.750000,10.000000,20.000000,0,75,16
+combined,two_tasks,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),258,soup,228,241,241,60,26.315789,1.057018,2.773584,0.000000,0.000000,1.000000,0,16,168
+combined,two_tasks,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),261,steak,228,1183,1183,145,63.596491,5.188596,8.087324,0.000000,2.000000,7.250000,0,44,83
+combined,two_tasks,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),262,steak_cooked,228,174,174,53,23.245614,0.763158,2.635918,0.000000,0.000000,0.000000,0,28,175
+combined,two_tasks,drop_into_station,Drop into station,256,onion,228,5809,5809,219,96.052632,25.478070,19.175619,9.000000,23.000000,38.250000,0,90,9
+combined,two_tasks,drop_into_station,Drop into station,263,onion_sliced,228,1864,1864,184,80.701754,8.175439,7.545160,1.000000,6.000000,14.000000,0,30,44
+combined,two_tasks,drop_into_station,Drop into station,261,steak,228,4015,4015,216,94.736842,17.609649,15.594569,5.000000,13.000000,27.000000,0,72,12
+combined,grid_4,pickup_from_source,Pick up from source,256,onion,228,3923,3923,215,94.298246,17.206140,14.045444,5.750000,14.000000,25.250000,0,71,13
+combined,grid_4,pickup_from_source,Pick up from source,263,onion_sliced,228,3256,3256,193,84.649123,14.280702,12.850210,3.000000,11.500000,22.250000,0,59,35
+combined,grid_4,pickup_from_source,Pick up from source,257,plate,228,4450,4450,217,95.175439,19.517544,15.573462,8.000000,16.500000,27.500000,0,91,11
+combined,grid_4,pickup_from_source,Pick up from source,258,soup,228,1052,1052,160,70.175439,4.614035,4.940186,0.000000,3.000000,7.250000,0,23,68
+combined,grid_4,pickup_from_source,Pick up from source,261,steak,228,2382,2382,196,85.964912,10.447368,10.993865,2.000000,7.000000,16.000000,0,52,32
+combined,grid_4,pickup_from_source,Pick up from source,262,steak_cooked,228,2131,2131,177,77.631579,9.346491,10.837939,1.000000,5.000000,13.250000,0,50,51
+combined,grid_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),256,onion,228,668,668,114,50.000000,2.929825,7.148789,0.000000,0.500000,3.000000,0,62,114
+combined,grid_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),263,onion_sliced,228,89,89,43,18.859649,0.390351,1.087086,0.000000,0.000000,0.000000,0,7,185
+combined,grid_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),257,plate,228,1331,1331,184,80.701754,5.837719,7.787088,1.000000,3.000000,7.000000,0,44,44
+combined,grid_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),258,soup,228,42,42,19,8.333333,0.184211,0.855825,0.000000,0.000000,0.000000,0,9,209
+combined,grid_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),261,steak,228,274,274,62,27.192982,1.201754,3.506268,0.000000,0.000000,1.000000,0,30,166
+combined,grid_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),262,steak_cooked,228,96,96,38,16.666667,0.421053,1.422876,0.000000,0.000000,0.000000,0,12,190
+combined,grid_4,drop_into_station,Drop into station,256,onion,228,3207,3207,202,88.596491,14.065789,11.504072,4.000000,12.000000,22.000000,0,56,26
+combined,grid_4,drop_into_station,Drop into station,263,onion_sliced,228,1029,1029,160,70.175439,4.513158,4.573897,0.000000,3.000000,8.000000,0,20,68
+combined,grid_4,drop_into_station,Drop into station,261,steak,228,2095,2095,193,84.649123,9.188596,9.300867,2.000000,6.000000,14.000000,0,41,35
+combined,grid_5,pickup_from_source,Pick up from source,256,onion,228,4675,4675,211,92.543860,20.504386,16.739649,6.000000,17.000000,31.000000,0,73,17
+combined,grid_5,pickup_from_source,Pick up from source,263,onion_sliced,228,2642,2642,186,81.578947,11.587719,10.393840,2.000000,10.000000,19.000000,0,46,42
+combined,grid_5,pickup_from_source,Pick up from source,257,plate,228,4641,4641,218,95.614035,20.355263,13.550074,10.000000,19.500000,29.000000,0,71,10
+combined,grid_5,pickup_from_source,Pick up from source,258,soup,228,1007,1007,164,71.929825,4.416667,4.660934,0.000000,3.000000,7.000000,0,19,64
+combined,grid_5,pickup_from_source,Pick up from source,261,steak,228,2851,2851,209,91.666667,12.504386,11.118306,4.000000,9.000000,18.250000,0,58,19
+combined,grid_5,pickup_from_source,Pick up from source,262,steak_cooked,228,1944,1944,183,80.263158,8.526316,9.446544,1.000000,5.000000,12.250000,0,49,45
+combined,grid_5,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),256,onion,228,2042,2042,152,66.666667,8.956140,13.223521,0.000000,3.000000,13.000000,0,67,76
+combined,grid_5,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),263,onion_sliced,228,75,75,38,16.666667,0.328947,0.985196,0.000000,0.000000,0.000000,0,8,190
+combined,grid_5,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),257,plate,228,1910,1910,196,85.964912,8.377193,9.269713,2.000000,5.000000,13.000000,0,70,32
+combined,grid_5,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),258,soup,228,199,199,51,22.368421,0.872807,2.392455,0.000000,0.000000,0.000000,0,16,177
+combined,grid_5,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),261,steak,228,909,909,133,58.333333,3.986842,5.979024,0.000000,1.000000,6.000000,0,27,95
+combined,grid_5,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),262,steak_cooked,228,78,78,29,12.719298,0.342105,1.547082,0.000000,0.000000,0.000000,0,16,199
+combined,grid_5,drop_into_station,Drop into station,256,onion,228,2602,2602,200,87.719298,11.412281,9.658770,3.000000,10.000000,18.000000,0,47,28
+combined,grid_5,drop_into_station,Drop into station,263,onion_sliced,228,835,835,167,73.245614,3.662281,3.763373,0.000000,2.000000,6.000000,0,17,61
+combined,grid_5,drop_into_station,Drop into station,261,steak,228,1920,1920,200,87.719298,8.421053,8.319495,2.000000,6.000000,13.000000,0,38,28
+0717,two_tasks,pickup_from_source,Pick up from source,256,onion,116,4385,4385,115,99.137931,37.801724,27.542921,14.000000,37.000000,54.000000,0,115,1
+0717,two_tasks,pickup_from_source,Pick up from source,263,onion_sliced,116,2962,2962,106,91.379310,25.534483,19.688633,9.000000,23.500000,43.000000,0,72,10
+0717,two_tasks,pickup_from_source,Pick up from source,257,plate,116,4686,4686,114,98.275862,40.396552,25.707004,21.000000,39.000000,54.000000,0,132,2
+0717,two_tasks,pickup_from_source,Pick up from source,258,soup,116,1006,1006,95,81.896552,8.672414,8.250192,1.000000,5.000000,14.250000,0,32,21
+0717,two_tasks,pickup_from_source,Pick up from source,261,steak,116,2781,2781,109,93.965517,23.974138,21.073561,7.000000,19.000000,37.000000,0,104,7
+0717,two_tasks,pickup_from_source,Pick up from source,262,steak_cooked,116,2142,2142,103,88.793103,18.465517,19.967552,3.000000,10.500000,26.250000,0,89,13
+0717,two_tasks,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),256,onion,116,1464,1464,91,78.448276,12.620690,16.023708,1.000000,7.000000,17.000000,0,82,25
+0717,two_tasks,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),263,onion_sliced,116,108,108,40,34.482759,0.931034,2.050341,0.000000,0.000000,1.000000,0,13,76
+0717,two_tasks,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),257,plate,116,1669,1669,111,95.689655,14.387931,13.607397,3.750000,12.000000,19.250000,0,67,5
+0717,two_tasks,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),258,soup,116,105,105,32,27.586207,0.905172,2.146700,0.000000,0.000000,1.000000,0,15,84
+0717,two_tasks,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),261,steak,116,659,659,77,66.379310,5.681034,8.532902,0.000000,2.000000,8.000000,0,39,39
+0717,two_tasks,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),262,steak_cooked,116,91,91,31,26.724138,0.784483,2.870558,0.000000,0.000000,1.000000,0,28,85
+0717,two_tasks,drop_into_station,Drop into station,256,onion,116,2893,2893,111,95.689655,24.939655,18.506069,8.750000,23.000000,38.250000,0,90,5
+0717,two_tasks,drop_into_station,Drop into station,263,onion_sliced,116,922,922,99,85.344828,7.948276,7.081936,2.000000,6.000000,13.000000,0,26,17
+0717,two_tasks,drop_into_station,Drop into station,261,steak,116,2110,2110,108,93.103448,18.189655,15.837168,5.750000,14.000000,28.000000,0,72,8
+0717,grid_4,pickup_from_source,Pick up from source,256,onion,116,1984,1984,109,93.965517,17.103448,13.890491,5.750000,14.500000,25.000000,0,67,7
+0717,grid_4,pickup_from_source,Pick up from source,263,onion_sliced,116,1631,1631,98,84.482759,14.060345,12.280978,3.000000,11.500000,22.000000,0,59,18
+0717,grid_4,pickup_from_source,Pick up from source,257,plate,116,2303,2303,111,95.689655,19.853448,14.669847,7.750000,18.500000,29.000000,0,69,5
+0717,grid_4,pickup_from_source,Pick up from source,258,soup,116,509,509,82,70.689655,4.387931,4.531573,0.000000,3.000000,7.000000,0,16,34
+0717,grid_4,pickup_from_source,Pick up from source,261,steak,116,1268,1268,99,85.344828,10.931034,11.357988,2.000000,7.500000,16.250000,0,52,17
+0717,grid_4,pickup_from_source,Pick up from source,262,steak_cooked,116,1118,1118,89,76.724138,9.637931,11.060621,1.000000,5.000000,16.000000,0,42,27
+0717,grid_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),256,onion,116,378,378,61,52.586207,3.258621,7.073675,0.000000,1.000000,3.000000,0,54,55
+0717,grid_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),263,onion_sliced,116,66,66,31,26.724138,0.568966,1.259566,0.000000,0.000000,1.000000,0,7,85
+0717,grid_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),257,plate,116,696,696,95,81.896552,6.000000,7.666982,1.000000,4.000000,7.250000,0,44,21
+0717,grid_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),258,soup,116,12,12,8,6.896552,0.103448,0.463996,0.000000,0.000000,0.000000,0,4,108
+0717,grid_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),261,steak,116,158,158,38,32.758621,1.362069,3.368386,0.000000,0.000000,1.000000,0,18,78
+0717,grid_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),262,steak_cooked,116,45,45,21,18.103448,0.387931,1.317254,0.000000,0.000000,0.000000,0,12,95
+0717,grid_4,drop_into_station,Drop into station,256,onion,116,1589,1589,101,87.068966,13.698276,11.233660,4.750000,12.000000,22.000000,0,56,15
+0717,grid_4,drop_into_station,Drop into station,263,onion_sliced,116,504,504,83,71.551724,4.344828,4.431318,0.000000,3.000000,7.000000,0,20,33
+0717,grid_4,drop_into_station,Drop into station,261,steak,116,1104,1104,98,84.482759,9.517241,9.369221,2.000000,7.000000,14.000000,0,40,18
+0717,grid_5,pickup_from_source,Pick up from source,256,onion,116,2401,2401,108,93.103448,20.698276,16.456118,6.750000,18.000000,31.000000,0,71,8
+0717,grid_5,pickup_from_source,Pick up from source,263,onion_sliced,116,1331,1331,98,84.482759,11.474138,9.839107,2.750000,9.000000,19.000000,0,36,18
+0717,grid_5,pickup_from_source,Pick up from source,257,plate,116,2383,2383,109,93.965517,20.543103,13.697599,9.750000,20.000000,29.250000,0,63,7
+0717,grid_5,pickup_from_source,Pick up from source,258,soup,116,497,497,83,71.551724,4.284483,4.554608,0.000000,3.000000,7.000000,0,17,33
+0717,grid_5,pickup_from_source,Pick up from source,261,steak,116,1513,1513,104,89.655172,13.043103,12.087645,3.750000,9.000000,19.250000,0,58,12
+0717,grid_5,pickup_from_source,Pick up from source,262,steak_cooked,116,1024,1024,93,80.172414,8.827586,10.263719,1.000000,4.500000,15.000000,0,49,23
+0717,grid_5,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),256,onion,116,1086,1086,79,68.103448,9.362069,12.809912,0.000000,4.000000,15.000000,0,61,37
+0717,grid_5,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),263,onion_sliced,116,42,42,18,15.517241,0.362069,1.167655,0.000000,0.000000,0.000000,0,8,98
+0717,grid_5,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),257,plate,116,973,973,101,87.068966,8.387931,8.336167,1.750000,6.000000,13.000000,0,36,15
+0717,grid_5,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),258,soup,116,93,93,28,24.137931,0.801724,1.916609,0.000000,0.000000,0.000000,0,11,88
+0717,grid_5,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),261,steak,116,501,501,69,59.482759,4.318966,6.520335,0.000000,1.000000,6.000000,0,27,47
+0717,grid_5,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),262,steak_cooked,116,46,46,19,16.379310,0.396552,1.688217,0.000000,0.000000,0.000000,0,16,97
+0717,grid_5,drop_into_station,Drop into station,256,onion,116,1304,1304,103,88.793103,11.241379,9.055021,3.000000,10.000000,17.250000,0,35,13
+0717,grid_5,drop_into_station,Drop into station,263,onion_sliced,116,418,418,88,75.862069,3.603448,3.574984,1.000000,2.500000,6.000000,0,15,28
+0717,grid_5,drop_into_station,Drop into station,261,steak,116,1006,1006,100,86.206897,8.672414,8.848263,2.000000,6.000000,14.000000,0,38,16
+0723,two_tasks,pickup_from_source,Pick up from source,256,onion,112,4213,4213,110,98.214286,37.616071,29.324910,12.750000,34.000000,58.000000,0,131,2
+0723,two_tasks,pickup_from_source,Pick up from source,263,onion_sliced,112,2936,2936,99,88.392857,26.214286,22.606078,3.000000,23.000000,40.000000,0,81,13
+0723,two_tasks,pickup_from_source,Pick up from source,257,plate,112,4405,4405,110,98.214286,39.330357,26.739446,20.750000,35.000000,52.000000,0,142,2
+0723,two_tasks,pickup_from_source,Pick up from source,258,soup,112,1053,1053,89,79.464286,9.401786,9.388953,1.000000,6.500000,14.250000,0,40,23
+0723,two_tasks,pickup_from_source,Pick up from source,261,steak,112,2452,2452,109,97.321429,21.892857,18.537693,8.000000,15.500000,30.000000,0,79,3
+0723,two_tasks,pickup_from_source,Pick up from source,262,steak_cooked,112,1933,1933,99,88.392857,17.258929,17.608222,3.000000,12.000000,22.000000,0,81,13
+0723,two_tasks,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),256,onion,112,1246,1246,81,72.321429,11.125000,18.160508,0.000000,5.000000,15.000000,0,118,31
+0723,two_tasks,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),263,onion_sliced,112,56,56,26,23.214286,0.500000,1.335584,0.000000,0.000000,0.000000,0,11,86
+0723,two_tasks,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),257,plate,112,1572,1572,101,90.178571,14.035714,15.010464,3.750000,9.000000,20.000000,0,75,11
+0723,two_tasks,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),258,soup,112,136,136,28,25.000000,1.214286,3.302820,0.000000,0.000000,0.250000,0,16,84
+0723,two_tasks,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),261,steak,112,524,524,68,60.714286,4.678571,7.603004,0.000000,2.000000,7.000000,0,44,44
+0723,two_tasks,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),262,steak_cooked,112,83,83,22,19.642857,0.741071,2.381405,0.000000,0.000000,0.000000,0,17,90
+0723,two_tasks,drop_into_station,Drop into station,256,onion,112,2916,2916,108,96.428571,26.035714,19.913293,10.000000,21.500000,38.250000,0,76,4
+0723,two_tasks,drop_into_station,Drop into station,263,onion_sliced,112,942,942,85,75.892857,8.410714,8.021990,1.000000,6.500000,14.000000,0,30,27
+0723,two_tasks,drop_into_station,Drop into station,261,steak,112,1905,1905,108,96.428571,17.008929,15.387192,5.000000,12.000000,25.250000,0,64,4
+0723,grid_4,pickup_from_source,Pick up from source,256,onion,112,1939,1939,106,94.642857,17.312500,14.265836,5.750000,13.500000,27.000000,0,71,6
+0723,grid_4,pickup_from_source,Pick up from source,263,onion_sliced,112,1625,1625,95,84.821429,14.508929,13.466004,2.750000,11.500000,23.250000,0,44,17
+0723,grid_4,pickup_from_source,Pick up from source,257,plate,112,2147,2147,106,94.642857,19.169643,16.516379,8.000000,15.000000,27.000000,0,91,6
+0723,grid_4,pickup_from_source,Pick up from source,258,soup,112,543,543,78,69.642857,4.848214,5.341002,0.000000,3.000000,8.000000,0,23,34
+0723,grid_4,pickup_from_source,Pick up from source,261,steak,112,1114,1114,97,86.607143,9.946429,10.631281,1.000000,6.000000,14.250000,0,50,15
+0723,grid_4,pickup_from_source,Pick up from source,262,steak_cooked,112,1013,1013,88,78.571429,9.044643,10.643603,1.000000,5.000000,12.000000,0,50,24
+0723,grid_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),256,onion,112,290,290,53,47.321429,2.589286,7.241713,0.000000,0.000000,2.000000,0,62,59
+0723,grid_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),263,onion_sliced,112,23,23,12,10.714286,0.205357,0.839760,0.000000,0.000000,0.000000,0,7,100
+0723,grid_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),257,plate,112,635,635,89,79.464286,5.669643,7.940532,1.000000,3.000000,6.250000,0,44,23
+0723,grid_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),258,soup,112,30,30,11,9.821429,0.267857,1.122916,0.000000,0.000000,0.000000,0,9,101
+0723,grid_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),261,steak,112,116,116,24,21.428571,1.035714,3.651307,0.000000,0.000000,0.000000,0,30,88
+0723,grid_4,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),262,steak_cooked,112,51,51,17,15.178571,0.455357,1.529814,0.000000,0.000000,0.000000,0,10,95
+0723,grid_4,drop_into_station,Drop into station,256,onion,112,1618,1618,101,90.178571,14.446429,11.816037,4.000000,11.500000,22.000000,0,42,11
+0723,grid_4,drop_into_station,Drop into station,263,onion_sliced,112,525,525,77,68.750000,4.687500,4.730639,0.000000,3.500000,8.250000,0,17,35
+0723,grid_4,drop_into_station,Drop into station,261,steak,112,991,991,95,84.821429,8.848214,9.259239,1.000000,5.000000,13.250000,0,41,17
+0723,grid_5,pickup_from_source,Pick up from source,256,onion,112,2274,2274,103,91.964286,20.303571,17.100044,6.000000,17.000000,30.000000,0,73,9
+0723,grid_5,pickup_from_source,Pick up from source,263,onion_sliced,112,1311,1311,88,78.571429,11.705357,10.982081,1.000000,10.000000,19.000000,0,46,24
+0723,grid_5,pickup_from_source,Pick up from source,257,plate,112,2258,2258,109,97.321429,20.160714,13.454330,10.000000,19.000000,28.000000,0,71,3
+0723,grid_5,pickup_from_source,Pick up from source,258,soup,112,510,510,81,72.321429,4.553571,4.785186,0.000000,3.000000,7.250000,0,19,31
+0723,grid_5,pickup_from_source,Pick up from source,261,steak,112,1338,1338,105,93.750000,11.946429,10.040314,4.000000,9.000000,17.250000,0,45,7
+0723,grid_5,pickup_from_source,Pick up from source,262,steak_cooked,112,920,920,90,80.357143,8.214286,8.553413,1.000000,6.000000,11.250000,0,36,22
+0723,grid_5,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),256,onion,112,956,956,73,65.178571,8.535714,13.683638,0.000000,3.000000,11.250000,0,67,39
+0723,grid_5,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),263,onion_sliced,112,33,33,20,17.857143,0.294643,0.755024,0.000000,0.000000,0.000000,0,4,92
+0723,grid_5,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),257,plate,112,937,937,95,84.821429,8.366071,10.184775,2.000000,5.000000,11.250000,0,70,17
+0723,grid_5,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),258,soup,112,106,106,23,20.535714,0.946429,2.808736,0.000000,0.000000,0.000000,0,16,89
+0723,grid_5,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),261,steak,112,408,408,64,57.142857,3.642857,5.369009,0.000000,1.000000,6.250000,0,26,48
+0723,grid_5,tabletop_set_down_logged_as_pickup,Set down on tabletop (logged as pickup),262,steak_cooked,112,32,32,10,8.928571,0.285714,1.391276,0.000000,0.000000,0.000000,0,13,102
+0723,grid_5,drop_into_station,Drop into station,256,onion,112,1298,1298,97,86.607143,11.589286,10.284733,3.000000,10.000000,18.000000,0,47,15
+0723,grid_5,drop_into_station,Drop into station,263,onion_sliced,112,417,417,79,70.535714,3.723214,3.964277,0.000000,2.000000,6.000000,0,17,33
+0723,grid_5,drop_into_station,Drop into station,261,steak,112,914,914,100,89.285714,8.160714,7.765196,2.000000,6.000000,12.000000,0,31,12

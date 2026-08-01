@@ -1,0 +1,54 @@
+item,category,label,responseCount,roomsRepresented,percentOf111
+nonverbal_strats,substantive_theme,Reading visible activity and task state,49,25,44.1
+nonverbal_strats,substantive_theme,Tacit role and station specialization,28,18,25.2
+nonverbal_strats,substantive_theme,Adaptive gap-filling and overlap avoidance,27,18,24.3
+nonverbal_strats,substantive_theme,Staging resources for access and signaling,20,16,18.0
+nonverbal_strats,substantive_theme,Using movement and location as cues,19,14,17.1
+nonverbal_strats,substantive_theme,Chaining work through handoffs,17,11,15.3
+nonverbal_strats,substantive_theme,Learning routines through repetition and imitation,17,11,15.3
+nonverbal_strats,response_status,substantive_low_specificity,20,14,18.0
+nonverbal_strats,response_status,unclear_or_off_prompt,14,9,12.6
+nonverbal_strats,response_status,mixed_verbal_nonverbal,4,4,3.6
+nonverbal_strats,response_status,substantive,55,26,49.5
+nonverbal_strats,response_status,explicit_none_or_no_strategy,11,9,9.9
+nonverbal_strats,response_status,verbal_only_or_off_prompt,3,3,2.7
+nonverbal_strats,response_status,explicit_none_but_substantive,4,4,3.6
+nonverbal_strats,context_code,Low-specificity interpretation,20,14,18.0
+nonverbal_strats,context_code,Includes verbal and non-verbal content,4,4,3.6
+nonverbal_strats,context_code,Explicit denial followed by substantive strategy,4,4,3.6
+effective_comm_strats,substantive_theme,Voice-based task exchange and callouts,29,16,26.1
+effective_comm_strats,substantive_theme,Role division and task specialization,26,17,23.4
+effective_comm_strats,substantive_theme,"Directives, requests, and leadership",18,12,16.2
+effective_comm_strats,substantive_theme,"Tacit observation, action, and flow",21,15,18.9
+effective_comm_strats,substantive_theme,Adaptive helping and gap-filling,13,10,11.7
+effective_comm_strats,substantive_theme,Material staging and supply,5,5,4.5
+effective_comm_strats,response_status,observed_substantive,63,26,56.8
+effective_comm_strats,response_status,explicit_none_or_limited_no_strategy,26,13,23.4
+effective_comm_strats,response_status,mixed_strategy_and_limited_or_no_communication,8,6,7.2
+effective_comm_strats,response_status,unclear_or_off_prompt,6,5,5.4
+effective_comm_strats,response_status,attempted_or_failed_strategy,5,5,4.5
+effective_comm_strats,response_status,prescriptive_or_counterfactual_recommendation,3,3,2.7
+effective_comm_strats,context_code,Deviant/possibly ineffective leadership observation,1,1,0.9
+effective_comm_strats,context_code,Limited/no communication alongside strategy,8,6,7.2
+effective_comm_strats,context_code,Attempted or failed strategy,5,5,4.5
+effective_comm_strats,context_code,Prescriptive/counterfactual response,3,3,2.7
+coord_challenges,substantive_theme,Communication breakdown and low responsiveness,13,13,11.7
+coord_challenges,substantive_theme,Role uncertainty and unstructured workflow,12,10,10.8
+coord_challenges,substantive_theme,Game understanding and strategy-learning difficulties,10,7,9.0
+coord_challenges,substantive_theme,"Duplicated work, interference, and missed task coverage",8,8,7.2
+coord_challenges,substantive_theme,"Technical, audio-access, and spatial/interface barriers",5,5,4.5
+coord_challenges,substantive_theme,Individualized focus and limited mutual awareness,5,5,4.5
+coord_challenges,substantive_theme,Uneven participation and burden shifting,4,4,3.6
+coord_challenges,substantive_theme,Interpersonal friction and negative team climate,3,2,2.7
+coord_challenges,response_status,challenge_only,34,24,30.6
+coord_challenges,response_status,successful_coordination_only,14,13,12.6
+coord_challenges,response_status,explicit_no_challenge_with_success,14,12,12.6
+coord_challenges,response_status,unclear_or_off_prompt,5,3,4.5
+coord_challenges,response_status,explicit_no_challenge,27,17,24.3
+coord_challenges,response_status,challenge_with_successful_adaptation,13,10,11.7
+coord_challenges,response_status,explicit_no_challenge_with_contextual_issue,3,2,2.7
+coord_challenges,response_status,contextual_issue_only,1,1,0.9
+coord_challenges,context_code,Successful coordination,28,17,25.2
+coord_challenges,context_code,Successful adaptation/recovery,13,10,11.7
+coord_challenges,context_code,Contextual/minor issue,3,2,2.7
+coord_challenges,context_code,Contextual/individual issue,1,1,0.9

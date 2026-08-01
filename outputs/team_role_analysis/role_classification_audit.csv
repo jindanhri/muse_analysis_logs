@@ -1,0 +1,15 @@
+action,payloadVariant,atomicRole,roleFamily,eventCount
+cooking_cancel,cooking_cancel,excluded_rework,excluded_rework,457
+cooking_start,cooking_start,onion_prep,soup_production,6247
+cooking_start,cooking_start,soup_cook,soup_production,1856
+cooking_start,cooking_start,steak_cook,steak_production,3989
+deliver,deliver,delivery,service_logistics,5649
+drop,drop_into_onion_prep,onion_prep,soup_production,5809
+drop,drop_into_soup_cook,soup_cook,soup_production,1864
+drop,drop_into_steak_cook,steak_cook,steak_production,4015
+pickup,pickup_from_spawner,supply,service_logistics,16142
+pickup,pickup_from_station_chopping_board,onion_prep,soup_production,5746
+pickup,pickup_from_station_frying_pan,steak_cook,steak_production,3905
+pickup,pickup_from_station_stove,soup_cook,soup_production,1827
+pickup,pickup_from_tabletop,handoff,service_logistics,6932
+pickup,tabletop_set_down_logged_as_pickup,handoff,service_logistics,7298

@@ -1,0 +1,2 @@
+review_id,transcript_relative_path,segment_index,text,previous_decision,previous_decision_reason,corrected_decision,corrected_decision_reason,corrected_by,corrected_at_utc
+SS-cb089ee75533,session_20260717-211358_loWORb3JY/SREVeN7UY/SREVeN7UY.mp4.whisperx.json,28,Hello.,remove,did say this,keep,User confirmed this is genuine speech and should be kept after anomaly review.,JH,2026-07-23T00:35:24Z

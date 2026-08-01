@@ -1,0 +1,28 @@
+{
+  "breuschPaganDegreesFreedom": 3,
+  "breuschPaganPValue": 0.15100854005364453,
+  "breuschPaganStatistic": 5.301446768111037,
+  "conditionNumber": 3.200414080585705,
+  "cookDistanceThreshold4OverN": 0.13793103448275862,
+  "gridScorePearsonR": 0.7980744709910379,
+  "leaveOneOutAllGapIntervalsIncludeZero": true,
+  "leaveOneOutGapEstimateMaximum": 26.846898408897683,
+  "leaveOneOutGapEstimateMinimum": -12.802911879857087,
+  "leverageThreshold2POverN": 0.27586206896551724,
+  "maximumCookDistance": 0.2297275010597104,
+  "maximumCookExceeds4OverN": true,
+  "maximumCookRoomId": "BHChOhKLd",
+  "maximumLeverage": 0.35573297986174884,
+  "maximumLeverageExceeds2POverN": true,
+  "maximumLeverageRoomId": "w0hvdqHSM",
+  "outcomeMean": 789.1379310344828,
+  "outcomeStandardDeviation": 175.27055089162073,
+  "shapiroWilkResidualPValue": 0.8171350359916687,
+  "shapiroWilkResidualStatistic": 0.9791860580444336,
+  "teamMeanGapPearsonR": 0.7422660614669586,
+  "varianceInflationFactors": {
+    "order5First": 1.0400771270748166,
+    "teamMeanProficiencyZ": 2.253350828075982,
+    "teamSdProficiencyZ": 2.3102480238000975
+  }
+}

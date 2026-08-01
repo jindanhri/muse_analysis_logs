@@ -1,0 +1,18 @@
+test,model,terms,covariance,waldChiSquare,waldF,numeratorDf,denominatorDf,pValue
+sequence moderation of additive mean/SD slopes,sequence_moderated_additive,meanBySequence + sdBySequence,HC3,1.176345603,0.5881728017,2,50,0.5591371438
+"sequence moderation of mean, SD, and mean-by-SD slopes",sequence_moderated_mean_sd_interaction,meanBySequence + sdBySequence + meanSdBySequence,HC3,3.264577572,1.088192524,3,48,0.3631343004
+sequence moderation with cohort-by-sequence block,sequence_moderated_with_cohort_sequence_block,meanBySequence + sdBySequence + meanSdBySequence,HC3,4.239350423,1.413116808,3,47,0.2507188057
+sequence moderation with within-grid-standardized outcome,sequence_moderation_grid_standardized_outcome,meanBySequence + sdBySequence + meanSdBySequence,HC3,4.275413188,1.425137729,3,47,0.2472680625
+"position-only earlier-versus-later moderation of mean, SD, and mean-by-SD slopes",position_moderation_cluster_robust,meanBySecond + sdBySecond + meanSdBySecond,room-clustered CR1,2.82423795,0.9414126498,3,56,0.4268613391
+paired earlier-versus-later moderation adjusted for grid-slope differences,paired_later_minus_earlier_decomposition,zTeamMeanProficiency + zTeamSdProficiency + meanBySdInteraction,HC3,3.321969217,1.107323072,3,47,0.355587241
+paired grid moderation adjusted for earlier-versus-later slope differences,paired_later_minus_earlier_decomposition,meanBySequenceOrientation + sdBySequenceOrientation + meanSdBySequenceOrientation,HC3,8.138588525,2.712862842,3,47,0.05543667682
+paired position moderation with within-grid-standardized outcome,paired_order_grid_standardized_outcome,zTeamMeanProficiency + zTeamSdProficiency + meanBySdInteraction,HC3,3.132024225,1.044008075,3,47,0.3818801506
+paired grid moderation with within-grid-standardized outcome,paired_order_grid_standardized_outcome,meanBySequenceOrientation + sdBySequenceOrientation + meanSdBySequenceOrientation,HC3,5.626106893,1.875368964,3,47,0.1466527766
+sequence moderation in saturated crossover model,full_order_moderation_cluster_robust,three proficiency-by-sequence contrast terms,room-clustered CR1,5.424304285,1.808101428,3,56,0.1561810148
+grid moderation in saturated crossover model,full_order_moderation_cluster_robust,three proficiency-by-grid contrast terms,room-clustered CR1,12.16153753,4.053845844,3,56,0.01118928466
+position moderation in saturated crossover model,full_order_moderation_cluster_robust,three proficiency-by-position contrast terms,room-clustered CR1,5.68365885,1.89455295,3,56,0.1409923785
+"all sequence, grid, and position moderation terms jointly",full_order_moderation_cluster_robust,all nine crossover moderation terms,room-clustered CR1,28.82240584,3.202489537,9,56,0.003406030199
+sequence moderation in saturated crossover model (REML),random_intercept_full_order_moderation,three proficiency-by-sequence contrast terms,random-intercept REML plug-in covariance,3.724211373,1.241403791,3,37,0.3085835338
+grid moderation in saturated crossover model (REML),random_intercept_full_order_moderation,three proficiency-by-grid contrast terms,random-intercept REML plug-in covariance,9.461975133,3.153991711,3,37,0.03614155863
+position moderation in saturated crossover model (REML),random_intercept_full_order_moderation,three proficiency-by-position contrast terms,random-intercept REML plug-in covariance,3.745464144,1.248488048,3,37,0.3061410887
+"all sequence, grid, and position moderation terms jointly (REML)",random_intercept_full_order_moderation,all nine crossover moderation terms,random-intercept REML plug-in covariance,16.67040909,1.852267676,9,37,0.09110300534

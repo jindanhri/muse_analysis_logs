@@ -1,0 +1,5 @@
+test,reducedTerms,fullTerms,blocks,observedPartialF,numeratorDf,denominatorDf,permutationPValue,permutationReps
+mean_adjusted_for_sd,Intercept + zTeamSdProficiency + cohort0723 + sequence5Then4,Intercept + zTeamMeanProficiency + zTeamSdProficiency + cohort0723 + sequence5Then4,cohort x task sequence,47.736331,1,52,4.999750012e-05,20000
+sd_adjusted_for_mean,Intercept + zTeamMeanProficiency + cohort0723 + sequence5Then4,Intercept + zTeamMeanProficiency + zTeamSdProficiency + cohort0723 + sequence5Then4,cohort x task sequence,0.05724828562,1,52,0.801159942,20000
+joint_mean_and_sd,Intercept + cohort0723 + sequence5Then4,Intercept + zTeamMeanProficiency + zTeamSdProficiency + cohort0723 + sequence5Then4,cohort x task sequence,28.78420057,2,52,4.999750012e-05,20000
+interaction_beyond_main_effects,Intercept + zTeamMeanProficiency + zTeamSdProficiency + cohort0723 + sequence5Then4,Intercept + zTeamMeanProficiency + zTeamSdProficiency + meanBySdInteraction + cohort0723 + sequence5Then4,cohort x task sequence,0.76663207,1,51,0.3453827309,20000

@@ -1,0 +1,17 @@
+metric,value,notes
+retained_rooms,29,JM7dHcNmL excluded
+retained_participants,116,four per room
+main_task_zero_duration_participants,43,zero retained grid-4/5 task-related speech; not confirmed silence
+defined_main_task_share_participants,108,two rooms have zero summed grid-4/5 speaker-seconds
+personality_complete_participants,114,two participant IDs have no demographics record
+complete_personality_rooms,27,all four room members have personality data
+main_task_room_grid_rows,58,29 rooms x grids 4 and 5
+defined_evenness_room_grid_rows,53,from 27 rooms
+undefined_evenness_room_grid_rows,5,all have zero room speaker-seconds and retain their score
+rooms_with_both_evenness_values,26,complete grid-4/grid-5 pair
+defined_effective_speaker_count_room_grid_rows,53,from 27 rooms
+undefined_effective_speaker_count_room_grid_rows,5,all have zero room speaker-seconds and retain their score
+rooms_with_both_effective_speaker_count_values,26,complete grid-4/grid-5 pair
+whole_recording_exclusion_rooms,9,manual recording-level transcript exclusion evidence
+sparse_all_remove_rooms,9,at least one sparse participant had every reviewed row removed
+prior_exposure_rooms,4,participant previously appeared in an invalid room

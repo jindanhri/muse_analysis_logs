@@ -1,0 +1,59 @@
+scope,workstream,status,path,purpose_or_use
+0717,raw data,source,datafiles/participant_exports0717final/final0717main_raw.json,Original DynamoDB-style main-study export
+0717,raw data,normalized,datafiles/participant_exports0717final/final0717main_cleanedup.json,Unwrapped main-study JSON used for extraction
+0717,screening,source,datafiles/participant_exports0717final/final0717screening_raw.json,Original DynamoDB-style screening export
+0717,screening,normalized,datafiles/participant_exports0717final/final0717screening_cleanedup.json,Unwrapped screening JSON
+0717,roster,base extract,datafiles/participant_exports0717final/actual_players_by_room.csv,Full 57-room participant/session roster
+0717,demographics,base extract,datafiles/participant_exports0717final/demographics.csv,Demographic and personality items
+0723,demographics,new base extract,datafiles/participant_exports0723final/demographics.csv,Demographic and personality items now available for all 112 final participants; not yet used in a rerun
+0717,scores,base extract,datafiles/participant_exports0717final/game_scores_main.csv,Main-study grid scores
+0717,screening,base extract,datafiles/participant_exports0717final/game_scores_screening.csv,Screening proficiency attempts
+0717,task timing,base extract,datafiles/participant_exports0717final/task_events.csv,Task start/end timestamps
+0717,movement,base extract,datafiles/participant_exports0717final/player_movements.csv,Full movement-event table
+0717,postsurvey,base extract,datafiles/participant_exports0717final/postsurvey_items.csv,Long-format 14-item survey export
+0717,cohort,authoritative intermediate,datafiles/participant_exports0717final/retained_30_room_proficiency_mapping.csv,Canonical 30-room mapping before explicit JM7dHcNmL removal
+0717,audio,final,datafiles/participant_exports0717final/transcript_alignment/task_period_transcript_segments_29_rooms_sparse_reviewed.csv,Final 29-room sparse-reviewed transcript
+0717,audio,audit ledger,datafiles/participant_exports0717final/transcript_alignment/task_period_transcript_segments_29_rooms_sparse_reviewed_removed.csv,Complete final transcript-removal provenance
+0717,speaking,final,outputs/speaking_time/final_29_rooms_sparse_reviewed/room_grid_speaking_summary.csv,Final zero-filled room-grid speaking summary
+0717,speaking,final,outputs/speaking_time/effective_speaker_count_29_rooms_sparse_reviewed/room_grid_speaking_evenness.csv,Final Shannon and effective-speaker-count features
+0717,proficiency,final analysis,outputs/proficiency_composition/analysis_report.md,Individual and team proficiency composition
+0717,proficiency/performance,final analysis,outputs/proficiency_gap/analysis_report.md,Adjusted proficiency-gap association
+0717,performance,final analysis,outputs/grid_score_comparison/analysis_report.md,Order-aware Grid-4 versus Grid-5 comparison
+0717,spatial,completed cohort analysis,datafiles/participant_exports0717final/spatial_exploration_diversity_report.md,Initial 0717 whole-session SED analysis
+0717,speaking,final analysis,outputs/speaking_relationships_effective_speaker_count/analysis_report.md,Revised exploratory speech relationship analysis
+0717,speaking,final analysis,outputs/top_speaker_proficiency/analysis_report.md,Top-speaker and proficiency analysis
+0717,postsurvey,completed cohort analysis,outputs/postsurvey_thematic_analysis/thematic_analysis_report.md,0717-only multi-label thematic analysis
+0723,raw data,source,datafiles/participant_exports0723final/final0723main_raw.json,Original DynamoDB-style main-study export
+0723,raw data,normalized,datafiles/participant_exports0723final/final0723main_cleanedup.json,Unwrapped main-study JSON used for extraction
+0723,screening,source,datafiles/participant_exports0723final/final0723screening_raw.json,Original DynamoDB-style screening export
+0723,screening,normalized,datafiles/participant_exports0723final/final0723screening_cleanedup.json,Unwrapped screening JSON
+0723,roster,base extract,datafiles/participant_exports0723final/actual_players_by_room.csv,Full 57-room participant/session roster
+0723,scores,base extract,datafiles/participant_exports0723final/game_scores_main.csv,Main-study grid scores
+0723,screening,base extract,datafiles/participant_exports0723final/game_scores_screening.csv,Screening proficiency attempts
+0723,task timing,base extract,datafiles/participant_exports0723final/task_events.csv,Task start/end timestamps
+0723,movement,base extract,datafiles/participant_exports0723final/player_movements.csv,Full movement-event table
+0723,postsurvey,base extract,datafiles/participant_exports0723final/postsurvey_items.csv,Long-format 14-item survey export
+0723,validity,final audit,outputs/participant_exports0723_validation/analysis_report.md,Completion duplicate and movement-coverage audit
+0723,validity,final audit,outputs/participant_exports0723_validation/postsurvey_audit/analysis_report.md,Primary 28-room decision and sensitivity flags
+0723,proficiency,final,outputs/participant_exports0723_validation/proficiency_mapping/retained_28_room_proficiency_mapping.csv,Final room-level proficiency mapping
+0723,audio,final,datafiles/participant_exports0723final/transcript_alignment/task_period_transcript_segments_28_rooms_off_task_sparse_short_phrase_cleaned.csv,Final 28-room reviewed transcript
+0723,audio,audit ledger,datafiles/participant_exports0723final/transcript_alignment/combined_off_task_sparse_short_phrase_removed_transcript_segments.csv,Complete final transcript-removal provenance
+0723,speaking,final,outputs/speaking_time/participant_exports0723final_28_rooms_off_task_sparse_short_phrase_cleaned/room_grid_speaking_summary.csv,Final zero-filled room-grid speaking summary
+0723,postsurvey,completed cohort analysis,outputs/postsurvey_thematic_analysis_0723final/thematic_analysis_report.md,0723-only multi-label thematic analysis
+combined,proficiency/performance,final analysis,outputs/combined_team_proficiency_performance/analysis_report.md,Preferred 57-team proficiency/performance analysis
+combined,actions,final extract,outputs/player_action_extraction/player_actions.csv,Audited action-level event table including practice and boundary flags
+combined,actions,final analysis,outputs/player_action_analysis/REPORT.md,Strict main-task action and item-unit distributions
+combined,team roles,final analysis,outputs/team_role_analysis/REPORT.md,Division-of-labor and cross-grid role persistence
+combined,spatial,final analysis,outputs/combined_spatial_exploration_diversity/REPORT.md,Preferred 57-team spatial-diversity analysis
+combined,postsurvey,final analysis,outputs/postsurvey_combined_0717_0723/combined_theme_framework_report.md,Joint mutually exclusive primary-theme framework
+combined,postsurvey,final extract,outputs/postsurvey_combined_0717_0723/nonverbal_strats_comments.csv,Source-preserving combined nonverbal comments
+combined,postsurvey,final extract,outputs/postsurvey_combined_0717_0723/effective_comm_strats_comments.csv,Source-preserving combined effective-communication comments
+combined,postsurvey,final extract,outputs/postsurvey_combined_0717_0723/coord_challenges_comments.csv,Source-preserving combined coordination-challenge comments
+0717,audio,diagnostic,outputs/audio_study_coverage/audio_study_coverage_summary.md,Full-export metadata coverage audit not final speech analysis
+0723,audio,experimental,outputs/vibevoice_demo/README.md,Two-recording proof of concept not used for study results
+combined,audio,experimental,outputs/vibevoice_transcript_alignment/aligned_transcript_segments.csv,Full 57-room alternative-ASR alignment for method comparison
+combined,audio,experimental analysis,outputs/vibevoice_whisperx_comparison/REPORT.md,Full VibeVoice-versus-WhisperX coverage and text-agreement audit
+combined,handoff,final,outputs/final_handoff_0717_0723/FINAL_DATA_PROCESSING_AND_ANALYSIS_HANDOFF.md,Detailed processing and analysis handoff
+combined,handoff,final,outputs/final_handoff_0717_0723/SLIDE_READY_SUMMARY.md,Presentation-ready narrative and figure suggestions
+combined,handoff,final,outputs/final_handoff_0717_0723/DATA_ASSET_INVENTORY.md,Organized raw processed extracted and analysis-ready data map
+combined,handoff,final,outputs/final_handoff_0717_0723/data_asset_inventory.csv,Machine-readable file-level data inventory

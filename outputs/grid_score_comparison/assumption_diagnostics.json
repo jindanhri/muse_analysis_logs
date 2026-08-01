@@ -1,0 +1,30 @@
+{
+  "nRooms": 29,
+  "nUniqueParticipants": 116,
+  "pairedDifference": {
+    "shapiroW": 0.9541542530059814,
+    "shapiroP": 0.23427195847034454,
+    "skewness": 0.14767451157686753,
+    "q1": 40.0,
+    "q3": 230.0,
+    "iqr": 190.0,
+    "tukeyLowerFence": -245.0,
+    "tukeyUpperFence": 515.0,
+    "outlierCount": 0,
+    "minimum": -70.0,
+    "maximum": 340.0
+  },
+  "orderModel": {
+    "residualShapiroW": 0.9880256652832031,
+    "residualShapiroP": 0.9795845746994019,
+    "brownForsytheF": 1.4037454205003448,
+    "brownForsytheP": 0.24642192306794844
+  },
+  "pairedGridScoreCorrelation": {
+    "r": 0.7980744709910379,
+    "p": 2.147833399522789e-07
+  },
+  "warnings": [
+    "No evident serious paired-t violation; design assumptions remain."
+  ]
+}

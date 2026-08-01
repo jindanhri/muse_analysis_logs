@@ -1,0 +1,91 @@
+taxonomy,direction,fromRole,fromRoleLabel,toRole,toRoleLabel,count,rowPercent
+atomic,grid4_to_grid5,supply,Supply,supply,Supply,7,38.888888889
+atomic,grid4_to_grid5,supply,Supply,handoff,Tabletop handoff,1,5.555555556
+atomic,grid4_to_grid5,supply,Supply,onion_prep,Onion prep,4,22.222222222
+atomic,grid4_to_grid5,supply,Supply,soup_cook,Soup cooking,0,0.000000000
+atomic,grid4_to_grid5,supply,Supply,steak_cook,Steak cooking,3,16.666666667
+atomic,grid4_to_grid5,supply,Supply,delivery,Delivery,3,16.666666667
+atomic,grid4_to_grid5,handoff,Tabletop handoff,supply,Supply,1,3.846153846
+atomic,grid4_to_grid5,handoff,Tabletop handoff,handoff,Tabletop handoff,9,34.615384615
+atomic,grid4_to_grid5,handoff,Tabletop handoff,onion_prep,Onion prep,6,23.076923077
+atomic,grid4_to_grid5,handoff,Tabletop handoff,soup_cook,Soup cooking,3,11.538461538
+atomic,grid4_to_grid5,handoff,Tabletop handoff,steak_cook,Steak cooking,5,19.230769231
+atomic,grid4_to_grid5,handoff,Tabletop handoff,delivery,Delivery,2,7.692307692
+atomic,grid4_to_grid5,onion_prep,Onion prep,supply,Supply,9,11.842105263
+atomic,grid4_to_grid5,onion_prep,Onion prep,handoff,Tabletop handoff,8,10.526315789
+atomic,grid4_to_grid5,onion_prep,Onion prep,onion_prep,Onion prep,39,51.315789474
+atomic,grid4_to_grid5,onion_prep,Onion prep,soup_cook,Soup cooking,12,15.789473684
+atomic,grid4_to_grid5,onion_prep,Onion prep,steak_cook,Steak cooking,6,7.894736842
+atomic,grid4_to_grid5,onion_prep,Onion prep,delivery,Delivery,2,2.631578947
+atomic,grid4_to_grid5,soup_cook,Soup cooking,supply,Supply,1,3.448275862
+atomic,grid4_to_grid5,soup_cook,Soup cooking,handoff,Tabletop handoff,3,10.344827586
+atomic,grid4_to_grid5,soup_cook,Soup cooking,onion_prep,Onion prep,16,55.172413793
+atomic,grid4_to_grid5,soup_cook,Soup cooking,soup_cook,Soup cooking,6,20.689655172
+atomic,grid4_to_grid5,soup_cook,Soup cooking,steak_cook,Steak cooking,2,6.896551724
+atomic,grid4_to_grid5,soup_cook,Soup cooking,delivery,Delivery,1,3.448275862
+atomic,grid4_to_grid5,steak_cook,Steak cooking,supply,Supply,5,8.620689655
+atomic,grid4_to_grid5,steak_cook,Steak cooking,handoff,Tabletop handoff,2,3.448275862
+atomic,grid4_to_grid5,steak_cook,Steak cooking,onion_prep,Onion prep,6,10.344827586
+atomic,grid4_to_grid5,steak_cook,Steak cooking,soup_cook,Soup cooking,0,0.000000000
+atomic,grid4_to_grid5,steak_cook,Steak cooking,steak_cook,Steak cooking,43,74.137931034
+atomic,grid4_to_grid5,steak_cook,Steak cooking,delivery,Delivery,2,3.448275862
+atomic,grid4_to_grid5,delivery,Delivery,supply,Supply,1,4.761904762
+atomic,grid4_to_grid5,delivery,Delivery,handoff,Tabletop handoff,2,9.523809524
+atomic,grid4_to_grid5,delivery,Delivery,onion_prep,Onion prep,4,19.047619048
+atomic,grid4_to_grid5,delivery,Delivery,soup_cook,Soup cooking,4,19.047619048
+atomic,grid4_to_grid5,delivery,Delivery,steak_cook,Steak cooking,7,33.333333333
+atomic,grid4_to_grid5,delivery,Delivery,delivery,Delivery,3,14.285714286
+atomic,first_to_second,supply,Supply,supply,Supply,7,35.000000000
+atomic,first_to_second,supply,Supply,handoff,Tabletop handoff,1,5.000000000
+atomic,first_to_second,supply,Supply,onion_prep,Onion prep,5,25.000000000
+atomic,first_to_second,supply,Supply,soup_cook,Soup cooking,1,5.000000000
+atomic,first_to_second,supply,Supply,steak_cook,Steak cooking,4,20.000000000
+atomic,first_to_second,supply,Supply,delivery,Delivery,2,10.000000000
+atomic,first_to_second,handoff,Tabletop handoff,supply,Supply,1,3.571428571
+atomic,first_to_second,handoff,Tabletop handoff,handoff,Tabletop handoff,9,32.142857143
+atomic,first_to_second,handoff,Tabletop handoff,onion_prep,Onion prep,7,25.000000000
+atomic,first_to_second,handoff,Tabletop handoff,soup_cook,Soup cooking,2,7.142857143
+atomic,first_to_second,handoff,Tabletop handoff,steak_cook,Steak cooking,7,25.000000000
+atomic,first_to_second,handoff,Tabletop handoff,delivery,Delivery,2,7.142857143
+atomic,first_to_second,onion_prep,Onion prep,supply,Supply,8,10.666666667
+atomic,first_to_second,onion_prep,Onion prep,handoff,Tabletop handoff,7,9.333333333
+atomic,first_to_second,onion_prep,Onion prep,onion_prep,Onion prep,39,52.000000000
+atomic,first_to_second,onion_prep,Onion prep,soup_cook,Soup cooking,14,18.666666667
+atomic,first_to_second,onion_prep,Onion prep,steak_cook,Steak cooking,3,4.000000000
+atomic,first_to_second,onion_prep,Onion prep,delivery,Delivery,4,5.333333333
+atomic,first_to_second,soup_cook,Soup cooking,supply,Supply,0,0.000000000
+atomic,first_to_second,soup_cook,Soup cooking,handoff,Tabletop handoff,4,14.814814815
+atomic,first_to_second,soup_cook,Soup cooking,onion_prep,Onion prep,14,51.851851852
+atomic,first_to_second,soup_cook,Soup cooking,soup_cook,Soup cooking,6,22.222222222
+atomic,first_to_second,soup_cook,Soup cooking,steak_cook,Steak cooking,1,3.703703704
+atomic,first_to_second,soup_cook,Soup cooking,delivery,Delivery,2,7.407407407
+atomic,first_to_second,steak_cook,Steak cooking,supply,Supply,4,6.451612903
+atomic,first_to_second,steak_cook,Steak cooking,handoff,Tabletop handoff,0,0.000000000
+atomic,first_to_second,steak_cook,Steak cooking,onion_prep,Onion prep,9,14.516129032
+atomic,first_to_second,steak_cook,Steak cooking,soup_cook,Soup cooking,1,1.612903226
+atomic,first_to_second,steak_cook,Steak cooking,steak_cook,Steak cooking,43,69.354838710
+atomic,first_to_second,steak_cook,Steak cooking,delivery,Delivery,5,8.064516129
+atomic,first_to_second,delivery,Delivery,supply,Supply,2,12.500000000
+atomic,first_to_second,delivery,Delivery,handoff,Tabletop handoff,2,12.500000000
+atomic,first_to_second,delivery,Delivery,onion_prep,Onion prep,2,12.500000000
+atomic,first_to_second,delivery,Delivery,soup_cook,Soup cooking,3,18.750000000
+atomic,first_to_second,delivery,Delivery,steak_cook,Steak cooking,4,25.000000000
+atomic,first_to_second,delivery,Delivery,delivery,Delivery,3,18.750000000
+family,grid4_to_grid5,soup_production,Soup production,soup_production,Soup production,78,70.909090909
+family,grid4_to_grid5,soup_production,Soup production,steak_production,Steak production,8,7.272727273
+family,grid4_to_grid5,soup_production,Soup production,service_logistics,Service / logistics,24,21.818181818
+family,grid4_to_grid5,steak_production,Steak production,soup_production,Soup production,13,18.571428571
+family,grid4_to_grid5,steak_production,Steak production,steak_production,Steak production,49,70.000000000
+family,grid4_to_grid5,steak_production,Steak production,service_logistics,Service / logistics,8,11.428571429
+family,grid4_to_grid5,service_logistics,Service / logistics,soup_production,Soup production,13,27.083333333
+family,grid4_to_grid5,service_logistics,Service / logistics,steak_production,Steak production,12,25.000000000
+family,grid4_to_grid5,service_logistics,Service / logistics,service_logistics,Service / logistics,23,47.916666667
+family,first_to_second,soup_production,Soup production,soup_production,Soup production,78,72.897196262
+family,first_to_second,soup_production,Soup production,steak_production,Steak production,8,7.476635514
+family,first_to_second,soup_production,Soup production,service_logistics,Service / logistics,21,19.626168224
+family,first_to_second,steak_production,Steak production,soup_production,Soup production,13,18.571428571
+family,first_to_second,steak_production,Steak production,steak_production,Steak production,49,70.000000000
+family,first_to_second,steak_production,Steak production,service_logistics,Service / logistics,8,11.428571429
+family,first_to_second,service_logistics,Service / logistics,soup_production,Soup production,16,31.372549020
+family,first_to_second,service_logistics,Service / logistics,steak_production,Steak production,12,23.529411765
+family,first_to_second,service_logistics,Service / logistics,service_logistics,Service / logistics,23,45.098039216

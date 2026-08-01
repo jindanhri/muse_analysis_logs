@@ -1,0 +1,833 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "path": "/home/jindanhuang/Documents/github_repos/hri-muse-data-analysis/0723recordings/session_20260723-173804_OefYWl1Gp/-kOzQ5lVP/-kOzQ5lVP.mp4",
+    "recording_id": "-kOzQ5lVP",
+    "publisher_identity": "-kOzQ5lVP",
+    "size_bytes": 23274707,
+    "sha256": "7ddd866e3da0ce86f8beb66eba654b354bbf5eb78788af549f308db18a365141",
+    "duration_s": 1606.751333
+  },
+  "counts": {
+    "all_segments": 172,
+    "speech_segments": 93,
+    "acoustic_events": 79,
+    "speakers": 1
+  },
+  "acoustic_events": [
+    {
+      "segment_id": "segment_0000",
+      "start_s": 0.0,
+      "end_s": 1.0,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0001",
+      "start_s": 1.0,
+      "end_s": 196.19,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0003",
+      "start_s": 197.59,
+      "end_s": 200.49,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0005",
+      "start_s": 202.61,
+      "end_s": 209.31,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0007",
+      "start_s": 215.63,
+      "end_s": 220.45,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0009",
+      "start_s": 228.63,
+      "end_s": 231.23,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0011",
+      "start_s": 237.67,
+      "end_s": 242.15,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0013",
+      "start_s": 248.25,
+      "end_s": 258.81,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0015",
+      "start_s": 268.01,
+      "end_s": 271.89,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0017",
+      "start_s": 275.71,
+      "end_s": 293.57,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0019",
+      "start_s": 295.13,
+      "end_s": 302.81,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0022",
+      "start_s": 318.09,
+      "end_s": 322.81,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0024",
+      "start_s": 327.65,
+      "end_s": 329.97,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0026",
+      "start_s": 331.37,
+      "end_s": 337.33,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0028",
+      "start_s": 339.91,
+      "end_s": 367.37,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0030",
+      "start_s": 370.63,
+      "end_s": 376.37,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0032",
+      "start_s": 378.65,
+      "end_s": 383.89,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0035",
+      "start_s": 392.11,
+      "end_s": 395.33,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0040",
+      "start_s": 423.57,
+      "end_s": 427.93,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0042",
+      "start_s": 431.49,
+      "end_s": 434.13,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0044",
+      "start_s": 436.33,
+      "end_s": 439.19,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0046",
+      "start_s": 444.97,
+      "end_s": 447.33,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0048",
+      "start_s": 449.39,
+      "end_s": 452.71,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0051",
+      "start_s": 463.95,
+      "end_s": 481.69,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0053",
+      "start_s": 496.51,
+      "end_s": 501.47,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0055",
+      "start_s": 507.91,
+      "end_s": 510.07,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0057",
+      "start_s": 517.17,
+      "end_s": 520.55,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0061",
+      "start_s": 548.36,
+      "end_s": 554.46,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0063",
+      "start_s": 557.68,
+      "end_s": 560.3,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0066",
+      "start_s": 570.16,
+      "end_s": 572.4,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0068",
+      "start_s": 579.76,
+      "end_s": 582.2,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0070",
+      "start_s": 583.88,
+      "end_s": 650.53,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0072",
+      "start_s": 655.51,
+      "end_s": 660.19,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0074",
+      "start_s": 661.63,
+      "end_s": 668.51,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0076",
+      "start_s": 672.39,
+      "end_s": 685.23,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0078",
+      "start_s": 687.87,
+      "end_s": 729.53,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0081",
+      "start_s": 733.99,
+      "end_s": 736.37,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0083",
+      "start_s": 747.25,
+      "end_s": 758.77,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0085",
+      "start_s": 761.43,
+      "end_s": 766.79,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0087",
+      "start_s": 769.95,
+      "end_s": 773.65,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0089",
+      "start_s": 788.73,
+      "end_s": 793.43,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0091",
+      "start_s": 800.59,
+      "end_s": 806.65,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0093",
+      "start_s": 812.47,
+      "end_s": 832.71,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0095",
+      "start_s": 835.37,
+      "end_s": 839.09,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0097",
+      "start_s": 843.97,
+      "end_s": 852.93,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0099",
+      "start_s": 854.83,
+      "end_s": 881.11,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0102",
+      "start_s": 886.95,
+      "end_s": 899.51,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0104",
+      "start_s": 906.03,
+      "end_s": 911.85,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0106",
+      "start_s": 914.09,
+      "end_s": 917.43,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0108",
+      "start_s": 920.61,
+      "end_s": 926.39,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0110",
+      "start_s": 929.69,
+      "end_s": 940.13,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0112",
+      "start_s": 943.26,
+      "end_s": 1000.97,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0114",
+      "start_s": 1004.15,
+      "end_s": 1011.49,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0116",
+      "start_s": 1024.09,
+      "end_s": 1026.49,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0118",
+      "start_s": 1031.05,
+      "end_s": 1050.77,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0120",
+      "start_s": 1056.07,
+      "end_s": 1061.41,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0122",
+      "start_s": 1063.31,
+      "end_s": 1097.41,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0124",
+      "start_s": 1103.61,
+      "end_s": 1107.11,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0126",
+      "start_s": 1109.23,
+      "end_s": 1113.71,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0128",
+      "start_s": 1118.65,
+      "end_s": 1175.51,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0130",
+      "start_s": 1177.49,
+      "end_s": 1214.37,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0132",
+      "start_s": 1217.49,
+      "end_s": 1220.43,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0134",
+      "start_s": 1223.01,
+      "end_s": 1227.85,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0136",
+      "start_s": 1229.69,
+      "end_s": 1232.33,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0138",
+      "start_s": 1236.87,
+      "end_s": 1292.57,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0140",
+      "start_s": 1295.11,
+      "end_s": 1302.15,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0142",
+      "start_s": 1306.39,
+      "end_s": 1356.53,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0144",
+      "start_s": 1360.95,
+      "end_s": 1404.81,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0146",
+      "start_s": 1417.95,
+      "end_s": 1421.71,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0148",
+      "start_s": 1427.69,
+      "end_s": 1436.93,
+      "label": "silence",
+      "native_tag": "[Silence]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0151",
+      "start_s": 1442.13,
+      "end_s": 1450.31,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0154",
+      "start_s": 1455.19,
+      "end_s": 1457.81,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0157",
+      "start_s": 1473.52,
+      "end_s": 1494.18,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0160",
+      "start_s": 1500.01,
+      "end_s": 1504.57,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0162",
+      "start_s": 1506.79,
+      "end_s": 1509.35,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0164",
+      "start_s": 1511.35,
+      "end_s": 1516.99,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0166",
+      "start_s": 1519.03,
+      "end_s": 1540.21,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0168",
+      "start_s": 1547.71,
+      "end_s": 1550.05,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    },
+    {
+      "segment_id": "segment_0170",
+      "start_s": 1552.77,
+      "end_s": 1605.31,
+      "label": "human_sounds",
+      "native_tag": "[Human Sounds]",
+      "source": "vibevoice_native_tag",
+      "confidence": null
+    }
+  ],
+  "background_noise": {
+    "status": "unknown",
+    "native_coarse_event_labels": [],
+    "native_event_method": "vibevoice_native_tag",
+    "background_under_speech_status": "not_evaluated",
+    "confidence": null,
+    "note": "No native background-noise tag was generated; this does not establish that the recording is noise-free."
+  },
+  "timeline_coverage": {
+    "native_interval_coverage_s": 1586.14,
+    "native_interval_coverage_fraction": 0.987172,
+    "unlabeled_gap_duration_s": 20.611,
+    "unlabeled_gaps": [
+      {
+        "start_s": 314.15,
+        "end_s": 315.49,
+        "duration_s": 1.34
+      },
+      {
+        "start_s": 387.55,
+        "end_s": 389.21,
+        "duration_s": 1.66
+      },
+      {
+        "start_s": 401.69,
+        "end_s": 403.17,
+        "duration_s": 1.48
+      },
+      {
+        "start_s": 408.77,
+        "end_s": 410.11,
+        "duration_s": 1.34
+      },
+      {
+        "start_s": 414.05,
+        "end_s": 415.25,
+        "duration_s": 1.2
+      },
+      {
+        "start_s": 456.71,
+        "end_s": 457.81,
+        "duration_s": 1.1
+      },
+      {
+        "start_s": 532.89,
+        "end_s": 534.33,
+        "duration_s": 1.44
+      },
+      {
+        "start_s": 545.74,
+        "end_s": 547.04,
+        "duration_s": 1.3
+      },
+      {
+        "start_s": 564.78,
+        "end_s": 566.66,
+        "duration_s": 1.88
+      },
+      {
+        "start_s": 731.13,
+        "end_s": 732.43,
+        "duration_s": 1.3
+      },
+      {
+        "start_s": 883.13,
+        "end_s": 884.49,
+        "duration_s": 1.36
+      },
+      {
+        "start_s": 1439.21,
+        "end_s": 1440.45,
+        "duration_s": 1.24
+      },
+      {
+        "start_s": 1451.99,
+        "end_s": 1453.51,
+        "duration_s": 1.52
+      },
+      {
+        "start_s": 1468.7,
+        "end_s": 1469.44,
+        "duration_s": 0.74
+      },
+      {
+        "start_s": 1496.32,
+        "end_s": 1498.01,
+        "duration_s": 1.69
+      },
+      {
+        "start_s": 1606.73,
+        "end_s": 1606.751,
+        "duration_s": 0.021
+      }
+    ],
+    "note": "Unlabeled gaps are not automatically classified as silence or background noise."
+  },
+  "warnings": [
+    "VibeVoice timestamps are generated utterance boundaries, not forced word alignment.",
+    "VibeVoice does not return timestamp or transcript confidence.",
+    "Speaker labels are anonymous model-local IDs and do not identify a person by name.",
+    "Background noise underneath speech was not evaluated by a dedicated detector.",
+    "The native intervals do not cover the full source timeline; unlabeled gaps are not assumed to be silence."
+  ]
+}

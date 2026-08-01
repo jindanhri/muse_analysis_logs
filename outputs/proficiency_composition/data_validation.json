@@ -1,0 +1,22 @@
+{
+  "nRooms": 29,
+  "scoresPerRoom": 4,
+  "nScoreRecords": 116,
+  "missingScores": 0,
+  "duplicateRoomIds": 0,
+  "storedMetricsMatchRecomputed": true,
+  "observedScoreValues": [
+    0.0,
+    10.0,
+    20.0,
+    30.0,
+    40.0,
+    50.0,
+    60.0,
+    80.0,
+    90.0
+  ],
+  "scoreOf70Observed": false,
+  "normalityWarning": "Individual scores are discrete, bounded, floor-heavy, and not normally distributed; exact-value counts are reported.",
+  "identityCaveat": "The analytic table contains player slots but not participant IDs; person-level uniqueness is an upstream validation."
+}

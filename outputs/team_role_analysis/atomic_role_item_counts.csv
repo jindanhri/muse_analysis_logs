@@ -1,0 +1,19 @@
+atomicRole,atomicRoleLabel,itemName,action,eventsContainingItem,itemUnits
+supply,Supply,onion,pickup,6012,6012
+supply,Supply,plate,pickup,6035,6035
+supply,Supply,steak,pickup,4095,4095
+handoff,Tabletop handoff,onion,pickup,5296,5296
+handoff,Tabletop handoff,onion_sliced,pickup,316,316
+handoff,Tabletop handoff,plate,pickup,6297,6297
+handoff,Tabletop handoff,soup,pickup,473,473
+handoff,Tabletop handoff,steak,pickup,2321,2321
+handoff,Tabletop handoff,steak_cooked,pickup,344,344
+onion_prep,Onion prep,onion,drop,5809,5809
+onion_prep,Onion prep,onion_sliced,pickup,5746,5746
+soup_cook,Soup cooking,onion_sliced,drop,1864,1864
+soup_cook,Soup cooking,soup,pickup,1827,1827
+steak_cook,Steak cooking,steak,drop,4015,4015
+steak_cook,Steak cooking,steak_cooked,pickup,3905,3905
+delivery,Delivery,plate,deliver,5649,5649
+delivery,Delivery,soup,deliver,1793,1793
+delivery,Delivery,steak_cooked,deliver,3858,3858

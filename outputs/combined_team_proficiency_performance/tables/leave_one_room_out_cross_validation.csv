@@ -1,0 +1,6 @@
+model,terms,nRooms,loocvRMSE,loocvMAE,observedPredictedCorrelation,rmseChangeVsCovariatesOnly,percentRmseChangeVsCovariatesOnly
+covariates_only,Intercept + cohort0723 + sequence5Then4,57,201.4424649,150.4601668,0.02437910781,0,0
+mean_only,Intercept + zTeamMeanProficiency + cohort0723 + sequence5Then4,57,141.15803,107.3312314,0.6981486771,-60.28443493,-29.92637871
+sd_only,Intercept + zTeamSdProficiency + cohort0723 + sequence5Then4,57,195.4658487,144.3538625,0.2085294292,-5.97661618,-2.966909774
+mean_plus_sd,Intercept + zTeamMeanProficiency + zTeamSdProficiency + cohort0723 + sequence5Then4,57,142.7805917,109.197544,0.6906142198,-58.66187321,-29.12090717
+mean_by_sd_interaction,Intercept + zTeamMeanProficiency + zTeamSdProficiency + meanBySdInteraction + cohort0723 + sequence5Then4,57,144.6597986,110.4732269,0.6832108397,-56.7826663,-28.18803191

@@ -1,0 +1,147 @@
+{
+  "all_cell_text": {
+    "bag_f1": 0.6421132182415039,
+    "cell_count": 685,
+    "edit_similarity": 0.46929615652365075,
+    "vibe_words": 33499,
+    "whisper_words": 51187
+  },
+  "both_detected_cell_text": {
+    "bag_f1": 0.8348506947109848,
+    "cell_count": 262,
+    "edit_similarity": 0.731183102611674,
+    "vibe_words": 33420,
+    "whisper_words": 31715
+  },
+  "date_counts": {
+    "20260717": 29,
+    "20260723": 28
+  },
+  "date_metrics": {
+    "20260717": {
+      "bag_f1": 0.6055654837886137,
+      "cell_count": 349,
+      "edit_similarity": 0.4281278012549622,
+      "eligible_recording_count": 117,
+      "empty_vibe_recording_count": 17,
+      "room_count": 29,
+      "vibe_detected_recording_count": 57,
+      "vibe_words": 17260,
+      "whisper_detected_recording_count": 107,
+      "whisper_words": 29744
+    },
+    "20260723": {
+      "bag_f1": 0.6877023512552413,
+      "cell_count": 336,
+      "edit_similarity": 0.5243683083511776,
+      "eligible_recording_count": 112,
+      "empty_vibe_recording_count": 19,
+      "room_count": 28,
+      "vibe_detected_recording_count": 45,
+      "vibe_words": 16239,
+      "whisper_detected_recording_count": 101,
+      "whisper_words": 21443
+    }
+  },
+  "detection_by_vibe_status": {
+    "empty/whisper_only": 36,
+    "matched/both": 102,
+    "matched/neither": 21,
+    "matched/whisper_only": 70
+  },
+  "eligible_recording_count": 229,
+  "empty_vibe_cell_text": {
+    "bag_f1": 0.0,
+    "cell_count": 108,
+    "edit_similarity": 0.0,
+    "vibe_words": 0,
+    "whisper_words": 17079
+  },
+  "empty_vibe_recording_count": 36,
+  "grid_text": {
+    "4": {
+      "bag_f1": 0.6377933961013128,
+      "cell_count": 228,
+      "edit_similarity": 0.46169296987087516,
+      "vibe_words": 14710,
+      "whisper_words": 22995
+    },
+    "5": {
+      "bag_f1": 0.642174400598067,
+      "cell_count": 228,
+      "edit_similarity": 0.46862736998636867,
+      "vibe_words": 14613,
+      "whisper_words": 22841
+    },
+    "6": {
+      "bag_f1": 0.6589692453028235,
+      "cell_count": 229,
+      "edit_similarity": 0.5030090270812437,
+      "vibe_words": 4176,
+      "whisper_words": 5351
+    }
+  },
+  "ineligible_recording_count": 5,
+  "ineligible_recordings": [
+    "session_20260717-192003_5Zls-JtGn/PcWKUGAxA",
+    "session_20260717-193550_Rh5h4ERlv/ZoZ4dJIik",
+    "session_20260717-194536_tjN6eNtks/hldrNKa8g",
+    "session_20260723-175736_ZTvCUFMcv/4-Z5Kg5nx",
+    "session_20260723-204347_a47pxebMr/I_C5PoL3G"
+  ],
+  "low_confidence_whisper_segments": 235,
+  "macro_grid_edit_similarity": 0.3817485380116959,
+  "macro_room_edit_similarity": 0.37905263157894736,
+  "median_room_edit_similarity": 0.345,
+  "metadata": {
+    "json_txt_parity": {
+      "match": 234
+    },
+    "language": {
+      "en": 234
+    },
+    "model": {
+      "large-v3": 234
+    },
+    "version": {
+      "3.8.6": 234
+    }
+  },
+  "micro_bag_f1": 0.6421132182415039,
+  "micro_edit_similarity": 0.46929615652365075,
+  "nonempty_vibe_cell_text": {
+    "bag_f1": 0.8043249959323738,
+    "cell_count": 577,
+    "edit_similarity": 0.6829925080651611,
+    "vibe_words": 33499,
+    "whisper_words": 34108
+  },
+  "punctuation_only_whisper_segments": 40,
+  "recording_count": 234,
+  "room_count": 57,
+  "room_detection": {
+    "both": 48,
+    "neither": 0,
+    "vibe_only": 0,
+    "whisper_only": 9
+  },
+  "room_track_detection": {
+    "both": 102,
+    "neither": 21,
+    "vibe_only": 0,
+    "whisper_only": 106
+  },
+  "track_grid_detection": {
+    "both": 262,
+    "neither": 169,
+    "vibe_only": 3,
+    "whisper_only": 251
+  },
+  "vibe_diarized_cluster_count": 122,
+  "vibe_multi_cluster_track_count": 17,
+  "vibe_total_segments": 3698,
+  "vibe_total_words": 33499,
+  "whisper_total_assigned_segments": 9359,
+  "whisper_total_segments": 9319,
+  "whisper_total_words": 51187
+}

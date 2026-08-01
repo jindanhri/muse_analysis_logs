@@ -1,0 +1,43 @@
+{
+  "counts": {
+    "baselineInvalid": 28,
+    "expandedProtocolInvalid": 30,
+    "hardInvalid": 29,
+    "hardNew": 1,
+    "incomplete": 23,
+    "remainingOrder1": 15,
+    "remainingOrder2": 13,
+    "rooms": 57,
+    "strictComplete": 34,
+    "sustainedComplete": 5
+  },
+  "generatedAtUtc": "2026-07-24T18:39:58.349379+00:00",
+  "longGapSeconds": 300.0,
+  "python": "3.10.12",
+  "sourceFiles": [
+    {
+      "path": "datafiles/participant_exports0723final/actual_players_by_room.csv",
+      "sha256": "c13ff57647e5991d60afbe655cb405d6fcb3c0a6446a91caff57552b7e7141d9"
+    },
+    {
+      "path": "datafiles/participant_exports0723final/task_events.csv",
+      "sha256": "306c2eea0c587d69754a2660964d61d69edf2f0db28f7f1ec6c954528ad11467"
+    },
+    {
+      "path": "datafiles/participant_exports0723final/player_movements.csv",
+      "sha256": "b7bcef41b15e2d7f709d7e9be78d3499f224494e3849a8ec7bb48dcfbe6a3db3"
+    },
+    {
+      "path": "datafiles/participant_exports0723final/postsurvey_items.csv",
+      "sha256": "3e36c36d0498c4e1692d54bc7e07b81954c666baa3b6e56fc6789733307366dc"
+    },
+    {
+      "path": "datafiles/participant_exports0723final/game_scores_screening.csv",
+      "sha256": "6fc84adc876d0749141e772708d0e91835e00adaedf184f3b37cf27864f48b62"
+    },
+    {
+      "path": "datafiles/participant_exports0723final/snap_active_false_report/active_false_onsets.csv",
+      "sha256": "e338b0e0f5b01385419f5fd0820dc54fba03a55f05757f936d49deb715a1719e"
+    }
+  ]
+}

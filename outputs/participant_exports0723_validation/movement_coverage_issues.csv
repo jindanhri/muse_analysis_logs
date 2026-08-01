@@ -1,0 +1,7 @@
+roomId,scope,roomComplete,assignedPlayerCount,movementPlayerCount,missingParticipantId,missingSessionId,gridSequence,note
+4VoL74y6-,grid4,False,4,3,69e69dad325a04801484dace,728oQwEGs,"6,9,4",Exactly three assigned players have movement rows on this completed intended grid.
+7Vfpw46I4,any_grid,False,4,3,694555b4beadda60a5901ec0,nfRf_Jenm,6,Exactly three assigned players appear anywhere in the movement file.
+8j8op72Vf,any_grid,False,4,3,6671beaf74f23fc744083c51,SGUlHGOVl,6,Exactly three assigned players appear anywhere in the movement file.
+TBX9CsOBp,grid5,False,4,3,69e69dad325a04801484dace,OBM-oxawV,"6,9,5",Exactly three assigned players have movement rows on this completed intended grid.
+aA4OBkGPd,grid5,False,4,3,69a4d7d9d85fe174f64a1b80,_zLSpf18k,"6,9,5",Exactly three assigned players have movement rows on this completed intended grid.
+zIicPnTim,grid5,True,4,3,67178165518a2c3e62ef65c7,BKxK6_RD4,"6,9,4,8,5",Exactly three assigned players have movement rows on this completed intended grid.
